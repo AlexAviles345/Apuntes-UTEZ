@@ -1,11 +1,12 @@
 # Webhook de Jenkins y certificados con Nginx — Unidad 3
 
-Este apunte continúa el despliegue de PMNG en Amazon EC2. En la primera parte se asoció una IP elástica y se configuró un webhook de GitHub para que Jenkins detectara cambios. En la segunda se apuntó un subdominio de DuckDNS a la instancia y se usaron Nginx y Certbot para emitir un certificado de Let's Encrypt.
+Este apunte documenta la asociación de una IP elástica en Amazon EC2, el webhook de GitHub para Jenkins y la configuración de DuckDNS, Certbot y Nginx para servir el formulario del cliente PMNG por HTTPS bajo `/pmng/`.
 
 ## Orden de lectura
 
 1. [01 — IP elástica y webhook de GitHub para Jenkins](01%20-%20IP%20el%C3%A1stica%20y%20webhook%20de%20GitHub%20para%20Jenkins.md). Reserva y asociación de la IP, actualización de Jenkins, configuración del webhook y prueba en la rama `test`.
 2. [02 — Guía de Nginx y Certbot con DuckDNS](02%20-%20Gu%C3%ADa%20de%20Nginx%20y%20Certbot%20con%20DuckDNS.md). Registro del subdominio, reglas de EC2, arranque de Nginx por HTTP, emisión del certificado e inicio de las comprobaciones de renovación.
+3. [03 — Activar HTTPS y publicar el cliente PMNG con Nginx](03%20-%20Activar%20HTTPS%20y%20publicar%20el%20cliente%20PMNG%20con%20Nginx.md). Reinicio del cliente, redirección de HTTP a HTTPS, proxy bajo `/pmng/` y comprobación en el navegador.
 
 ## Contexto de las prácticas anteriores
 
@@ -15,7 +16,6 @@ Este apunte continúa el despliegue de PMNG en Amazon EC2. En la primera parte s
 
 ## Contenido de la carpeta
 
-- [docker-compose.yml](environment/docker-compose.yml) y [default.conf](environment/nginx/default.conf) para reproducir la configuración inicial.
-- [imagenes/](imagenes/) contiene las 34 capturas WebP de la práctica.
-
-La última comprobación muestra el certificado emitido y el contenedor Certbot iniciado. La evidencia de acceso desde el navegador corresponde a HTTP.
+- [docker-compose.yml](environment/docker-compose.yml) y [default.conf](environment/nginx/default.conf) reproducen la configuración inicial por HTTP.
+- [default.https.conf.example](environment/nginx/default.https.conf.example) contiene la configuración que se aplica después de emitir el certificado.
+- [imagenes/](imagenes/) contiene las 43 capturas WebP del apunte.

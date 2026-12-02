@@ -113,10 +113,8 @@ El contenedor queda ejecutando el bucle que revisa renovaciones cada 12 horas. E
 
 ![Certbot, Nginx y pmng-cliente aparecen activos al finalizar](imagenes/34-certbot-en-ejecucion.webp)
 
-## 7. Hasta dónde llegó la práctica
+## 7. Del certificado a HTTPS
 
-Se obtuvo el certificado y se inició el contenedor de renovación. La prueba del navegador mostró HTTP y `default.conf` contiene únicamente el bloque del puerto `80`. Para servir HTTPS queda configurar en Nginx un bloque `listen 443 ssl` con `ssl_certificate` y `ssl_certificate_key`, validar y recargar la configuración, y probar el dominio con `https://`. Una renovación futura también necesita que Nginx recargue el certificado para empezar a usarlo. [Configuración HTTPS en Nginx](https://nginx.org/en/docs/http/configuring_https_servers.html) · [Recarga de Nginx](https://nginx.org/en/docs/control.html).
+Con el certificado emitido y la página de prueba disponible por HTTP, puedes configurar el puerto `443` y servir el cliente PMNG bajo `/pmng/`. [Guía de HTTPS y PMNG](03%20-%20Activar%20HTTPS%20y%20publicar%20el%20cliente%20PMNG%20con%20Nginx.md).
 
-La respuesta documentada del dominio es la página de prueba de Nginx. Publicar PMNG por ese dominio requeriría configurar el proxy hacia sus servicios y ajustar las peticiones del cliente para que usen HTTPS.
-
-[Volver al índice](README.md)
+[Volver al índice](README.md) · [Continuar con HTTPS y PMNG](03%20-%20Activar%20HTTPS%20y%20publicar%20el%20cliente%20PMNG%20con%20Nginx.md)
