@@ -62,7 +62,7 @@ pmng/
 ├── client/
 │   ├── Dockerfile          # Imagen nginx:alpine que publica el cliente en el puerto 80
 │   ├── index.html          # Formulario y tabla HTML de personas
-│   └── main.js             # Peticiones fetch GET y POST hacia el puerto 8089
+│   └── main.js             # Peticiones GET y POST a la API de personas
 └── service/
     ├── Dockerfile          # Multi-stage build (Maven + JDK 21 -> JRE 21 Alpine)
     ├── pom.xml             # Dependencias Spring Boot, Spring Data JPA, MySQL Connector y Lombok
@@ -79,7 +79,7 @@ pmng/
 | [`pmng/docker-compose.yml`](pmng/docker-compose.yml) | **Sin cambios** | Construye `backend:v1.0` (`pmng-servicios`) y `frontend:v1.0` (`pmng-cliente`) y los une a la red externa `pmng-net` |
 | [`pmng/.env`](pmng/.env) | **Sin cambios en contenido, pero cambia su entrega** | Define `ENV_SERVICE_PORT=8080`, `ENV_DB_HOST=pmng-mysql`, `ENV_DB_PORT=3306`, `ENV_DB_NAME=people-dev`, `ENV_DB_USER=root` y `ENV_DB_PASS=root`. En vez de viajar por Git, se sube a Jenkins como credencial *Secret file* con ID `pmng-env` |
 | [`pmng/service/`](pmng/service/) | **Sin cambios** | [`application.properties`](pmng/service/src/main/resources/application.properties) sigue leyendo `DC_SERVICE_PORT`, `DC_DB_HOST`, `DC_DB_PORT`, `DC_DB_NAME`, `DC_DB_USER` y `DC_DB_PASS` |
-| [`pmng/client/main.js`](pmng/client/main.js) | **Nota importante sobre la IP** | En este archivo aparece `const URL = "http://18.235.1.133:8089";`. Si la instancia EC2 cambia de IP pública al reiniciarse (o si se desea que sea dinámica como en Compose con ``const URL = `http://${window.location.hostname}:8089`;``), debe actualizarse antes de hacer `git push` para que el navegador apunte a la IP activa |
+| [`pmng/client/main.js`](pmng/client/main.js) | **Configuración de la API** | El acceso directo al cliente usa el puerto `8089` del mismo host. Al servirlo bajo `/pmng/`, el navegador consulta `/pmng-api/people`. Consulta la [guía del proxy HTTPS](../2.%20Webhook%20de%20Jenkins%20y%20certificados%20con%20Nginx/04%20-%20Conectar%20el%20frontend%20de%20PMNG%20con%20la%20API%20por%20HTTPS.md). |
 
 ---
 

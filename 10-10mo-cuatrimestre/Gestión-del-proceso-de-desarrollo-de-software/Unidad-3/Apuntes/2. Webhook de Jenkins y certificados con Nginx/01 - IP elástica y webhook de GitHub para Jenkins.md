@@ -75,8 +75,6 @@ Al recibir el aviso en `/github-webhook/`, el plugin hace que Jenkins consulte G
 3. Pulsa **Commit changes** y confirma el commit directamente en `test`. Al guardar desde GitHub, el cambio queda publicado en el repositorio remoto y se genera el evento `push`.
 4. Revisa **Recent Deliveries** en GitHub y, en Jenkins, **GitHub Hook Log**, el historial **Builds** y la consola de la ejecución. Si hubo entrega pero no hay una ejecución nueva, comprueba que el repositorio y la rama coincidan con la configuración del job.
 
-![Edición del archivo client/index.html en la rama test](imagenes/17-github-editar-index.webp)
-![Se agrega un elemento span vacío al HTML](imagenes/18-github-cambio-span.webp)
 ![Confirmación de un commit directamente en la rama test](imagenes/19-github-commit-rama-test.webp)
 ![Historial de Jenkins con el build 8 en curso y ejecuciones anteriores exitosas](imagenes/16-jenkins-build-en-curso.webp)
 

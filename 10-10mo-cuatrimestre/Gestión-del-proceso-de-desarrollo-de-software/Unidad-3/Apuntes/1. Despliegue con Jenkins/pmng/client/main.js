@@ -1,4 +1,6 @@
-const URL = "http://18.235.1.133:8089";
+const URL = window.location.pathname.startsWith('/pmng/')
+    ? '/pmng-api'
+    : `http://${window.location.hostname}:8089`;
 
 const findAll = async () => {
     let tbody = document.getElementById('tbody');

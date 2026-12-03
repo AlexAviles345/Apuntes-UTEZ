@@ -32,7 +32,7 @@ La última salida muestra `5173:80` para el cliente. `5173` es el puerto publica
 
 ## 3. Sustituir el archivo de prueba por la configuración HTTPS
 
-La [plantilla HTTPS](environment/nginx/default.https.conf.example) reproduce los dos bloques de la clase con un dominio de ejemplo. El Compose sigue montando `./nginx/default.conf`, así que copia el contenido de la plantilla a ese archivo en EC2. Sustituye las cuatro apariciones de `mi-subdominio.duckdns.org` por tu dominio, incluidas las dos rutas del certificado. En la captura se usó `alex-aws.duckdns.org`.
+La [plantilla HTTPS](environment/nginx/default.https.conf.example) contiene los bloques HTTP y HTTPS que necesita el dominio, con las rutas del cliente y de la API. El Compose monta `./nginx/default.conf`, así que copia el contenido de la plantilla a ese archivo en EC2. Sustituye las cuatro apariciones de `mi-subdominio.duckdns.org` por tu dominio, incluidas las dos rutas del certificado. En la captura se usó `alex-aws.duckdns.org`.
 
 ```bash
 cd ~/environment
@@ -90,8 +90,8 @@ La primera petición debe mostrar `301` y una cabecera `Location` con HTTPS. La 
 
 La sesión comprobó la carga de la interfaz del cliente. En los contenedores activos de la captura aparecen `nginx`, `certbot` y `pmng-cliente`. `pmng-servicios` y `pmng-persistance` figuraban detenidos en la lista anterior. La evidencia termina con el formulario visible. Verificar que carga y guarda nombres requiere comprobar el frontend, la API y MySQL juntos.
 
-En la copia de PMNG del apunte de Jenkins, el HTML carga `/main.js` desde la raíz y el JavaScript usa una API por HTTP en el puerto `8089`. Para probar el CRUD bajo `/pmng/` con ese código hay que servir el script dentro del prefijo, por ejemplo con `src="./main.js"` desde `/pmng/`, y dirigir las peticiones a una ruta HTTPS que llegue al backend. La configuración de clase deja `/pmng/` como proxy del cliente. [HTML del cliente](../1.%20Despliegue%20con%20Jenkins/pmng/client/index.html) · [JavaScript del cliente](../1.%20Despliegue%20con%20Jenkins/pmng/client/main.js).
+El cliente carga su JavaScript con `src="./main.js"`. Para consultar y registrar personas desde el mismo dominio, configura la ruta `/pmng-api/` y levanta MySQL y el backend. [Guía para conectar el frontend con la API](04%20-%20Conectar%20el%20frontend%20de%20PMNG%20con%20la%20API%20por%20HTTPS.md).
 
 El bucle de Certbot sigue comprobando renovaciones. Nginx debe recargar la configuración después de una renovación para usar el certificado nuevo. Las capturas de esta sesión muestran el reinicio de Nginx al activar HTTPS.
 
-[Volver al índice](README.md) · [Volver a la emisión del certificado](02%20-%20Gu%C3%ADa%20de%20Nginx%20y%20Certbot%20con%20DuckDNS.md)
+[Volver al índice](README.md) · [Conectar el frontend con la API](04%20-%20Conectar%20el%20frontend%20de%20PMNG%20con%20la%20API%20por%20HTTPS.md)
