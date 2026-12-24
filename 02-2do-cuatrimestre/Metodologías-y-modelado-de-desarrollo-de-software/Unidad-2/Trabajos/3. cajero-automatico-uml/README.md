@@ -32,11 +32,17 @@ Modelar un cajero automático según estas reglas:
 |---|---|
 | ![Actividades para consultar saldo y movimientos](imagenes/04-actividades-consultar.webp) | ![Actividades para transferir dinero o recargar un teléfono](imagenes/05-actividades-transferir-o-recargar.webp) |
 
-Son la segunda versión. En la primera, las dos salidas de una decisión del depósito con cheque decían «Cantidad válida», y las dos de otra, «Operación aceptada». Quedó corregido.
+Son la segunda versión. En la primera, las dos salidas de una decisión del depósito con cheque decían «Cantidad válida», y las dos de otra, «Operación aceptada». Quedó corregido:
+
+![Primera versión del depósito, con etiquetas repetidas en el camino del cheque](imagenes/14-primera-version-depositar.webp)
 
 ## Clases
 
 ![Clases Cuenta, Tarjeta, Cliente, Depósito, Transferencia y otras](imagenes/06-clases.webp)
+
+El primer borrador tenía solo tres clases, todavía sin relaciones:
+
+![Primer borrador con las clases Usuario, Cliente y NoCliente](imagenes/15-primera-version-clases.webp)
 
 ## Secuencia
 
