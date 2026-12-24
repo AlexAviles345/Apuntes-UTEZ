@@ -2,6 +2,8 @@
 
 Tienda de joyería hecha con JavaFX. Tiene cuentas de cliente y administrador, catálogo, carrito, descuentos y una pantalla de gestión.
 
+Los requerimientos y los diagramas están en [Análisis de una joyería](../../Metodologías-y-modelado-de-desarrollo-de-software/Proyecto-integrador/README.md).
+
 | Catálogo | Artículo con descuento |
 |---|---|
 | ![Catálogo con nueve joyas por página y un menú superior](imagenes/02-catalogo.webp) | ![Detalle de un collar con el precio anterior y el precio con 20 % de descuento](imagenes/03-articulo.webp) |
