@@ -1,0 +1,171 @@
+/*CUERPO De las 2 interfaces Ingresar Correo y Ingresar Codigo*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Exo';
+    src: url('../fonts/Exo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Inter';
+    background: #62a88a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    margin: 0;
+}
+img{
+    width: 250px;
+    height: auto;
+    margin: auto;
+    display: block;
+    margin-top: 35%;
+    margin-bottom: 70px;
+}
+
+/* Interface Ingresar correo electronico */
+h1{
+    text-align:start;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.Contenido{
+    width: 593px;
+    height: 250px;
+    padding: 3%;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.800);
+    border-radius: 20px;
+}
+.Contenido{
+    font-family: 'Inter';
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 450;
+}
+.from__email{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+input{
+    border: 1px solid grey;
+}
+.email{
+    width: 70%;
+    height: 50px;
+    padding-left: 10px;
+    font-size: 15px;
+    background: none;
+    border: 0%;
+    border-radius: 15px;
+}
+
+/* Interface ingresar codigo de seguridad */
+h2{
+    text-align: start;
+    font-size: 15px;
+    margin: 5px;
+}
+.from__codigo{
+    display: flex;
+    margin: 30px;
+    justify-content: space-between;
+    margin-top: 35px;
+}
+.no_recivio, .volver_enviar{
+    font-size: 12px;
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
+.volver_enviar{
+    color: blue;
+}
+.codigo{
+    width: 50%;
+    height: 50px;
+    padding-left: 10px;
+    font-size: 15px;
+    background: none;
+    border: 0%;
+    border-radius: 15px;
+}
+
+/* Botones Cancelar y Continuar */
+.from_boton{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 30px;
+}
+.cancelar{
+    text-align: center;
+    text-decoration: none;
+    background: rgba(245, 245, 245, 0.842);
+    width: 150px;
+    border-radius: 15px;
+    padding: 15px 15px;
+    color: black;
+    font-size: 10px;
+}
+.cancelar:hover{
+    background: rgba(0, 0, 0, 0.050);
+}
+.continuar{
+    background: #62A88A;
+    width: 150px;
+    border-radius: 15px;
+    padding: 15px 15px;
+    color: white;
+    border: none;
+    font-size: 10px;
+}
+.continuar:hover{
+    background: rgb(71, 121, 104);
+}
+
+/* Responsiveness */
+@media (max-width: 600px) {
+    .Contenido {
+        width: 100%;
+        height: auto;
+    }
+
+    .from__codigo {
+        flex-direction: column;
+    }
+
+    .codigo {
+        width: 100%;
+    }
+
+    .from_boton {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cancelar, .continuar {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    img {
+        width: 150px;
+        margin-top: 20%;
+        margin-bottom: 40px;
+    }
+}

@@ -1,0 +1,119 @@
+/*CUERPO*/
+body{
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Exo';
+    src: url('../fonts/Exo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+.barra-superior {
+    display: flex;
+    position: fixed; /* Fijar la barra de navegación */
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #96D4C2;
+    width: 100%; /* Asegurarse de que ocupe todo el ancho */
+    height: 2.8rem;
+    top: 0; /* Fijar en la parte superior */
+    z-index: 1000; /* Asegurarse de que esté encima de otros elementos */
+}
+.logo {
+    max-height: max-content;
+    margin-right: 5%;
+}
+.nav-list {
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+    list-style-type: none; /*Quita las viñetas a la lista de menus*/
+    display: flex;
+    gap: 3rem; /*Espaciado entre elementos de la lista*/
+    flex-direction: column;
+    background-color: #049474;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.3);
+    position: fixed;
+    padding: 4rem;
+    top: 0;
+    left: 0;
+    margin: 0;
+    bottom: 0%;
+}
+.nav-list li a {
+    font-family: 'Inter';
+    text-decoration: none; /*Quita el subrrayado de link*/
+    color: aliceblue;
+}
+.nav-list.visible{
+    opacity: 1;
+    visibility: visible;
+}
+.encabezado{
+    display:flex;
+    align-items: center;
+    max-height: max-content;
+    margin-left: 3%;
+}
+.titulo{
+    display: flex;
+    margin-left: 1.3rem;
+    font-size: 1.8rem;
+    font-family: 'Exo';
+}
+@media (max-width: 800px){
+    .logo{
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    .titulo{
+        font-size: clamp(0.8rem, 4vw, 1.8rem);
+    }
+}
+
+/*---------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*Elementos*/
+h2{
+    font-family: 'Exo';
+    margin-top: 150px;
+    margin-left: 200px;
+}
+.contenido{
+    display: flex;
+    margin-left: 70px;
+    height: 100%;
+    width: 90%;
+}
+.tramite{
+    margin-left: 130px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    height: 100px;
+    width: 400px;
+}
+
+button{
+    background-color: #0018ed41;
+    border: none;
+}
+
+button, p{
+    font-family: 'Exo';
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Alinea los elementos al inicio verticalmente */
+    align-items: flex-start; /* Alinea los elementos al inicio horizontalmente */
+    margin-top: 5px;
+    text-decoration: none;
+}
+

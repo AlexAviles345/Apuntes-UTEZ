@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffffff;
+}
+
+
+/* Fuentes */
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../../fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Exo';
+    src: url('../../fonts/Exo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    background-color: rgb(255, 255, 255);
+}
+
+.buscador, .alumno {
+    width: 70vw;
+    margin: auto;
+    padding-top: 50px;
+    background-color: rgb(255, 255, 255);
+}
+
+.buscador label {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.buscador input {
+    width: 300px;
+    padding: 3px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px 0px 0px 0px;
+    min-width: 10%;
+}
+
+.buscador button {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 0px;
+    margin: 10px 0px 0px 0px;
+    background-color: #285BDE;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 20px;
+    width: 100px;
+}
+
+.alumno {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: start;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #D9D9D9;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    justify-content: space-between;
+}
+
+.alumno__datos {
+    display: flex;
+    flex-direction: column;
+}
+
+.alumno__inputs {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 50px;
+}
+
+select {
+    padding: 6px;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    min-width: 10%;
+    width: 200px;
+}
+
+.boton {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: #285BDE;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    width: 200px;
+}
+
+.boton:hover {
+    background-color: #5a87f7;
+}
+
+.Ver_perfil {
+    padding: 6px;
+    background-color: #64B49C;
+    width: 200px;
+    color: white;
+    border-radius: 50px;
+    border: 1px solid black;
+
+}
+
+
+@media (max-width: 600px) {
+    .buscador button{
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .buscador input {
+        width: 100%;
+    }
+
+    .logo {
+        display: none;
+    }
+}
+
+
+/* Barrita de arriba */
+
+.barra-superior {
+    display: flex;
+    position: fixed; /* Fijar la barra de navegación */
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #96D4C2;
+    width: 100%; /* Asegurarse de que ocupe todo el ancho */
+    height: 4.8rem;
+    top: 0; /* Fijar en la parte superior */
+    z-index: 1000; /* Asegurarse de que esté encima de otros elementos */
+}
+
+
+.logo {
+    max-height: max-content;
+    margin-right: 4.7%;
+}
+
+.nav-list {
+
+    opacity: 0;
+    visibility: hidden;
+
+    z-index: 1000;
+    list-style-type: none; /*Quita las viñetas a la lista de menus*/
+    display: flex;
+    gap: 3rem; /*Espaciado entre elementos de la lista*/
+    flex-direction: column;
+    background-color: #049474;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.3);
+    position: fixed;
+    padding: 4rem;
+    top: 0;
+    left: 0;
+    margin: 0;
+    bottom: 0%;
+}
+
+.nav-list li a {
+    font-family: 'Inter';
+    text-decoration: none; /*Quita el subrrayado de link*/
+    color: aliceblue;
+}
+
+.nav-list.visible{
+    opacity: 1;
+    visibility: visible;
+}
+
+.encabezado{
+    display:flex;
+    align-items: center;
+    max-height: max-content;
+    margin-left: 3%;
+}
+
+.titulo{
+    display: flex;
+    text-wrap:nowrap; /* Ayuda a que el texto no se divida en varias lineas*/
+    margin-left: 1.3rem;
+    font-size: 1.8rem;
+    font-family: 'Exo';
+    margin-bottom: 0rem;
+    font-weight: bold;
+}
+
+.cerrar-menu{
+    width: 30%;
+    padding: auto;
+    margin-bottom: 1rem;
+    margin-left: -15%;
+}
+
+.abrir-menu, .cerrar-menu{
+    display: flex;
+    padding: 1% ;
+    cursor: pointer;
+    border: none;
+    background-color: #049474;
+}
+
+.cerrar-menu:hover, li:hover {
+    background-color: #03745b;
+}
+
+.abrir-menu:hover {
+    background-color: #0b6955;
+}
+
+.icono{
+    width: 2.5rem; /* Ajusta el tamaño del icono según sea necesario */
+    height: 2.5rem;
+  }

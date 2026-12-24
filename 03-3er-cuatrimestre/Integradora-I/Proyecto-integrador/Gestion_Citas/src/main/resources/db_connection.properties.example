@@ -1,0 +1,14 @@
+# Copia este archivo como db_connection.properties, en esta misma carpeta, y cambia los valores.
+# No subas db_connection.properties al repositorio.
+
+# Clase del conector de MySQL. No se cambia.
+driver=com.mysql.cj.jdbc.Driver
+
+# Servidor, puerto y base de datos. El puerto de MySQL suele ser 3306.
+url=jdbc:mysql://localhost:3306/gestion_citas
+
+# Usuario de MySQL con permisos sobre la base. Obligatorio.
+username=tu_usuario
+
+# Contraseña de ese usuario. Obligatoria.
+password=cambia_esta_contrasena

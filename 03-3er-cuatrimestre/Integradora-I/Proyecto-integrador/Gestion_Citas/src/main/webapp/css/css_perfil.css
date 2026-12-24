@@ -1,0 +1,381 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Exo';
+    src: url('../fonts/Exo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+.barra-superior {
+    display: flex;
+    position: fixed; /* Fijar la barra de navegación */
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #96D4C2;
+    width: 100%; /* Asegurarse de que ocupe todo el ancho */
+    height: 2.8rem;
+    top: 0; /* Fijar en la parte superior */
+    z-index: 1000; /* Asegurarse de que esté encima de otros elementos */
+}
+
+
+.logo {
+    max-height: max-content;
+    margin-right: 5%;
+}
+
+.nav-list {
+
+    opacity: 0;
+    visibility: hidden;
+
+    z-index: 1000;
+    list-style-type: none; /*Quita las viñetas a la lista de menus*/
+    display: flex;
+    gap: 3rem; /*Espaciado entre elementos de la lista*/
+    flex-direction: column;
+    background-color: #049474;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.3);
+    position: fixed;
+    padding: 4rem;
+    top: 0;
+    left: 0;
+    margin: 0;
+    bottom: 0%;
+}
+
+.nav-list li a {
+    font-family: 'Inter';
+    text-decoration: none; /*Quita el subrrayado de link*/
+    color: aliceblue;
+}
+
+.nav-list.visible{
+    opacity: 1;
+    visibility: visible;
+}
+
+.encabezado{
+    display:flex;
+    align-items: center;
+    max-height: max-content;
+    margin-left: 3%;
+}
+
+.titulo{
+    display: flex;
+    text-wrap:nowrap; /* Ayuda a que el texto no se divida en varias lineas*/
+    margin-left: 1.3rem;
+    font-size: 1.8rem;
+    font-family: 'Exo';
+}
+
+.cerrar-menu{
+    width: 30%;
+    padding: auto;
+    margin-bottom: 1rem;
+    margin-left: -15%;
+}
+
+.abrir-menu, .cerrar-menu{
+    display: flex;
+    padding: 1% ;
+    cursor: pointer;
+    border: none;
+    background-color: #049474;
+}
+
+.cerrar-menu:hover, li:hover {
+    background-color: #03745b;
+}
+
+.abrir-menu:hover {
+    background-color: #0b6955;
+}
+
+.icono{
+    width: 2.5rem; /* Ajusta el tamaño del icono según sea necesario */
+    height: 2.5rem;
+}
+
+
+
+
+
+/* --------------------------------------------------- */
+
+
+
+/* Estas clases son para el contenido de toda la página*/
+
+.contenido {
+    font-family: 'Inter', 'Regular';
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 3rem;
+}
+
+.contenido-centrado{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.contenido-columnas {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+
+.ancho-pantalla{
+    padding-left: 5%;
+    padding-right: 5%;
+    width: 100%;
+}
+
+.tamaño-columna{
+    width: 10rem;
+}
+
+.texto {
+    display: contents;
+    display: block; /* Asegura que los párrafos sean elementos de bloque */
+}
+
+.texto div {
+    margin: 4rem 0;
+}
+
+
+/* Estos son los estilos para las opciones de citas pendientes*/
+.opciones-citas{
+    background-color: #D9D9D9;
+    padding: 1.5rem 2rem 1.5rem 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+.contenedor1{
+    display: flex;
+    flex-direction: column;
+}
+
+.boton1-opc-list {
+    background-color: #96D4C2;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 5px;
+
+    font-family: 'Inter';
+    font-weight: bold;
+    font-size: 0.8rem;
+    color: #000000;
+    cursor: pointer;
+}
+
+.boton1-opc-list:hover {
+    background-color: #78a598;
+}
+
+.boton2-opc-list{
+    color: #ffffff;
+    background-color: #FF0404;
+}
+
+.boton2-opc-list:hover {
+    color: #c2c2c2;
+    background-color: #a33636;
+}
+
+.separacion-opciones {
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+.texto-grande{
+    font-size: 1.6rem;
+    color: #c2c2c2;
+}
+
+
+
+/* Sirven para los campos a llenar en un formulario, como el inicio de sesion */
+
+.campos{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.just-columnas{
+    justify-content: space-between;
+}
+
+.separacion1 {
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.separacion2 {
+    padding-left: 8rem;
+    /*padding-right: 3rem;*/
+}
+
+.separacion3{
+    margin-right: 25%;
+}
+
+.separacion-items{
+    padding-left: 20%;
+}
+
+.primer-contenido{
+    padding-top: 8rem;
+}
+
+.primer-contenido2{
+    padding-top: 4rem;
+}
+
+.nuevo-contenido{
+    padding-top: 3rem;
+}
+
+.separar-contenido{
+    padding-bottom: 1rem;
+}
+
+.img-perfil{
+    min-width: 15rem;
+    padding: 1rem 0%;
+}
+
+.label1 {
+    font-family: 'Inter';
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+
+.etiqueta{
+    font-family: 'Inter';
+    font-weight: normal;
+    font-size: 1.1rem;
+}
+
+.titulo-texto{
+    font-size: 1.8rem;
+}
+
+
+/* Diseño de botones */
+
+.boton1 {
+    background-color: #96D4C2;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 5px;
+
+    font-family: 'Inter';
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #000000;
+    cursor: pointer;
+}
+
+.boton1:hover {
+    background-color: #78a598;
+}
+
+
+/* Diseño de mensajes con colores*/
+
+.aprobado {
+    color: #079404;
+    font-weight: bold;
+}
+
+.denegado {
+    color: #FF0404;
+    font-weight: bold;
+}
+
+.colapsar p{
+    display:inline;
+}
+
+
+@media (max-width: 800px){
+
+    .contenido{
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .contenido-columnas {
+        padding-top: 1rem;
+    }
+
+
+    .img-perfil{
+        max-width: 5rem;
+    }
+
+    .separacion-items{
+        padding-left: 0;
+    }
+
+    .separacion2 {
+        padding-left: 0;
+    }
+
+    .logo{
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    .titulo{
+        font-size: clamp(0.8rem, 4vw, 1.8rem);
+    }
+
+    .boton1{
+        max-width: 15rem;
+    }
+
+    .separacion3{
+        margin-right: 0%;
+    }
+
+    .colapsar{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .opciones-citas{
+        flex-direction: column;
+    }
+
+    .boton1-opc-list {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+
+}
+

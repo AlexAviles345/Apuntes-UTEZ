@@ -1,0 +1,326 @@
+body{
+    font-family: 'Inter', 'Regular';
+    margin: 0px;
+    padding: 0px;
+    line-height: 1.6;
+}
+/* Fuentes */
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../../fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Exo';
+    src: url('../../fonts/Exo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Media Queries */
+@media (max-width: 1200px) {
+    .container {
+        width: 95%;
+    }
+
+    #drop-area {
+        padding: 15px;
+    }
+
+    .file-item {
+        max-width: 100px;
+    }
+
+    .file-item span {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 768px) {
+    .file-item {
+        max-width: 80px;
+    }
+
+    .file-item span {
+        font-size: 10px;
+    }
+
+    #drop-area {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .file-item {
+        max-width: 60px;
+    }
+
+    .file-item span {
+        font-size: 9px;
+    }
+
+    #drop-area {
+        padding: 5px;
+    }
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Exo';
+    src: url('../fonts/Exo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+.barra-superior {
+    display: flex;
+    position: fixed; /* Fijar la barra de navegación */
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #96D4C2;
+    width: 100%; /* Asegurarse de que ocupe todo el ancho */
+    height: 2.8rem;
+    top: 0; /* Fijar en la parte superior */
+    z-index: 1000; /* Asegurarse de que esté encima de otros elementos */
+}
+.logo {
+    max-height: max-content;
+    margin-right: 5%;
+}
+.nav-list {
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+    list-style-type: none; /*Quita las viñetas a la lista de menus*/
+    display: flex;
+    gap: 3rem; /*Espaciado entre elementos de la lista*/
+    flex-direction: column;
+    background-color: #049474;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.3);
+    position: fixed;
+    padding: 4rem;
+    top: 0;
+    left: 0;
+    margin: 0;
+    bottom: 0%;
+}
+.nav-list li a {
+    font-family: 'Inter', 'Regular';
+    text-decoration: none; /*Quita el subrrayado de link*/
+    color: aliceblue;
+}
+.nav-list.visible{
+    opacity: 1;
+    visibility: visible;
+}
+.encabezado{
+    display:flex;
+    align-items: center;
+    max-height: max-content;
+    margin-left: 3%;
+}
+.titulo{
+    display: flex;
+    text-wrap:nowrap; /* Ayuda a que el texto no se divida en varias lineas*/
+    margin-left: 1.3rem;
+    font-size: 1.8rem;
+    font-family: 'Exo';
+}
+.cerrar-menu{
+    width: 30%;
+    padding: auto;
+    margin-bottom: 1rem;
+    margin-left: -15%;
+}
+.abrir-menu, .cerrar-menu{
+    display: flex;
+    padding: 1% ;
+    cursor: pointer;
+    border: none;
+    background-color: #049474;
+}
+.cerrar-menu:hover, li:hover {
+    background-color: #03745b;
+}
+.abrir-menu:hover {
+    background-color: #0b6955;
+}
+.icono{
+    width: 2.5rem; /* Ajusta el tamaño del icono según sea necesario */
+    height: 2.5rem;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+/*----------------------------------------------------------------*/
+main {
+    font-family: 'Inter', 'Regular';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem;
+}
+form {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    max-width: 600px;
+    width: 100%;
+}
+.label1 {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.titulo-texto {
+    font-size: 1.8rem;
+}
+.etiqueta{
+    font-weight: normal;
+    font-size: 1.1rem;
+}
+.campos {
+    margin-bottom: 1rem;
+}
+.campos div {
+    margin-bottom: 1rem;
+}
+
+
+/*---------------------------------------------------------------------------*/
+#drop-area {
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f0f4f7;
+    transition: all 0.3s ease;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#drop-area .upload-icon {
+    margin-bottom: 20%;
+    margin-top: 20%;
+    font-size: 50px;
+    color: #a0a0a0;
+}
+#drop-area .upload-text {
+    margin-bottom: 20%;
+    margin-top: 20%;
+    font-size: 16px;
+    color: #666;
+    text-align: center;
+    width: 100%;
+}
+.upload-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50%;
+    width: 50%;
+    cursor: pointer;
+}
+#fileList {
+    margin-top: 0px;
+    background-color: #f0f4f7;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 20px;
+}
+.file-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px; /* Ajusta el ancho según sea necesario */
+    text-align: center; /* Centra el texto en el contenedor */
+    overflow: hidden; /* Oculta el desbordamiento del contenido */
+    margin: 10px;/**/
+}
+.file-item i {
+    font-size: 48px;
+    color: #ff0000;
+    margin-bottom:5px;
+}
+.file-item span {
+    text-overflow: ellipsis;/**/
+    overflow: hidden;/**/
+    color: #333;/**/
+    text-align: center;
+    word-break: break-word;
+    font-size: 12px;
+    white-space: nowrap;/**/
+}
+.file-item button {
+    margin-top: 5px;
+    background-color: transparent;
+    border: none;
+    color: red;
+    cursor: pointer;
+}
+
+/* Estilos específicos para el calendario */
+#calendar {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 10px;
+}
+.fc {
+    font-size: 0.875em;
+}
+.fc-toolbar {
+    font-size: 0.875em;
+}
+.fc-daygrid-day-number {
+    font-size: 0.75em;
+}
+
+
+/* Diseño de botones */
+
+.contenido-centrado {
+    display: flex;
+    justify-content: center; /* Centra el botón horizontalmente */
+}
+.boton1 {
+    display: flex;
+    align-items: center;
+    background-color: #4a90e2;
+    border: none;
+    color: white;
+    padding: 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 50%;
+    font-weight: bold;
+}
+.boton1:hover {
+    background-color: #357abd;
+}
+select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/*-----------------------------------------------------------------------*/
+
+

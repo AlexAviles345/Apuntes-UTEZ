@@ -1,0 +1,199 @@
+/* Fuentes */
+@font-face {
+    font-family: 'Inter';
+    src: url('../../fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Exo';
+    src: url('../../fonts/Exo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+main {
+    font-family: 'Inter', 'Regular';
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 6rem;
+}
+
+/* Estilos del main */
+main {
+    padding-top: 6rem;
+}
+
+/* Estilos del cuerpo del formulario */
+.cuerpo {
+    margin: 30px 0;
+}
+
+/* Estilos de los encabezados dentro del formulario */
+.cuerpo h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 450;
+}
+
+/* Estilos del formulario */
+.form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    justify-content:center;
+}
+
+/* Estilos de los inputs dentro del formulario */
+.input {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.input label {
+    font-weight: 500;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+
+.input input, .input select {
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    height: 35px;
+    padding: 5px 10px;
+    color: #333;
+}
+
+
+
+/* Estilos responsivos */
+@media (max-width: 600px) {
+    .form {
+        flex-wrap: wrap;
+    }
+
+    .input {
+        margin-bottom: 10px;
+        width: 80%;
+    }
+
+    .logo {
+        display: none;
+    }
+
+    a {
+        margin-right: 35px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .logo {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+/* Estilos de la barra superior */
+.barra-superior {
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #96D4C2;
+    width: 100%;
+    height: 4.8rem;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Estilos del logo */
+.logo {
+    max-height: max-content;
+    margin-right: 4.7%;
+}
+
+/* Estilos de la lista de navegación */
+.nav-list {
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+    list-style-type: none;
+    display: flex;
+    gap: 3rem;
+    flex-direction: column;
+    background-color: #049474;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.3);
+    position: fixed;
+    padding: 4rem;
+    top: 0;
+    left: 0;
+    margin: 0;
+    bottom: 0;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.nav-list.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Estilos del encabezado */
+.encabezado {
+    display: flex;
+    align-items: center;
+    max-height: max-content;
+    margin-left: 3%;
+}
+
+/* Estilos del título */
+.titulo {
+    display: flex;
+    white-space: nowrap;
+    margin-left: 1.3rem;
+    font-size: 1.8rem;
+    font-family: 'Exo', sans-serif;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+/* Estilos del botón para cerrar el menú */
+.cerrar-menu {
+    width: 30%;
+    margin-bottom: 1rem;
+    margin-left: -15%;
+}
+
+/* Estilos del botón para abrir y cerrar el menú */
+.abrir-menu, .cerrar-menu {
+    display: flex;
+    padding: 1%;
+    cursor: pointer;
+    border: none;
+    background-color: #049474;
+}
+
+.cerrar-menu:hover, li:hover {
+    background-color: #03745b;
+}
+
+.abrir-menu:hover {
+    background-color: #0b6955;
+}
+
+/* Estilos del icono */
+.icono {
+    width: 2.5rem;
+    height: 2.5rem;
+}
