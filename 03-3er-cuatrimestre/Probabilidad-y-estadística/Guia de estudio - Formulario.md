@@ -54,7 +54,7 @@ Rango: $V_{max} - V_{min}$. Desviación media: $\sum \lvert x - \bar{x} \rvert /
 | $\in$ | Pertenece a | $\varnothing$ | Conjunto vacío |
 | $\mid$ | Tal que, o «dado que» | $\overline{A}$ | Complemento de $A$ |
 | $\cup$ | Unión | $n(A)$ | Número de elementos de $A$ |
-| $\cap$ | Intersección | $\mathbb{N}, \mathbb{Z}, \mathbb{R}$ | Naturales, enteros y reales |
+| $\cap$ | Intersección | ℕ, ℤ, ℝ | Naturales, enteros y reales |
 
 ### Conteo
 
