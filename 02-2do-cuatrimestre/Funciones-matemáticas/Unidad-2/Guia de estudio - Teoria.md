@@ -395,9 +395,7 @@ Por el signo entre los cuadrados: la elipse los suma y la hipérbola los resta.
 
 La pendiente perpendicular a 3 es $-1/3$:
 
-```math
-y + 1 = -\frac{1}{3}(x - 2) \quad \Rightarrow \quad 3y + 3 = -x + 2 \quad \Rightarrow \quad x + 3y + 1 = 0
-```
+$y + 1 = -\dfrac{1}{3}(x - 2) \quad \Rightarrow \quad 3y + 3 = -x + 2 \quad \Rightarrow \quad x + 3y + 1 = 0$
 
 </details>
 
@@ -418,9 +416,7 @@ Se despeja del promedio: $x = 2(3) - (-1) = 7$ y $y = 2(1) - 4 = -2$. Es (7, −
 - Centro: el punto medio, (1, 5).
 - Radio: la mitad de la distancia, $\sqrt{64 + 36} / 2 = 5$.
 
-```math
-(x - 1)^2 + (y - 5)^2 = 25
-```
+$(x - 1)^2 + (y - 5)^2 = 25$
 
 </details>
 
@@ -431,13 +427,9 @@ Se despeja del promedio: $x = 2(3) - (-1) = 7$ y $y = 2(1) - 4 = -2$. Es (7, −
 
 Se completan cuadrados:
 
-```math
-4(x^2 - 4x + 4) + 9(y^2 + 2y + 1) = 11 + 16 + 9 = 36
-```
+$4(x^2 - 4x + 4) + 9(y^2 + 2y + 1) = 11 + 16 + 9 = 36$
 
-```math
-\frac{(x - 2)^2}{9} + \frac{(y + 1)^2}{4} = 1
-```
+$\dfrac{(x - 2)^2}{9} + \dfrac{(y + 1)^2}{4} = 1$
 
 Es una elipse horizontal con centro (2, −1), $a = 3$, $b = 2$ y $c = \sqrt{5} = 2.24$. Vértices (5, −1) y (−1, −1). Focos (4.24, −1) y (−0.24, −1).
 
@@ -450,9 +442,7 @@ Es una elipse horizontal con centro (2, −1), $a = 3$, $b = 2$ y $c = \sqrt{5} 
 
 El foco está 2 unidades a la derecha del vértice, así que $p = 2$ y abre a la derecha:
 
-```math
-(y - 2)^2 = 8(x - 1)
-```
+$(y - 2)^2 = 8(x - 1)$
 
 Su directriz es $x = -1$.
 

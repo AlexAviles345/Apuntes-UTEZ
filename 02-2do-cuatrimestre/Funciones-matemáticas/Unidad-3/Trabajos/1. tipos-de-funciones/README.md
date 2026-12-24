@@ -32,10 +32,10 @@ Las gráficas originales se hicieron en GeoGebra. Estas se generan con [`grafica
 
 | Función | Dominio | Rango | Puntos importantes |
 |---|:---:|:---:|---|
-| $f(x) = 4$ | $\mathbb{R}$ | Solo el 4 | Corta al eje y en 4 |
-| $f(x) = \frac{1}{2}x + 3$ | $\mathbb{R}$ | $\mathbb{R}$ | Cero en −6, corta al eje y en 3 |
-| $f(x) = 3x^2 - 5x + 5$ | $\mathbb{R}$ | $[2.92, \infty)$ | Vértice (0.83, 2.92), sin ceros reales |
-| $f(x) = x^3 - 7x^2 + 12x - 7$ | $\mathbb{R}$ | $\mathbb{R}$ | Cero en 4.81, máximo local (1.13, −0.94), mínimo local (3.54, −7.88) |
+| $f(x) = 4$ | ℝ | Solo el 4 | Corta al eje y en 4 |
+| $f(x) = \frac{1}{2}x + 3$ | ℝ | ℝ | Cero en −6, corta al eje y en 3 |
+| $f(x) = 3x^2 - 5x + 5$ | ℝ | $[2.92, \infty)$ | Vértice (0.83, 2.92), sin ceros reales |
+| $f(x) = x^3 - 7x^2 + 12x - 7$ | ℝ | ℝ | Cero en 4.81, máximo local (1.13, −0.94), mínimo local (3.54, −7.88) |
 | $f(x) = \sqrt{x + 4}$ | $[-4, \infty)$ | $[0, \infty)$ | Empieza en (−4, 0), corta al eje y en 2 |
 | $f(x) = \dfrac{x + 3}{x - 2}$ | Todos menos 2 | Todos menos 1 | Cero en −3, asíntotas $x = 2$ y $y = 1$ |
 
@@ -51,9 +51,9 @@ Las gráficas originales se hicieron en GeoGebra. Estas se generan con [`grafica
 
 | Función | Dominio | Rango | Puntos importantes |
 |---|:---:|:---:|---|
-| $f(x) = 6^x$ | $\mathbb{R}$ | $(0, \infty)$ | Pasa por (0, 1) y (1, 6), asíntota $y = 0$ |
-| $f(x) = \log_{10}(3x + 2)$ | $(-2/3, \infty)$ | $\mathbb{R}$ | Cero en −1/3, corta al eje y en 0.30, asíntota $x = -2/3$ |
-| $f(x) = \cos(2x + 9)$ | $\mathbb{R}$ | $[-1, 1]$ | Se repite cada $\pi$, máximo en $x = -4.5$, corta al eje y en −0.91 |
+| $f(x) = 6^x$ | ℝ | $(0, \infty)$ | Pasa por (0, 1) y (1, 6), asíntota $y = 0$ |
+| $f(x) = \log_{10}(3x + 2)$ | $(-2/3, \infty)$ | ℝ | Cero en −1/3, corta al eje y en 0.30, asíntota $x = -2/3$ |
+| $f(x) = \cos(2x + 9)$ | ℝ | $[-1, 1]$ | Se repite cada $\pi$, máximo en $x = -4.5$, corta al eje y en −0.91 |
 
 ### De dónde salen algunos valores
 

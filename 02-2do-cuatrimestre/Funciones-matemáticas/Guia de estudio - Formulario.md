@@ -28,9 +28,9 @@ Fórmulas de las tres unidades. La explicación y los ejemplos están en la guí
 | Sector circular | $2r + \dfrac{\alpha}{360} 2 \pi r$ | $\dfrac{\alpha}{360} \pi r^2$ |
 | Corona circular | $2 \pi (R + r)$ | $\pi (R^2 - r^2)$ |
 
-**Triángulo con dos lados y el ángulo entre ellos:** $A = \dfrac{a b \sin C}{2}$
+**Triángulo con dos lados y el ángulo entre ellos:** $A = \dfrac{a b \cdot \sin C}{2}$
 
-**Apotema de un polígono regular:** $a = \dfrac{L}{2 \tan(180^\circ / n)}$
+**Apotema de un polígono regular:** $a = \dfrac{L}{2 \cdot \tan(180^\circ / n)}$
 
 **Fórmula de Herón**, el área de un triángulo con sus tres lados:
 
@@ -64,7 +64,7 @@ $A_b$ y $P_b$ son el área y el perímetro de la base, $a_p$ la apotema de una c
 
 | Ley de senos | Ley de cosenos | Ángulo con los tres lados |
 |:---:|:---:|:---:|
-| $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$ | $a^2 = b^2 + c^2 - 2 b c \cos A$ | $\cos A = \dfrac{b^2 + c^2 - a^2}{2 b c}$ |
+| $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$ | $a^2 = b^2 + c^2 - 2 b c \cdot \cos A$ | $\cos A = \dfrac{b^2 + c^2 - a^2}{2 b c}$ |
 
 **Identidades:**
 
@@ -141,7 +141,7 @@ En la parábola, si $p$ es negativa abre hacia abajo o hacia la izquierda.
 | Dato | Fórmula |
 |---|:---:|
 | Magnitud | $\lvert \vec{R} \rvert = \sqrt{R_x^2 + R_y^2}$ |
-| Componentes | $R_x = R \cos \theta$ y $R_y = R \sin \theta$ |
+| Componentes | $R_x = R \cdot \cos \theta$ y $R_y = R \cdot \sin \theta$ |
 | Ángulo | $\theta = \tan^{-1}(R_y / R_x)$. Si $R_x$ es negativa, suma 180° |
 | Suma | $(A_x + B_x, A_y + B_y)$ |
 | Resta | $(A_x - B_x, A_y - B_y)$ |

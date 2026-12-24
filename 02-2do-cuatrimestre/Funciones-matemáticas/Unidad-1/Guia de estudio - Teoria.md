@@ -102,13 +102,13 @@ P = nL \qquad\qquad A = \frac{P \cdot a}{2}
 Si falta la apotema o el lado, se obtiene con el triángulo rectángulo que se forma desde el centro:
 
 ```math
-\theta = \frac{180}{n} \qquad\qquad a = \frac{L}{2 \tan \theta} \qquad\qquad L = 2a \tan \theta
+\theta = \frac{180}{n} \qquad\qquad a = \frac{L}{2 \cdot \tan \theta} \qquad\qquad L = 2a \cdot \tan \theta
 ```
 
 **Ejemplo.** Hexágono de lado 4: $\theta = 180 / 6 = 30$ grados.
 
 ```math
-a = \frac{4}{2 \tan 30^\circ} = 3.464 \qquad\qquad A = \frac{24(3.464)}{2} = 41.57
+a = \frac{4}{2 \cdot \tan 30^\circ} = 3.464 \qquad\qquad A = \frac{24(3.464)}{2} = 41.57
 ```
 
 ## 5. Volumen y área superficial
@@ -254,7 +254,7 @@ Opuesto y adyacente dependen del ángulo que se use. Desde el otro ángulo agudo
 **Ejemplo 1.** A 20 m de un edificio, la punta se ve con un ángulo de 35°. Se conoce el adyacente y se busca el opuesto:
 
 ```math
-\tan 35^\circ = \frac{h}{20} \quad \Rightarrow \quad h = 20 \tan 35^\circ = 14.0 \text{ m}
+\tan 35^\circ = \frac{h}{20} \quad \Rightarrow \quad h = 20 \cdot \tan 35^\circ = 14.0 \text{ m}
 ```
 
 Si el ángulo se midió desde los ojos, falta sumar esa altura.
@@ -307,13 +307,13 @@ a^2 = b^2 + c^2 - 2bc \cos A
 **Ejemplo con senos.** $A = 40^\circ$, $B = 65^\circ$ y $a = 12$:
 
 ```math
-b = \frac{12 \sin 65^\circ}{\sin 40^\circ} = 16.92 \qquad\qquad C = 180^\circ - 40^\circ - 65^\circ = 75^\circ
+b = \frac{12 \cdot \sin 65^\circ}{\sin 40^\circ} = 16.92 \qquad\qquad C = 180^\circ - 40^\circ - 65^\circ = 75^\circ
 ```
 
 **Ejemplo con cosenos.** $b = 8$, $c = 11$ y $A = 37^\circ$:
 
 ```math
-a = \sqrt{8^2 + 11^2 - 2(8)(11) \cos 37^\circ} = \sqrt{44.44} = 6.67
+a = \sqrt{8^2 + 11^2 - 2(8)(11) \cdot \cos 37^\circ} = \sqrt{44.44} = 6.67
 ```
 
 Si $A = 90^\circ$, el coseno vale 0 y la ley de cosenos se convierte en Pitágoras.
@@ -444,9 +444,7 @@ V = \pi (0.6)^2 (1.5) = 1.696 \text{ m}^3 = 1696 \text{ litros}
 
 El ancho es $16k$ y el alto $9k$:
 
-```math
-(16k)^2 + (9k)^2 = 24^2 \quad \Rightarrow \quad k = \frac{24}{\sqrt{337}} = 1.3074
-```
+$(16k)^2 + (9k)^2 = 24^2 \quad \Rightarrow \quad k = \dfrac{24}{\sqrt{337}} = 1.3074$
 
 Ancho: 20.92 pulgadas. Alto: 11.77 pulgadas.
 
@@ -458,7 +456,7 @@ Ancho: 20.92 pulgadas. Alto: 11.77 pulgadas.
 <summary>Ver solución</summary>
 
 ```math
-c = \sqrt{7^2 + 10^2 - 2(7)(10) \cos 48^\circ} = 7.44 \text{ m} \qquad A = \frac{7(10) \sin 48^\circ}{2} = 26.01 \text{ m}^2
+c = \sqrt{7^2 + 10^2 - 2(7)(10) \cdot \cos 48^\circ} = 7.44 \text{ m} \qquad A = \frac{7(10) \cdot \sin 48^\circ}{2} = 26.01 \text{ m}^2
 ```
 
 </details>
@@ -478,18 +476,14 @@ El coseno negativo indica que es obtuso.
 
 </details>
 
-**5.** Simplifica $\cot \alpha \cdot \sin \alpha$ y $(1 - \cos^2 \alpha) \csc \alpha$.
+**5.** Simplifica $\cot \alpha \cdot \sin \alpha$ y $(1 - \cos^2 \alpha) \cdot \csc \alpha$.
 
 <details>
 <summary>Ver solución</summary>
 
-```math
-\cot \alpha \cdot \sin \alpha = \frac{\cos \alpha}{\sin \alpha} \cdot \sin \alpha = \cos \alpha
-```
+$\cot \alpha \cdot \sin \alpha = \dfrac{\cos \alpha}{\sin \alpha} \cdot \sin \alpha = \cos \alpha$
 
-```math
-(1 - \cos^2 \alpha) \csc \alpha = \sin^2 \alpha \cdot \frac{1}{\sin \alpha} = \sin \alpha
-```
+$(1 - \cos^2 \alpha) \cdot \csc \alpha = \sin^2 \alpha \cdot \dfrac{1}{\sin \alpha} = \sin \alpha$
 
 </details>
 
