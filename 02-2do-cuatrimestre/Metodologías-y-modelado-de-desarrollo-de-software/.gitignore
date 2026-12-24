@@ -1,0 +1,15 @@
+# Enterprise Architect
+*.eap
+*.eapx
+*.qea
+*.ldb
+*.bak
+
+# Archivos comprimidos
+*.zip
+*.rar
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
