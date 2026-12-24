@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="33mm"
+   height="33mm"
+   viewBox="0 0 33 33"
+   version="1.1"
+   id="svg367"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="iconoAppDerecha.svg"
+   inkscape:export-filename="iconoAppDerecha.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview369"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="2.6456983"
+     inkscape:cx="65.956122"
+     inkscape:cy="68.601926"
+     inkscape:window-width="1360"
+     inkscape:window-height="705"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1-5" />
+  <defs
+     id="defs364" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1-5"
+     transform="matrix(-0.04412035,0,0,-0.04412035,33.516079,35.10482)"
+     style="display:inline;stroke-width:4.02089">
+    <rect
+       style="display:inline;fill:#000000;fill-opacity:1;stroke-width:2.48089;stroke-linejoin:round"
+       id="rect1"
+       width="399.68802"
+       height="456.7825"
+       x="189.2088"
+       y="199.01976" />
+    <path
+       id="path502"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.16498;paint-order:markers stroke fill"
+       d="m 386.15767,76.195583 c -195.04121,0.01 -353.151247,156.001897 -353.159757,348.432247 0.008,192.43061 158.118217,348.42464 353.159757,348.433 195.04182,-0.01 353.15245,-156.00203 353.16051,-348.433 C 739.31018,232.19717 581.19917,76.203543 386.15767,76.195583 Z M 498.5135,205.18121 c 7.76506,-0.0286 15.86239,5.1815 20.92631,14.47373 7.36439,13.51318 5.44398,30.34365 -4.35841,37.71734 L 292.4845,424.75556 515.0814,592.18252 c 9.80403,7.37272 11.7236,24.16127 4.35841,37.67355 -7.36421,13.51327 -21.17507,18.4419 -30.97991,11.06827 L 288.06488,490.20933 236.69566,451.57506 c -1.21871,-0.74077 -2.40461,-1.6475 -3.5402,-2.63599 l -0.33455,-0.33008 -2.11244,-1.57342 c -6.24549,-4.70373 -9.30892,-13.2364 -8.80296,-22.30695 -0.50054,-9.06973 2.55503,-17.56448 8.80218,-22.26335 l 2.1124,-1.61447 c 0.0814,-0.0802 0.25019,-0.16534 0.33453,-0.33009 1.13578,-0.98904 2.32126,-1.89471 3.54021,-2.63615 L 488.45911,208.53449 c 3.06425,-2.30654 6.52091,-3.39387 10.05358,-3.4021 z"
+       inkscape:export-filename="iconoFlecha.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       sodipodi:nodetypes="ccccccccccccccccccccccccc" />
+  </g>
+</svg>

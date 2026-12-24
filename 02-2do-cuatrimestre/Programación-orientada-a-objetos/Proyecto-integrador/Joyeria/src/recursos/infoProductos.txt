@@ -1,0 +1,16 @@
+Conjunto de collar, pulsera y aretes|400|24/03/2024|20|/recursos/joya_0001.jpeg
+Anillo dorado con piedra central|1980|11/03/2024|5|/recursos/joya_0002.png
+Colgante en tono rosa con piedra|98000|27/03/2024|10|/recursos/joya_0003.png
+Brazalete dorado con tres piedras|215000|27/03/2024|13|/recursos/joya_0004.png
+Brazalete de cuentas envolvente|24500|27/03/2024|20|/recursos/joya_0005.png
+Brazalete plateado con dije de corazón|73500|27/03/2024|13|/recursos/joya_0006.png
+Anillo en tono rosa con una piedra central en forma de corazón elevado|4500|27/03/2024|14|/recursos/joya_0007.png
+Anillo de flor|23000|27/03/2024|3|/recursos/joya_0008.png
+Collar plateado con corazón|4305|27/03/2024|7|/recursos/joya_0009.png
+Aretes de aro cruzados en tono rosa|5750|27/03/2024|16|/recursos/joya_0010.png
+Aretes de botón con perla|4750|27/03/2024|10|/recursos/joya_0011.png
+Anillo plateado con piedra grande y banda sencilla para uso diario|99500|27/03/2024|5|/recursos/joya_0012.png
+Colgante plateado en forma de rayo|2300|27/03/2024|10|/recursos/joya_0013.png
+Colgante de estrella|2775|27/03/2024|10|/recursos/joya_0014.png
+Anillo dorado con cinco piedras de colores|3825|27/03/2024|10|/recursos/joya_0015.png
+Brazalete de cadena de eslabones en tono rosa|9750|27/03/2024|15|/recursos/joya_0016.png

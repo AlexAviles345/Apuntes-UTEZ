@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: B3D2CF;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.TerminosCondicionesController">
+   <children>
+      <TextArea editable="false" focusTraversable="false" layoutX="39.0" layoutY="145.0" prefHeight="296.0" prefWidth="629.0" text="Esta página web es propiedad y está operado por Calcol Jewelers. Estos Términos establecen los términos y condiciones bajo los cuales tu puedes usar nuestra página web y servicios ofrecidos por nosotros. Esta página web ofrece a los visitantes la opción de comprar nuestros productos en línea. Al acceder o usar la página web de nuestro servicio, usted aprueba que haya leído, entendido y aceptado estar sujeto a estos Términos:&#10;&#10;Para usar nuestra página web y / o recibir nuestros servicios, debes ser mayor de edad legal en tu jurisdicción, y poseer la autoridad legal, el derecho y la libertad para participar en estos Términos como un acuerdo vinculante. No tienes permitido utilizar esta página web y / o recibir servicios si hacerlo está prohibido en tu país o en virtud de cualquier ley o regulación aplicable a tu caso.&#10;&#10;Al comprar un artículo, aceptas que: &#10;(I) Eres responsable de leer el listado completo del artículo antes de comprometerte a comprarlo.&#10;(II) Celebras un contrato legalmente vinculante para comprar un artículo cuando te comprometes a comprar un artículo y completar el proceso de compra.&#10;&#10;Para cualquier producto no dañado, simplemente devuélvelo con los accesorios y el paquete incluidos junto con el recibo original dentro de los 14 días posteriores a la fecha que recibiste el producto, y lo cambiaremos o te ofreceremos un reembolso basado en el método de pago original. &#10;Además, ten en cuenta lo siguiente: &#10;(I) Los productos solo se pueden devolver en el país en el que se compraron originalmente.&#10;(II) Los siguientes productos no son elegibles para la devolución: artículos en remate.&#10;&#10;Podemos, sin aviso previo, cambiar los servicios; dejar de proporcionar los servicios o cualquier característica de los servicios que ofrecemos; o crear límites para los servicios. &#10;&#10;Podemos suspender de manera permanente o temporal el acceso a los servicios sin previo aviso ni responsabilidad por cualquier motivo, o sin ningún motivo.&#10;&#10;Cuando recibimos un reclamo de garantía válido de un producto que vendemos, repararemos el defecto relevante o reemplazaremos el producto. Si no podemos reparar o reemplazar el producto dentro de un tiempo razonable, el cliente tendrá derecho a un reembolso total cuando nos devuelva el producto. Pagaremos el envío de los productos reparados o reemplazados al cliente y el cliente será responsable de devolvernos el producto.&#10;&#10;Podemos terminar o suspender de manera permanente o temporal tu acceso al servicio sin previo aviso y responsabilidad por cualquier razón, incluso si a nuestra sola determinación tu violas alguna disposición de estos &#10;&#10;Términos o cualquier ley o regulación aplicable. Puedes descontinuar el uso y solicitar cancelar tu cuenta y/o cualquier servicio en cualquier momento. Sin perjuicio de lo contrario en lo que antecede, con respecto a las suscripciones renovadas automáticamente a los servicios pagados, dichas suscripciones se suspenderán solo al vencimiento del período correspondiente por el que ya has realizado el pago.&#10;&#10;Usted acuerda indemnizar y eximir de responsabilidad a Calcol Jewelers S.A DE C.V de cualquier demanda, pérdida, responsabilidad, reclamación o gasto (incluidos los honorarios de abogados) que terceros realicen en tu contra como consecuencia de, o derivado de, o en relación con tu uso de la página web o cualquiera de los servicios ofrecidos en la página web.&#10;&#10;Acepta recibir de vez en cuando nuestros mensajes y materiales de promoción, por correo postal, correo electrónico o cualquier otro formulario de contacto que nos proporciones (incluido tu número de teléfono para llamadas o mensajes de texto). Si no deseas recibir dichos materiales o avisos de promociones, simplemente avísanos en cualquier momento.&#10;&#10;Estos Términos, los derechos y recursos provistos aquí, y todos y cada uno de los reclamos y disputas relacionados con este y/o los servicios, se regirán, interpretarán y aplicarán en todos los aspectos única y exclusivamente de conformidad con las leyes sustantivas internas de México/Morelos, sin respeto a sus principios de conflicto de leyes. Todos los reclamos y disputas se presentarán y usted acepta que sean decididos exclusivamente por un tribunal de jurisdicción competente ubicada en Cuernavaca, Morelos. La aplicación de la Convención de Contratos de las Naciones Unidas para la Venta Internacional de Bienes queda expresamente excluida.&#10;" wrapText="true" />
+      <Text layoutX="188.0" layoutY="85.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Términos y Condiciones">
+         <font>
+            <Font name="Garamond" size="35.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnRegresar" focusTraversable="false" layoutX="18.0" layoutY="21.0" mnemonicParsing="false" onAction="#clickRegresar" prefHeight="30.0" prefWidth="36.0">
+         <graphic>
+            <ImageView fitHeight="33.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../recursos/iconoAppIzquierda.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#2b3e3b" height="8.0" layoutX="76.0" layoutY="108.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="556.0" />
+      <Text layoutX="285.0" layoutY="482.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CalCol Jeweler´s  (2024) ©" />
+   </children>
+</AnchorPane>

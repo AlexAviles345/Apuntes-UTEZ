@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: B3D2CF;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.MenuPrincipalController">
+   <children>
+      <MenuBar layoutX="18.0" layoutY="100.0" prefHeight="25.0" prefWidth="661.0" style="-fx-spacing: 80; -fx-alignment: center;">
+        <menus>
+          <Menu mnemonicParsing="false" text="Cuenta">
+            <items>
+              <MenuItem fx:id="btnAdministrarCuenta" mnemonicParsing="false" onAction="#clickAdministrarCuenta" text="Administrar cuenta" />
+                  <MenuItem fx:id="btnCerrarSesion" mnemonicParsing="false" onAction="#clickCerrarSesion" text="Cerrar sesión" />
+            </items>
+          </Menu>
+            <Menu mnemonicParsing="false" text="Categorias">
+              <items>
+                <MenuItem mnemonicParsing="false" text="Action 1" />
+              </items>
+            </Menu>
+          <Menu mnemonicParsing="false" text="Carrito de compras">
+               <items>
+                  <MenuItem fx:id="btnAbrirCarritoCompras" mnemonicParsing="false" onAction="#clickAbrirCarritoCompras" text="Ver carrito de compras" />
+               </items></Menu>
+          <Menu mnemonicParsing="false" text="Asistencia">
+            <items>
+              <MenuItem fx:id="btnContacto" mnemonicParsing="false" onAction="#clickContacto" text="Contacto" />
+                  <MenuItem fx:id="btnTerminosCondiciones" mnemonicParsing="false" onAction="#clickTerminosCondiciones" text="Términos y condiciones" />
+            </items>
+          </Menu>
+        </menus>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+      </MenuBar>
+      <HBox fx:id="boxArticulo1" alignment="CENTER_LEFT" layoutX="59.0" layoutY="140.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo1" prefHeight="91.0" prefWidth="239.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo1" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo1" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="103.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo4" alignment="CENTER_LEFT" layoutX="59.0" layoutY="261.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo4" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo4" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo4" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="99.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo7" alignment="CENTER_LEFT" layoutX="59.0" layoutY="384.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo7" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo7" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo7" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="98.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo2" alignment="CENTER_LEFT" layoutX="261.0" layoutY="140.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo2" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo2" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo2" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="102.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo3" alignment="CENTER_LEFT" layoutX="469.0" layoutY="140.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo3" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo3" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo3" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="103.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo5" alignment="CENTER_LEFT" layoutX="262.0" layoutY="261.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo5" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo5" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo5" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="101.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo6" alignment="CENTER_LEFT" layoutX="469.0" layoutY="261.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo6" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo6" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo6" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="100.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo8" alignment="CENTER_LEFT" layoutX="262.0" layoutY="384.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo8" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo8" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo8" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="98.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <HBox fx:id="boxArticulo9" alignment="CENTER_LEFT" layoutX="469.0" layoutY="384.0" maxHeight="91.0" maxWidth="174.0" onMouseClicked="#pulsarArticulo9" prefHeight="91.0" prefWidth="174.0" style="-fx-background-color: D4EAD8;">
+         <children>
+            <ImageView fx:id="imgArticulo9" fitHeight="91.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true" />
+            <Text fx:id="txtNombreArticulo9" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" wrappingWidth="99.205078125">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+      <Button fx:id="btnPaginaIzquierda" layoutX="5.0" layoutY="250.0" mnemonicParsing="false" onAction="#clickDeslizarIzquierda" prefHeight="49.0" prefWidth="35.0">
+         <graphic>
+            <ImageView fitHeight="33.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../recursos/iconoAppIzquierda.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnPaginaDerecha" layoutX="647.0" layoutY="250.0" mnemonicParsing="false" onAction="#clickDeslizarDerecha" prefHeight="49.0" prefWidth="35.0">
+         <graphic>
+            <ImageView fitHeight="33.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../recursos/iconoAppDerecha.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fx:id="btnAdministrarApp" fitHeight="49.0" fitWidth="59.0" layoutX="630.0" layoutY="14.0" onMouseClicked="#clickAdministrarApp" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../recursos/Ajustes.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Text layoutX="171.0" layoutY="61.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CALCOL JEWELER'S">
+         <font>
+            <Font name="Garamond Bold" size="36.0" />
+         </font>
+      </Text>
+      <ImageView fitHeight="45.0" fitWidth="45.0" layoutX="534.0" layoutY="28.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../recursos/icon_logoCalcol.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

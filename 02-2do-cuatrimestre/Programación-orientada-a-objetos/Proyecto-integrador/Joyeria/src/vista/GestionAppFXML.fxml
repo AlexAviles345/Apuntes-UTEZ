@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: B3D2CF;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.GestionAppController">
+   <children>
+      <Text fx:id="btnClientes" layoutX="69.0" layoutY="260.0" onMouseClicked="#clickClientes" strokeType="OUTSIDE" strokeWidth="0.0" text="Clientes" underline="true">
+         <font>
+            <Font name="Garamond" size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Text>
+      <Text fx:id="btnArticulos" layoutX="65.0" layoutY="365.0" onMouseClicked="#clickArticulos" strokeType="OUTSIDE" strokeWidth="0.0" text="Articulos" underline="true">
+         <font>
+            <Font name="Garamond" size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Text>
+      <Text layoutX="57.0" layoutY="150.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Gestión">
+         <font>
+            <Font name="Garamond Bold" size="28.0" />
+         </font>
+      </Text>
+      <ScrollPane layoutX="194.0" layoutY="-1.0" prefHeight="500.0" prefWidth="525.0">
+         <content>
+            <VBox prefHeight="640.0" prefWidth="510.0">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="56.0" prefWidth="510.0">
+                     <children>
+                        <Text fx:id="tituloOpcion" strokeType="OUTSIDE" strokeWidth="0.0" text="Clientes">
+                           <font>
+                              <Font name="Garamond Bold" size="26.0" />
+                           </font>
+                        </Text>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </VBox>
+                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#2b3e3b" height="8.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="400.0">
+                     <VBox.margin>
+                        <Insets left="50.0" />
+                     </VBox.margin>
+                  </Rectangle>
+                  <HBox prefHeight="83.0" prefWidth="510.0">
+                     <children>
+                        <AnchorPane prefHeight="83.0" prefWidth="510.0">
+                           <children>
+                              <Text fx:id="tituloBuscarId" layoutX="51.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Id del cliente:">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Text>
+                              <TextField fx:id="textBuscarId" layoutX="154.0" layoutY="27.0" prefHeight="25.0" prefWidth="148.0" />
+                              <Button fx:id="btnBuscar" layoutX="347.0" layoutY="27.0" mnemonicParsing="false" onAction="#btnBuscar" prefHeight="25.0" prefWidth="69.0" text="Buscar" />
+                           </children>
+                           <HBox.margin>
+                              <Insets top="10.0" />
+                           </HBox.margin>
+                        </AnchorPane>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox fx:id="boxMostrarInformacion" prefHeight="0.0" prefWidth="510.0" />
+                  <HBox fx:id="boxMostrarProducto" fillHeight="false" prefHeight="404.0" prefWidth="510.0">
+                     <children>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="420.0" prefWidth="510.0">
+                           <children>
+                              <HBox layoutX="41.0" layoutY="23.0" maxHeight="123.0" maxWidth="123.0" minHeight="123.0" minWidth="123.0" prefHeight="123.0" prefWidth="123.0">
+                                 <children>
+                                    <ImageView fx:id="imgArticulo" fitHeight="123.0" fitWidth="123.0" pickOnBounds="true" preserveRatio="true" />
+                                 </children>
+                              </HBox>
+                              <Text layoutX="183.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Nombre del articulo:" />
+                              <TextField fx:id="textNombreArticulo" layoutX="183.0" layoutY="48.0" prefHeight="25.0" prefWidth="286.0" />
+                              <Text layoutX="183.0" layoutY="108.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Precio:" />
+                              <TextField fx:id="textPrecioArticulo" layoutX="183.0" layoutY="111.0" prefHeight="25.0" prefWidth="147.0" />
+                              <Text layoutX="364.0" layoutY="107.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cantidad:" />
+                              <TextField fx:id="textCantidadArticulos" layoutX="364.0" layoutY="110.0" prefHeight="25.0" prefWidth="104.0" />
+                              <TextArea fx:id="textDescripcionArticulo" layoutX="41.0" layoutY="190.0" prefHeight="200.0" prefWidth="428.0" wrapText="true" />
+                              <Text layoutX="41.0" layoutY="177.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Descripción:" />
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </HBox>
+                  <VBox alignment="CENTER" minHeight="77.0" prefHeight="77.0" prefWidth="510.0">
+                     <children>
+                        <Button fx:id="btnAccionObjetoBuscado" mnemonicParsing="false" onAction="#clickAccionObjetoBuscado" prefHeight="25.0" prefWidth="158.0" text="Suspender cuenta">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </Button>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+      <Button fx:id="btnRegresarMenu" layoutX="24.0" layoutY="24.0" mnemonicParsing="false" onAction="#clickRegresarMenu" prefHeight="30.0" prefWidth="36.0">
+         <graphic>
+            <ImageView fitHeight="33.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../recursos/iconoAppIzquierda.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>

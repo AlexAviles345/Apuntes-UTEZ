@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="480.0" prefWidth="670.0" style="-fx-background-color: #B3D2CF;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.LoginController">
+   <children>
+      <Text layoutX="393.0" layoutY="87.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Iniciar sesión">
+         <font>
+            <Font name="Garamond Bold" size="34.0" />
+         </font>
+      </Text>
+      <VBox layoutX="338.0" layoutY="129.0" prefHeight="223.0" prefWidth="298.0">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Usuario o correo electrónico" textAlignment="CENTER" wrappingWidth="303.13671875">
+               <font>
+                  <Font size="16.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="3.0" top="10.0" />
+               </VBox.margin>
+            </Text>
+            <TextField fx:id="textUsuario">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </TextField>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Contraseña" textAlignment="CENTER" wrappingWidth="303.205078125">
+               <VBox.margin>
+                  <Insets bottom="3.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Text>
+            <TextField fx:id="textContraseña" prefHeight="35.0" prefWidth="321.0">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </TextField>
+            <Button fx:id="btnIniciarSesion" mnemonicParsing="false" onAction="#IniciarSesion" prefHeight="39.0" prefWidth="322.0" text="Iniciar sesión">
+               <font>
+                  <Font size="16.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="40.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+      </VBox>
+      <Text layoutX="427.0" layoutY="463.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CalCol Jeweler´s  (2024) ©">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Text>
+      <Text fill="#3d4d8a" layoutX="339.0" layoutY="379.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Olvidé mi contraseña" underline="true">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <Text fx:id="btnCrearCuenta" fill="#3d4d8a" layoutX="569.0" layoutY="378.0" onMouseClicked="#clickCrearCuenta" strokeType="OUTSIDE" strokeWidth="0.0" text="Crear cuenta" underline="true">
+         <font>
+            <Font size="13.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Text>
+      <ImageView cache="true" fitHeight="480.0" fitWidth="300.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../recursos/joya_0001.jpeg" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
