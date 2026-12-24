@@ -28,4 +28,6 @@ Cómo se comunican los dispositivos de una red: desde el cable y la trama hasta 
 | 4 | [TCP y UDP](Unidad-4/Trabajos/5.%20tcp-y-udp/README.md) | Puertos, conexión y confiabilidad | Cumple |
 | Integrador | [Red para un restaurante](Proyecto-integrador/README.md) | VLSM, enrutamiento estático y seguridad básica | Cumple parcialmente |
 
-Las prácticas se realizaron en equipo. Cuatro incluyen su archivo `.pkt`, que se abre con Packet Tracer 8.2.1 o posterior. En los comandos, `<contraseña>` indica un valor que cada persona debe elegir.
+Las prácticas se realizaron en equipo. Cuatro incluyen su archivo `.pkt`, creado con Packet Tracer 8.2.1. En los comandos, `<contraseña>` indica un valor que cada persona debe elegir.
+
+> Los archivos `.pkt` son copias con contraseñas de ejemplo y no se han vuelto a abrir en Packet Tracer. Si alguno falla, la práctica se puede rehacer con los datos de su README.
