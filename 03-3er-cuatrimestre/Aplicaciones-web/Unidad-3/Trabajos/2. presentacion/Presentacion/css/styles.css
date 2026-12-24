@@ -1,0 +1,29 @@
+body {
+    background-color:rgb(248, 186, 103);
+    text-align: center;
+    background-image: url(img/fondo.aviff);
+}
+
+.titulo {
+    margin-left: 20%;
+    margin-right: 20%;
+
+    border-radius: 3rem;
+    border-style: double;
+
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(120, 120, 105);
+    background-color:aqua;
+}
+
+.contenido {
+    text-align: left;
+}
+
+footer {
+
+    color: white;
+    background-color: rgb(47, 45, 45);
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
