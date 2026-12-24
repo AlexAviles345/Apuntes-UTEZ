@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <h1>Statements</h1>
+    <h2>statements2</h2>
+    <p>Hola, esto es un parrafo</p>
+    <p id="demo"></p>
+    <p id="texto"></p>
+    <p>Dato: <input type="text" id="dato1"/></p>
+    <p>Dato2: <input type="text" id="dato2"/></p>
+    <input type="button" value="clic" onclick="getData()">
+    
+    <script>
+
+        var x, y, z;
+        x=2;
+        y=1;
+        z=x+y;
+        var texto = "Hola mundo";
+        document.getElementById("demo").innerHTML="El resultado es: "+z;
+        document.getElementById("texto").innerHTML=texto;
+
+        function getData(){
+            console.log("Entrando a la funcion");
+            var data=parseInt(document.getElementById("dato1").value,10);
+            console.log("El valor es "+data);
+            var data2=parseInt(document.getElementById("dato2").value,10);
+            console.log(data2);
+            var res=data+data2;
+            if(data>data2){
+                alert("Data es el mayor: "+data);
+            }
+            console.log("El resultado es "+res);
+        }
+
+    </script>
+</body>
+</html>
