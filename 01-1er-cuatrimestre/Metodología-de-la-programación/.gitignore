@@ -1,0 +1,18 @@
+# Java
+bin/
+out/
+*.class
+*.jar
+
+# Editores
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
