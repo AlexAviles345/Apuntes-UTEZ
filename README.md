@@ -22,6 +22,7 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Base de datos](02-2do-cuatrimestre/Base-de-datos/README.md) | Modelo entidad-relación, normalización y SQL |
 | [Interconexión de redes](02-2do-cuatrimestre/Interconexi%C3%B3n-de-redes/README.md) | Rutas estáticas, RIP, VLAN, listas de acceso y DHCP |
 | [Metodologías y modelado de desarrollo de software](02-2do-cuatrimestre/Metodolog%C3%ADas-y-modelado-de-desarrollo-de-software/README.md) | Requerimientos, UML, BPMN y metodologías |
+| [Funciones matemáticas](02-2do-cuatrimestre/Funciones-matem%C3%A1ticas/README.md) | Trigonometría, geometría analítica, vectores y tipos de funciones |
 
 ### 3er cuatrimestre
 
@@ -31,6 +32,7 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Base de datos para aplicaciones](03-3er-cuatrimestre/Base-de-datos-para-aplicaciones/README.md) | Consultas, vistas, procedimientos, triggers y respaldos |
 | [Sistemas operativos](03-3er-cuatrimestre/Sistemas-operativos/README.md) | Linux, terminal, usuarios, permisos, scripts y servidores en AWS |
 | [Integradora I](03-3er-cuatrimestre/Integradora-I/README.md) | Proyecto de equipo: sistema de citas con Java y MySQL, y guía de Git |
+| [Probabilidad y estadística](03-3er-cuatrimestre/Probabilidad-y-estad%C3%ADstica/README.md) | Estadística descriptiva, probabilidad, distribuciones y regresión |
 
 ### 9no cuatrimestre
 
