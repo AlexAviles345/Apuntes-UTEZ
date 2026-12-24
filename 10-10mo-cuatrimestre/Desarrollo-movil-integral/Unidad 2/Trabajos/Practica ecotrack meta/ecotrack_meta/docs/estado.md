@@ -1,6 +1,6 @@
 # Gestión de estado — EcoTrack Meta
 
-**Equipo:** Alexandro Jesus Ceron Aviles y Roberto Gustavo Mejia Barrera
+**Equipo:** Alexandro Jesus Ceron Aviles y un integrante más
 **Fecha:** 27 de octubre de 2026
 
 ## Tipos de estado en nuestro código

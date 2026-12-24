@@ -1,7 +1,6 @@
 # Evidencias — Recetario UTEZ
 
 **Nombre:** Alexandro Jesús Cerón Avilés
-**Matrícula:** 20233tn198
 **Fecha:** 11/11/2026
 **Dispositivo donde se probó:** Chrome / Windows
 
