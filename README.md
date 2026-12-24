@@ -1,36 +1,59 @@
 # Apuntes UTEZ
 
 Bienvenido a mi repositorio de **Apuntes de la Universidad Tecnológica de Emiliano Zapata (UTEZ)**. 
-Este repositorio tiene como objetivo almacenar, organizar y documentar los apuntes, prácticas, tareas y recursos de las materias cursadas a lo largo de los semestres.
+Este repositorio tiene como objetivo almacenar, organizar y documentar los apuntes, prácticas, tareas y recursos de las materias cursadas en cada cuatrimestre.
+
+## Contenido
+
+### 1er cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Metodología de la programación](01-1er-cuatrimestre/Metodolog%C3%ADa-de-la-programaci%C3%B3n/README.md) | Algoritmos, pseudocódigo, Java y JavaScript básico |
+| [Fundamentos de redes](01-1er-cuatrimestre/Fundamentos-de-redes/README.md) | Switches, direcciones IP, subredes y protocolos |
+| [Fundamentos de TI](01-1er-cuatrimestre/Fundamentos-de-TI/README.md) | Hardware, sistemas operativos, virtualización y seguridad |
+| [Desarrollo de habilidades del pensamiento lógico](01-1er-cuatrimestre/Desarrollo-de-habilidades-del-pensamiento-l%C3%B3gico/README.md) | Lógica de predicados |
+
+### 9no cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Desarrollo para dispositivos inteligentes](09-9no-semestre/Desarrollo-para-Dispositivos-Inteligentes) | JavaScript y skills de Alexa |
+| [Extracción de conocimiento en bases de datos](09-9no-semestre/Extracci%C3%B3n-de-Conocimiento-en-Bases-de-Datos) | Procesamiento de datos, regresión, K-Means y PCA |
+
+### 10mo cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Aplicaciones web progresivas](10-10mo-cuatrimestre/Aplicaciones-web-progresivas) | Service Worker, caché y funciones del dispositivo |
+| [Desarrollo móvil integral](10-10mo-cuatrimestre/Desarrollo-movil-integral) | Proyectos en Flutter: estado, peticiones HTTP, patrones y autenticación |
+| [Gestión del proceso de desarrollo de software](10-10mo-cuatrimestre/Gesti%C3%B3n-del-proceso-de-desarrollo-de-software) | Docker, Nginx y Jenkins |
 
 ## Estructura del Repositorio
 
-La organización principal del repositorio está basada en semestres, y dentro de cada semestre, se encuentran las materias correspondientes. Cada materia tiene su propia estructura interna para mantener todo ordenado.
+Cada carpeta principal es un cuatrimestre y contiene sus materias. Dentro de una materia, el material se separa por unidad:
 
 ```text
 Apuntes-UTEZ/
-│
+├── README.md
+├── 01-1er-cuatrimestre/
+│   └── Metodología-de-la-programación/
+│       ├── README.md                      # Índice de la materia
+│       └── Unidad-2/
+│           ├── Guia de estudio - Teoria.md
+│           ├── Apuntes/                   # Ejemplos vistos en clase
+│           ├── Trabajos/                  # Prácticas y ejercicios
+│           └── Examenes/                  # Exámenes resueltos
 ├── 09-9no-semestre/
-│   ├── Extraccion-de-Conocimiento-en-Bases-de-Datos/
-│   │   ├── README.md       # Descripción e información de la materia
-│   │   ├── Apuntes/        # Notas de clase y resúmenes
-│   │   ├── Guias/          # Guías de estudio
-│   │   ├── Practicas/      # Prácticas realizadas en laboratorio/clase
-│   │   ├── Tareas/         # Tareas y trabajos de investigación
-│   │   └── Recursos/       # Libros, PDFs, enlaces, datasets, etc.
-│   │
-│   ├── Materia-2/
-│   └── Materia-3/
-│
-├── 08-8vo-semestre/
-├── 07-7mo-semestre/
-└── README.md
+└── 10-10mo-cuatrimestre/
 ```
+
+No todas las unidades tienen las mismas carpetas: depende de lo que se haya trabajado.
 
 ## Convenciones y Uso
 
-- Cada carpeta de semestre (ej. `09-9no-semestre`) agrupa las asignaturas impartidas durante ese periodo.
-- Cada carpeta de asignatura (ej. `Extraccion-de-Conocimiento-en-Bases-de-Datos`) debe contar con su propio `README.md` donde se detalla el temario, el objetivo de la materia y la forma de evaluación.
+- Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
+- Los trabajos del 1er cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
