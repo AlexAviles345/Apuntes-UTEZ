@@ -80,7 +80,7 @@ La fórmula depende de lo que se conoce:
 |---|:---:|---|
 | Base y altura | $\dfrac{bh}{2}$ | 8 y 5: 20 |
 | Los dos catetos | $\dfrac{c_1 \cdot c_2}{2}$ | 6 y 8: 24 |
-| Dos lados y el ángulo entre ellos | $\dfrac{ab \sin \alpha}{2}$ | 6, 10 y 30°: 15 |
+| Dos lados y el ángulo entre ellos | $\dfrac{ab \cdot \sin \alpha}{2}$ | 6, 10 y 30°: 15 |
 | Los tres lados | $\sqrt{s(s - a)(s - b)(s - c)}$ | 7, 8 y 9: 26.83 |
 | Equilátero, con su lado | $\dfrac{\sqrt{3}}{4} L^2$ | 6: 15.59 |
 | Equilátero, con su altura | $\dfrac{\sqrt{3}}{3} h^2$ | 5.196: 15.59 |
@@ -290,7 +290,7 @@ Resuelven **cualquier** triángulo. Cada lado lleva la letra del ángulo que tie
 **Ley de cosenos:**
 
 ```math
-a^2 = b^2 + c^2 - 2bc \cos A
+a^2 = b^2 + c^2 - 2bc \cdot \cos A
 ```
 
 ```math
