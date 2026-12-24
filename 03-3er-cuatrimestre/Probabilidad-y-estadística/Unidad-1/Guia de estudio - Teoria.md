@@ -466,15 +466,11 @@ Ordenados: 4, 6, 7, 9, 9.
 
 Las marcas son 5, 15, 25 y 35, y $n = 30$.
 
-```math
-\bar{x} = \frac{25 + 120 + 300 + 175}{30} = \frac{620}{30} = 20.67
-```
+$\bar{x} = \dfrac{25 + 120 + 300 + 175}{30} = \dfrac{620}{30} = 20.67$
 
 Las acumuladas son 5, 13, 25 y 30. La mitad, 15, cae en [20, 30):
 
-```math
-Me = 20 + \frac{15 - 13}{12} \cdot 10 = 21.67
-```
+$Me = 20 + \dfrac{15 - 13}{12} \cdot 10 = 21.67$
 
 </details>
 

@@ -421,13 +421,9 @@ El error estándar es $8 / 8 = 1$.
 
 $\sum x = 15$, $\sum y = 21$, $\sum xy = 71$, $\sum x^2 = 55$, $\sum y^2 = 97$, con medias 3 y 4.2.
 
-```math
-m = \frac{71 - \frac{15(21)}{5}}{55 - \frac{15^2}{5}} = \frac{8}{10} = 0.8 \qquad\qquad b = 4.2 - 0.8(3) = 1.8
-```
+$m = \dfrac{71 - \dfrac{15(21)}{5}}{55 - \dfrac{15^2}{5}} = \dfrac{8}{10} = 0.8 \qquad\qquad b = 4.2 - 0.8(3) = 1.8$
 
-```math
-r = \frac{8}{\sqrt{10 \cdot 8.8}} = 0.853
-```
+$r = \dfrac{8}{\sqrt{10 \cdot 8.8}} = 0.853$
 
 El 8.8 es $\sum y^2 - (\sum y)^2 / n = 97 - 88.2$. Para $x = 6$: $\hat{y} = 1.8 + 0.8(6) = 6.6$. Está fuera de los datos, así que es una extrapolación corta y se debe tomar con cuidado.
 

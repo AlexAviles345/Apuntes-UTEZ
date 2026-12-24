@@ -40,7 +40,7 @@ Un **conjunto** es una colección de elementos sin repetir y sin orden. Se escri
 | $\varnothing$ | Conjunto vacío | No tiene elementos |
 | $U$ | Conjunto universo | Todos los elementos posibles |
 | $n(B)$ | Cardinalidad: cuántos elementos tiene | $n(B) = 3$ |
-| $\mathbb{N}, \mathbb{Z}, \mathbb{R}$ | Naturales, enteros y reales | $-2 \in \mathbb{Z}$ |
+| ℕ, ℤ, ℝ | Naturales, enteros y reales | −2 ∈ ℤ |
 
 ## 2. Operaciones y diagramas de Venn
 
@@ -68,9 +68,10 @@ n(A \cup B) = n(A) + n(B) - n(A \cap B) = 5 + 3 - 1 = 7
 
 **Leyes de De Morgan.** Negar una unión la convierte en intersección, y al revés:
 
-```math
-\overline{A \cup B} = \overline{A} \cap \overline{B} \qquad\qquad \overline{A \cap B} = \overline{A} \cup \overline{B}
-```
+| Lo contrario de | Es | En palabras |
+|---|:---:|---|
+| $A \cup B$ | $\overline{A} \cap \overline{B}$ | No está en A y tampoco en B |
+| $A \cap B$ | $\overline{A} \cup \overline{B}$ | Falta en A, en B o en los dos |
 
 Se usan todo el tiempo al programar: `!(a || b)` equivale a `!a && !b`.
 
@@ -518,9 +519,7 @@ Porque no hay un número fijo de intentos ni una probabilidad de éxito en cada 
 <details>
 <summary>Ver solución</summary>
 
-```math
-P(M \cup D) = 0.40 + 0.30 - 0.10 = 0.60
-```
+$P(M \cup D) = 0.40 + 0.30 - 0.10 = 0.60$
 
 $P(\text{nada}) = 1 - 0.60 = 0.40$
 
@@ -531,9 +530,7 @@ $P(\text{nada}) = 1 - 0.60 = 0.40$
 <details>
 <summary>Ver solución</summary>
 
-```math
-P(M \mid D) = \frac{0.10}{0.30} = 0.3333
-```
+$P(M \mid D) = \dfrac{0.10}{0.30} = 0.3333$
 
 No son independientes: $0.40 \times 0.30 = 0.12$, distinto de 0.10.
 
@@ -546,9 +543,7 @@ No son independientes: $0.40 \times 0.30 = 0.12$, distinto de 0.10.
 
 Binomial con $n = 10$ y $p = 0.25$:
 
-```math
-f(3) = \binom{10}{3} (0.25)^3 (0.75)^7 = 120(0.015625)(0.133484) = 0.2503
-```
+$f(3) = \binom{10}{3} (0.25)^3 (0.75)^7 = 120(0.015625)(0.133484) = 0.2503$
 
 Se esperan $np = 2.5$ aciertos.
 
@@ -561,9 +556,7 @@ Se esperan $np = 2.5$ aciertos.
 
 Veinte minutos son un tercio de hora, así que $\mu = 2$:
 
-```math
-f(1) = \frac{2^1 e^{-2}}{1!} = 0.2707
-```
+$f(1) = \dfrac{2^1 e^{-2}}{1!} = 0.2707$
 
 </details>
 
