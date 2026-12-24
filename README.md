@@ -14,6 +14,15 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Fundamentos de TI](01-1er-cuatrimestre/Fundamentos-de-TI/README.md) | Hardware, sistemas operativos, virtualización y seguridad |
 | [Desarrollo de habilidades del pensamiento lógico](01-1er-cuatrimestre/Desarrollo-de-habilidades-del-pensamiento-l%C3%B3gico/README.md) | Lógica de predicados |
 
+### 2do cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Programación orientada a objetos](02-2do-cuatrimestre/Programaci%C3%B3n-orientada-a-objetos/README.md) | Clases, herencia, polimorfismo, JavaFX y MySQL |
+| [Base de datos](02-2do-cuatrimestre/Base-de-datos/README.md) | Modelo entidad-relación, normalización y SQL |
+| [Interconexión de redes](02-2do-cuatrimestre/Interconexi%C3%B3n-de-redes/README.md) | Rutas estáticas, RIP, VLAN, listas de acceso y DHCP |
+| [Metodologías y modelado de desarrollo de software](02-2do-cuatrimestre/Metodolog%C3%ADas-y-modelado-de-desarrollo-de-software/README.md) | Requerimientos, UML, BPMN y metodologías |
+
 ### 9no cuatrimestre
 
 | Materia | Temas |
@@ -44,6 +53,7 @@ Apuntes-UTEZ/
 │           ├── Apuntes/                   # Ejemplos vistos en clase
 │           ├── Trabajos/                  # Prácticas y ejercicios
 │           └── Examenes/                  # Exámenes resueltos
+├── 02-2do-cuatrimestre/
 ├── 09-9no-semestre/
 └── 10-10mo-cuatrimestre/
 ```
@@ -53,7 +63,7 @@ No todas las unidades tienen las mismas carpetas: depende de lo que se haya trab
 ## Convenciones y Uso
 
 - Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
-- Los trabajos del 1er cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
+- Los trabajos del 1er y 2do cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
