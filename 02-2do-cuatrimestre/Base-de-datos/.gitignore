@@ -1,0 +1,15 @@
+# Respaldos de MySQL Workbench
+*.mwb.bak
+
+# Respaldos y volcados de bases de datos
+*.dmp
+*.bak
+*.log
+
+# Archivos temporales de Office
+~$*
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
