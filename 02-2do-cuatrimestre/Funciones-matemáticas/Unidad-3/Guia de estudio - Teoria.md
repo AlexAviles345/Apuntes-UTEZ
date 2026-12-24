@@ -55,10 +55,10 @@ Un vector se puede dar de dos formas y se pasa de una a otra con un triángulo r
 **De magnitud y ángulo a componentes:**
 
 ```math
-A_x = \lvert \vec{A} \rvert \cos \theta \qquad\qquad A_y = \lvert \vec{A} \rvert \sin \theta
+A_x = \lvert \vec{A} \rvert \cdot \cos \theta \qquad\qquad A_y = \lvert \vec{A} \rvert \cdot \sin \theta
 ```
 
-**Ejemplo.** Un vector de magnitud 10 a 30°: $A_x = 10 \cos 30^\circ = 8.66$ y $A_y = 10 \sin 30^\circ = 5$.
+**Ejemplo.** Un vector de magnitud 10 a 30°: $A_x = 10 \cdot \cos 30^\circ = 8.66$ y $A_y = 10 \cdot \sin 30^\circ = 5$.
 
 El ángulo se mide desde el eje x positivo, en sentido contrario al reloj. Si te lo dan desde el eje y, conviértelo primero.
 
@@ -103,7 +103,7 @@ Es el método cuando los vectores se dan con magnitud y ángulo.
 
 **Ejemplo.** Dos fuerzas jalan un objeto: 50 N a 20° y 80 N a 110°.
 
-| Fuerza | $x = F \cos \theta$ | $y = F \sin \theta$ |
+| Fuerza | $x = F \cdot \cos \theta$ | $y = F \cdot \sin \theta$ |
 |---|---:|---:|
 | 50 N a 20° | 46.98 | 17.10 |
 | 80 N a 110° | −27.36 | 75.18 |
@@ -140,7 +140,7 @@ Dos entradas pueden dar la misma salida, como $f(x) = x^2$ con 2 y −2. Lo que 
 - **Dominio:** los valores de $x$ que se pueden usar.
 - **Rango:** los valores de $y$ que la función produce.
 
-Para el dominio, empieza con todos los reales, $\mathbb{R}$, y quita lo que no se puede calcular:
+Para el dominio, empieza con todos los reales, ℝ, y quita lo que no se puede calcular:
 
 | Si hay… | Condición | Ejemplo | Dominio |
 |---|---|---|---|
@@ -162,7 +162,7 @@ El dominio es lo que un programa valida antes de calcular. Si no lo revisa, en P
 | **Asíntota vertical** | Recta $x = k$ donde la función crece o baja sin límite | Donde el denominador es 0 y el numerador no |
 | **Asíntota horizontal** | Valor al que se acerca $y$ cuando $x$ es muy grande | Se compara el grado de arriba y el de abajo |
 | **Periodo** | Cada cuánto se repite | En $\cos(bx)$ es $2\pi / b$ |
-| **Amplitud** | Altura desde el centro de la onda | En $a \cos(x)$ es $\lvert a \rvert$ |
+| **Amplitud** | Altura desde el centro de la onda | En $a \cdot \cos(x)$ es $\lvert a \rvert$ |
 
 **Asíntota horizontal de una racional**, según el grado de cada polinomio:
 
@@ -178,10 +178,10 @@ El dominio es lo que un programa valida antes de calcular. Si no lo revisa, en P
 
 | Tipo | Forma | Dominio | Gráfica |
 |---|:---:|---|---|
-| **Constante** | $f(x) = c$ | $\mathbb{R}$ | Recta horizontal |
-| **Lineal** | $f(x) = mx + b$ | $\mathbb{R}$ | Recta inclinada |
-| **Cuadrática** | $f(x) = ax^2 + bx + c$ | $\mathbb{R}$ | Parábola |
-| **Cúbica** | $f(x) = ax^3 + bx^2 + cx + d$ | $\mathbb{R}$ | Curva con hasta dos cambios de dirección |
+| **Constante** | $f(x) = c$ | ℝ | Recta horizontal |
+| **Lineal** | $f(x) = mx + b$ | ℝ | Recta inclinada |
+| **Cuadrática** | $f(x) = ax^2 + bx + c$ | ℝ | Parábola |
+| **Cúbica** | $f(x) = ax^3 + bx^2 + cx + d$ | ℝ | Curva con hasta dos cambios de dirección |
 | **Racional** | $f(x) = \dfrac{P(x)}{Q(x)}$ | Donde $Q(x) \neq 0$ | Ramas separadas por asíntotas |
 | **Irracional** | $f(x) = \sqrt[n]{g(x)}$ | Si $n$ es par, donde $g(x) \geq 0$ | Media curva, si es raíz cuadrada |
 
@@ -191,9 +191,9 @@ En la cuadrática y la cúbica, $a \neq 0$. Si fuera cero, el grado bajaría.
 
 | Tipo | Forma | Dominio | Gráfica |
 |---|:---:|---|---|
-| **Exponencial** | $f(x) = a^x$ | $\mathbb{R}$ | Crece cada vez más rápido si $a \gt 1$ |
+| **Exponencial** | $f(x) = a^x$ | ℝ | Crece cada vez más rápido si $a \gt 1$ |
 | **Logarítmica** | $f(x) = \log_a(x)$ | $x \gt 0$ | Crece cada vez más lento si $a \gt 1$ |
-| **Trigonométrica** | $\sin x$, $\cos x$, $\tan x$ | $\mathbb{R}$ en seno y coseno | Se repite |
+| **Trigonométrica** | $\sin x$, $\cos x$, $\tan x$ | ℝ en seno y coseno | Se repite |
 
 En las dos primeras, la base cumple $a \gt 0$ y $a \neq 1$. Son **inversas** entre sí: $2^5 = 32$ y $\log_2(32) = 5$.
 
@@ -407,15 +407,13 @@ Hay dos condiciones: la raíz pide $x \geq 1$ y el denominador, $x \neq 5$. El d
 
 Es exponencial: $U(t) = 1000 \cdot 1.5^t$. Se despeja con logaritmos:
 
-```math
-1.5^t = 10 \quad \Rightarrow \quad t = \frac{\log 10}{\log 1.5} = 5.68
-```
+$1.5^t = 10 \quad \Rightarrow \quad t = \dfrac{\log 10}{\log 1.5} = 5.68$
 
 En el mes 6. Para comprobar, en el 5 tiene 7594 y en el 6, 11 391.
 
 </details>
 
-**6.** Encuentra la amplitud, el periodo y el rango de $f(x) = 3 \sin(2x) + 1$.
+**6.** Encuentra la amplitud, el periodo y el rango de $f(x) = 3 \cdot \sin(2x) + 1$.
 
 <details>
 <summary>Ver solución</summary>
