@@ -3,14 +3,14 @@
 Cómo está hecha una computadora, cómo se mantiene y se repara, y cómo se prepara para recibir un sistema operativo. Aquí se reúne la parte de la materia relacionada con hardware, soporte técnico y sistemas operativos.
 
 **Cuatrimestre:** 1ro
-**Tecnologías:** Hardware de PC, dispositivos móviles, Windows
+**Tecnologías:** Hardware de PC, dispositivos móviles, Windows, Linux, macOS
 
 ## Contenido
 
 | Unidad | Tema | Material |
 |---|---|---|
 | 2 | Hardware, mantenimiento y soporte técnico | [Teoría](Unidad-2/Guia%20de%20estudio%20-%20Teoria.md) · [Trabajos](Unidad-2/Trabajos/README.md) |
-| 3 | Sistemas operativos e instalación de Windows | [Teoría](Unidad-3/Guia%20de%20estudio%20-%20Teoria.md) · [Trabajo](Unidad-3/Trabajos/1.%20instalacion-de-windows/README.md) |
+| 3 | Sistemas operativos, administración y seguridad | [Teoría](Unidad-3/Guia%20de%20estudio%20-%20Teoria.md) · [Administración de sistemas](Unidad-3/Guia%20complementaria%20-%20Administracion%20de%20sistemas.md) · [Virtualización, nube y seguridad](Unidad-3/Guia%20complementaria%20-%20Virtualizacion,%20nube%20y%20seguridad.md) · [Trabajo](Unidad-3/Trabajos/1.%20instalacion-de-windows/README.md) |
 
 ## Trabajos
 

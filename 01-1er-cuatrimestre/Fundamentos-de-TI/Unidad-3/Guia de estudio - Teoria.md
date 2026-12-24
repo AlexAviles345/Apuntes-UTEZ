@@ -2,6 +2,11 @@
 
 Qué hace un sistema operativo, cómo se organiza el disco donde vive y qué ocurre desde que se presiona el botón de encendido hasta que aparece la pantalla de inicio de sesión.
 
+La unidad continúa en dos guías, ambas con preguntas tipo examen resueltas:
+
+- [Administración de Windows, Linux, macOS y móviles](Guia%20complementaria%20-%20Administracion%20de%20sistemas.md)
+- [Virtualización, nube y seguridad](Guia%20complementaria%20-%20Virtualizacion,%20nube%20y%20seguridad.md)
+
 ## Tabla de Contenidos
 
 1. [Qué hace un sistema operativo](#1-qué-hace-un-sistema-operativo)
