@@ -205,6 +205,25 @@ a = "hola";     // JavaScript: permitido
 
 A veces se dice que JavaScript es «no tipado», pero sus valores sí tienen tipo. Lo que cambia es el momento en que se comprueba.
 
+### Ventajas y desventajas
+
+| Aspecto | Estático | Dinámico |
+|---|---|---|
+| Errores de tipo | Aparecen al compilar, antes de ejecutar | Aparecen al ejecutar la línea que los causa |
+| Cantidad de código | Mayor, porque normalmente se declaran los tipos | Menor, y resulta más fácil empezar |
+| Resultado de una función | Su declaración indica qué tipo devuelve | Hay que leer el código o la documentación |
+| Cambiar el tipo de una variable | No se puede | Se puede, aunque facilita confusiones |
+| Ejemplos | Java, C#, Go | JavaScript, Python, PHP |
+
+El tipado estático ayuda en proyectos grandes, donde un cambio puede afectar muchos archivos. El dinámico es cómodo para programas cortos y pruebas rápidas.
+
+Desde Java 10 se puede escribir `var` en una variable local para no repetir el tipo. Aun así, el tipado sigue siendo estático:
+
+```java
+var a = 1;      // Java deduce que es int
+a = "hola";     // error de compilación
+```
+
 ## 8. Preguntas de repaso
 
 **1. ¿Cuál es la diferencia entre un algoritmo y un pseudocódigo?**
@@ -227,6 +246,9 @@ No. Lo tienen los atributos y los elementos de los arreglos. Las variables local
 
 **7. ¿Por qué conviene declarar `PI` con `final`?**
 Porque su valor no debe cambiar, y así el compilador lo impide.
+
+**8. ¿Qué ventaja tiene el tipado estático frente al dinámico?**
+Los errores de tipo se detectan al compilar, antes de que el programa se ejecute.
 
 ## Para profundizar
 
