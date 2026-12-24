@@ -1,0 +1,11 @@
+-- 2.- Ejemplo de lectura sucia
+USE sakila;
+
+START TRANSACTION;
+UPDATE payment SET amount = 20 WHERE payment_id = 1;
+COMMIT;
+SELECT * FROM payment;
+
+ROLLBACK;
+
+SET GLOBAL TRANSACTION ISOLATION LEVEL READ UNCOMMITTED;
