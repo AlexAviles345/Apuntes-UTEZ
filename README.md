@@ -23,6 +23,15 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Interconexión de redes](02-2do-cuatrimestre/Interconexi%C3%B3n-de-redes/README.md) | Rutas estáticas, RIP, VLAN, listas de acceso y DHCP |
 | [Metodologías y modelado de desarrollo de software](02-2do-cuatrimestre/Metodolog%C3%ADas-y-modelado-de-desarrollo-de-software/README.md) | Requerimientos, UML, BPMN y metodologías |
 
+### 3er cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Aplicaciones web](03-3er-cuatrimestre/Aplicaciones-web/README.md) | HTML, CSS, JavaScript, servlets, JSP y MySQL |
+| [Base de datos para aplicaciones](03-3er-cuatrimestre/Base-de-datos-para-aplicaciones/README.md) | Consultas, vistas, procedimientos, triggers y respaldos |
+| [Sistemas operativos](03-3er-cuatrimestre/Sistemas-operativos/README.md) | Linux, terminal, usuarios, permisos, scripts y servidores en AWS |
+| [Integradora I](03-3er-cuatrimestre/Integradora-I/README.md) | Proyecto de equipo: sistema de citas con Java y MySQL, y guía de Git |
+
 ### 9no cuatrimestre
 
 | Materia | Temas |
@@ -54,6 +63,7 @@ Apuntes-UTEZ/
 │           ├── Trabajos/                  # Prácticas y ejercicios
 │           └── Examenes/                  # Exámenes resueltos
 ├── 02-2do-cuatrimestre/
+├── 03-3er-cuatrimestre/
 ├── 09-9no-semestre/
 └── 10-10mo-cuatrimestre/
 ```
@@ -63,7 +73,7 @@ No todas las unidades tienen las mismas carpetas: depende de lo que se haya trab
 ## Convenciones y Uso
 
 - Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
-- Los trabajos del 1er y 2do cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
+- Los trabajos del 1er, 2do y 3er cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
