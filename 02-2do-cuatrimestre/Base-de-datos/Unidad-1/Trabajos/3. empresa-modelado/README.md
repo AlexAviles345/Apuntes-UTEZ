@@ -1,6 +1,6 @@
 # Modelado de una empresa
 
-Diseño individual de la base de datos de una empresa con departamentos, proyectos y empleados. Incluye las reglas de negocio y el modelo lógico hecho en MySQL Workbench.
+Diseño individual de la base de datos de una empresa con departamentos, proyectos y empleados. Incluye el modelo conceptual y el modelo lógico hecho en MySQL Workbench.
 
 ![Modelo lógico con las tablas DEPARTMENT, PROJECT, EMPLOYEE, EMPLOYEE_has_PROJECT y EMPLOYEE_has_EMPLOYEE](imagenes/01-modelo-logico.webp)
 
@@ -19,7 +19,20 @@ Representar estos requisitos en un modelo conceptual y uno lógico:
 | Supervisor directo de cada empleado | No aparece | Pendiente |
 | Familiares dependientes, con nombre, sexo, nacimiento y parentesco | `EMPLOYEE_has_EMPLOYEE` | No cumple |
 
-## Cómo funciona
+## Modelo conceptual
+
+**Entidades:** Empresa, Empleado y Proyectos de empresa.
+
+**Relaciones:**
+
+- Un departamento puede tener varias ubicaciones.
+- Un departamento controla varios proyectos.
+- Un empleado pertenece a un departamento, pero puede trabajar en proyectos de otros.
+- Un empleado puede tener personas a su cargo. De cada una se guarda nombre, sexo, fecha de nacimiento y parentesco.
+
+## Modelo lógico
+
+El archivo [modelo-empresa.mwb](modelo-empresa.mwb) se abre y se edita con MySQL Workbench.
 
 - `DEPARTMENT` se une a `PROJECT` y a `EMPLOYEE` con relaciones 1:M.
 - `EMPLOYEE_has_PROJECT` resuelve la relación de varios a varios y guarda las horas.
@@ -121,7 +134,7 @@ Un proyecto puede tener empleados de otros departamentos. Por eso `ASIGNACION` n
 
 - Cambiar `DOUBLE` por `DECIMAL(10,2)` en el sueldo. `DOUBLE` es aproximado y no conviene para dinero.
 - Corregir `Firts Name` y usar nombres sin espacios.
-- En el modelo conceptual, listar también `Departamento` y `Dependiente`, y quitar `Empresa`: hay una sola y no se registra en ninguna tabla.
+- En el modelo conceptual, listar también `Departamento` y `Dependiente`: las relaciones los mencionan, pero no aparecen como entidades. `Empresa` sobra, porque hay una sola y no se registra en ninguna tabla.
 
 ## Conceptos para repasar
 
