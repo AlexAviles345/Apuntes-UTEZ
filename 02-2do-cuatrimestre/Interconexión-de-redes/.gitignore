@@ -1,0 +1,15 @@
+# Respaldos y autoguardados de Packet Tracer
+*.pkt~
+*.pkt.bak
+
+# Capturas completas de tráfico
+*.pcap
+*.pcapng
+
+# Archivos temporales de Office
+~$*
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
