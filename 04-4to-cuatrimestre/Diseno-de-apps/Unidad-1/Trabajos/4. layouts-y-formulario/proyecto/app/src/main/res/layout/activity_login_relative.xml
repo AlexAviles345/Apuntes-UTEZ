@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:gravity="center">
+
+
+    <!-- Titulo del login -->
+    <TextView
+        android:id="@+id/textView1"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Campo de usuario(email) -->
+    <EditText
+        android:id="@+id/editText1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textEmailAddress"
+        android:hint="Email"
+        android:layout_below="@id/textView1"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Campo de usuario(password) -->
+    <EditText
+        android:id="@+id/editText2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:hint="Password"
+        android:layout_below="@id/editText1"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Titulo de iniciar sesión -->
+    <Button
+        android:id="@+id/btInicioSesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar sesión"
+        android:layout_below="@+id/editText2"
+        android:layout_marginTop="16dp"
+        />
+
+    <!-- Titulo de Registro -->
+    <Button
+        android:id="@+id/btRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrarse"
+        android:layout_below="@+id/btInicioSesion"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/teal_200"/>
+
+
+
+</RelativeLayout>
