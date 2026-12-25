@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Login4D</string>
+    <string name="select_country_prompt">Selecciona tu país</string>
+</resources>
