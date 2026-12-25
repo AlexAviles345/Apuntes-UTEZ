@@ -1,0 +1,132 @@
+{
+  "info": {
+    "name": "Departamentos y empleados",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "getAll",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/examen/employee",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "examen",
+            "employee"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/examen/employee/1",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "examen",
+            "employee",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Ana\",\r\n    \"surname\": \"López\",\r\n    \"lastname\": \"Ruiz\",\r\n    \"department\": {\r\n        \"id\": 1\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base}}/examen/employee",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "examen",
+            "employee"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "putEmployee",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"Ana María\",\r\n    \"surname\": \"López\",\r\n    \"lastname\": \"Ruiz\",\r\n    \"status\": 1,\r\n    \"department\": {\r\n        \"id\": 1\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base}}/examen/employee",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "examen",
+            "employee"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base}}/examen/employee",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "examen",
+            "employee"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
