@@ -1,0 +1,28 @@
+//PROGRAMA: EJEMPLO DEL CICLO FOR
+//AUTOR: ALEXANDRO JESUS CERON AVILES
+//GRADO Y GRUPO: 4D
+//FECHA: 13/11/2024
+
+//DEFINIR PINES DE CONEXION Y VARIABLES
+#define LED D1 // DEFINIMOS PIN DE CONEXION P/ EL LED
+int x=0; // DECLARAMOS LA VARIABLE PARA EL CICLO FOR
+
+void setup() {
+  pinMode(LED, OUTPUT); //CONFIGURAMOS EL PIN 9 COMO SALIDA
+  Serial.begin(9600); // INICIALIZAMOS EL MONITOR SERIE
+}
+
+void loop() {
+  for(x; x<15; x++){
+    Serial.println("ESTAMOS DENTRO DEL CICLO FOR");
+    Serial.println(x);
+    digitalWrite(LED, HIGH); // ENCENDEMOS EL LED
+    delay(500); // RETARDO DE 1/2 SEG
+    digitalWrite(LED, LOW); // APAGAMOS EL LED
+    delay(500); // RETARDO DE 1/2 SEG
+  }
+
+  Serial.println("ESTAMOS FUERA DEL CICLO FOR");
+  digitalWrite(LED, LOW);
+
+}
