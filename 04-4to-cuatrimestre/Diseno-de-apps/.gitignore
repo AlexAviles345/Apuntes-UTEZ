@@ -1,0 +1,25 @@
+# Compilación
+build/
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Aplicaciones generadas
+*.apk
+*.aab
+*.ap_
+
+# Rutas y claves de cada equipo
+local.properties
+google-services.json
+secrets.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Editor
+.idea/
+*.iml
+.vscode/
