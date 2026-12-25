@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Unidad2-Alex</string>
+    <string name="close_drawer">Cerrar</string>
+    <string name="open_drawer">Abrir</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="title_mapsfbactivity">MapsActivity</string>
+</resources>

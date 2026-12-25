@@ -1,0 +1,4 @@
+# Copia este archivo como local.properties (no se sube al repositorio).
+# La ruta del SDK (sdk.dir) la agrega Android Studio al abrir el proyecto.
+# Clave de Google Maps, creada en Google Cloud Console con "Maps SDK for Android" activado.
+MAPS_API_KEY=TU_CLAVE_DE_GOOGLE_MAPS
