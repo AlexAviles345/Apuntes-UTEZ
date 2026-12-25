@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "NUMERO_DEL_PROYECTO",
+    "project_id": "ID_DEL_PROYECTO",
+    "storage_bucket": "ID_DEL_PROYECTO.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "ID_DE_LA_APP",
+        "android_client_info": {
+          "package_name": "utez.edu.mx.coffeecloud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "CLAVE_DE_LA_API"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
