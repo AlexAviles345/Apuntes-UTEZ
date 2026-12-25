@@ -1,0 +1,22 @@
+# Java
+bin/
+out/
+build/
+dist/
+target/
+nbproject/private/
+*.class
+*.jar
+
+# Editores
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
