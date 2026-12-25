@@ -1,0 +1,14 @@
+describe('Prueba de Espera y Recarga', () => {
+  it('Espera y recarga la pagina', () => {
+    cy.visit('https://example.cypress.io/commands/aliasing')
+    cy.get('.as-table').find('tbody>tr')
+      .first().find('td').first()
+      .find('button').as('firstBtn')
+    cy.get('@firstBtn').click()
+    cy.get('@firstBtn')
+      .should('have.text', 'Changed')
+    cy.reload()
+    cy.get('@firstBtn')
+    .should('have.text', 'Click to toggle')
+  })
+})
