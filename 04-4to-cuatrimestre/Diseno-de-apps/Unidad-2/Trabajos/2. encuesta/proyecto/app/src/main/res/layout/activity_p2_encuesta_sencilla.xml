@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".P2EncuestaSencilla">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_marginBottom="50dp">
+
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Encuesta"
+            android:textAlignment="center"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textViewP1Cine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="¿Te gusta el cine?" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupP1Cine"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RadioButton
+                android:id="@+id/radioButtonP1CineSi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Si" />
+
+            <RadioButton
+                android:id="@+id/radioButtonP1CineNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/textViewP2Viajar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="¿Prefieres viajar en verano?" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupP2Viajar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RadioButton
+                android:id="@+id/radioButtonP2ViajarSi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Si" />
+
+            <RadioButton
+                android:id="@+id/radioButtonP2ViajarNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/textViewP3Libros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="¿Te gusta leer libros?" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupP3Leer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RadioButton
+                android:id="@+id/radioButtonP3LibrosSi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Si" />
+
+            <RadioButton
+                android:id="@+id/radioButtonP3LibrosNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/textViewP4Hobbies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text=" Selecciona tus hobbies:" />
+
+        <CheckBox
+            android:id="@+id/checkBoxP4Videojuegos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jugar videojuegos" />
+
+        <CheckBox
+            android:id="@+id/checkBoxP4Pelis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver peliculas y series" />
+
+        <CheckBox
+            android:id="@+id/checkBoxP4Cocinar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cocinar" />
+
+        <CheckBox
+            android:id="@+id/checkBoxP4Deporte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Practicar un deporte" />
+
+        <TextView
+            android:id="@+id/textViewP5Mascota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text=" ¿Tienes mascota?" />
+
+        <Switch
+            android:id="@+id/switchP5Mascota"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No / Si" />
+
+        <Button
+            android:id="@+id/buttonEnviar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Enviar respuestas" />
+    </LinearLayout>
+
+</ScrollView>
