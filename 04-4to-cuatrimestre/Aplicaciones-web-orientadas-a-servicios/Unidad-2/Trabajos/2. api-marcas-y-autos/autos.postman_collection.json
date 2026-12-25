@@ -1,0 +1,125 @@
+{
+  "info": {
+    "name": "Marcas y autos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "findAllCars",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/crud/car",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "crud",
+            "car"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "findByIdCar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/crud/car/2",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "crud",
+            "car",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "saveCar",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"model\": \"civic type R\",\r\n    \"color\": \"dark gray\",\r\n    \"plates\": \"123-ABC\",\r\n    \"brand\": {\r\n        \"id\": 1\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base}}/crud/car",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "crud",
+            "car"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateCar",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"model\": \"civic type R\",\r\n    \"color\": \"yellow\",\r\n    \"plates\": \"118-ASE\",\r\n    \"brand\": {\r\n        \"id\": 3\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base}}/crud/car/3",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "crud",
+            "car",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteCar",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/crud/car/3",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "crud",
+            "car",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
