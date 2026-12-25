@@ -34,6 +34,17 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Integradora I](03-3er-cuatrimestre/Integradora-I/README.md) | Proyecto de equipo: sistema de citas con Java y MySQL, y guía de Git |
 | [Probabilidad y estadística](03-3er-cuatrimestre/Probabilidad-y-estad%C3%ADstica/README.md) | Estadística descriptiva, probabilidad, distribuciones y regresión |
 
+### 4to cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Estructura de datos aplicadas](04-4to-cuatrimestre/Estructura-de-datos-aplicadas/README.md) | Recursividad, arreglos, listas, pilas, colas y árboles en Java |
+| [Aplicaciones web orientadas a servicios](04-4to-cuatrimestre/Aplicaciones-web-orientadas-a-servicios/README.md) | Servicios web, Spring Boot, JWT, Node.js y Express |
+| [Evaluación y mejora para el desarrollo de software](04-4to-cuatrimestre/Evaluacion-y-mejora/README.md) | Pruebas con JUnit y Cypress, seguridad y usabilidad |
+| [Principios para la IoT](04-4to-cuatrimestre/Principios-para-la-IoT/README.md) | Circuitos, sensores, Arduino, ESP8266 y ThingsBoard |
+| [Estándares y métricas para el desarrollo de software](04-4to-cuatrimestre/Estandares-y-metricas/README.md) | Calidad, CMMI, MoProSoft y estimación de costos |
+| [Diseño de Apps](04-4to-cuatrimestre/Diseno-de-apps/README.md) | Android con Kotlin, Firebase y Google Maps |
+
 ### 9no cuatrimestre
 
 | Materia | Temas |
@@ -66,6 +77,7 @@ Apuntes-UTEZ/
 │           └── Examenes/                  # Exámenes resueltos
 ├── 02-2do-cuatrimestre/
 ├── 03-3er-cuatrimestre/
+├── 04-4to-cuatrimestre/
 ├── 09-9no-semestre/
 └── 10-10mo-cuatrimestre/
 ```
@@ -75,7 +87,7 @@ No todas las unidades tienen las mismas carpetas: depende de lo que se haya trab
 ## Convenciones y Uso
 
 - Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
-- Los trabajos del 1er, 2do y 3er cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
+- Los trabajos del 1er al 4to cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
