@@ -1,0 +1,24 @@
+CREATE DATABASE shop CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE shop;
+
+CREATE TABLE category(
+	id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE brand(
+	id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE product(
+	id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    description TEXT,
+    id_category BIGINT NOT NULL,
+    id_brand BIGINT NOT NULL,
+    FOREIGN KEY (id_category) REFERENCES category(id),
+    FOREIGN KEY (id_brand) REFERENCES brand(id)
+);
+
+DESCRIBE product;
