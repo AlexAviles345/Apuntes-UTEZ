@@ -1,0 +1,478 @@
+{
+  "info": {
+    "name": "Empleados",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Mascotas",
+      "item": [
+        {
+          "name": "findAll",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/pet",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "pet"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/pet/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "pet",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nickname\": \"Chilaquil\",\r\n    \"height\": 0.70,\r\n    \"weight\":2,\r\n    \"type\" : {\r\n        \"id\" : 1\r\n    }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/pet",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "pet"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nickname\": \"Guacamayo\",\r\n    \"height\": 0.8,\r\n    \"weight\":10\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/pet/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "pet",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/pet/2",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "pet",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Bill",
+      "item": [
+        {
+          "name": "findAll-Bill",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/bill",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "bill"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById-Bill",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/bill/2",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "bill",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save-Bill",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nip\": \"345-943\",\r\n    \"accountNumber\": \"1111132423\",\r\n    \"cardNumber\": \"34455434\",\r\n    \"employee\": {\r\n        \"id\": 3\r\n    }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/bill",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "bill"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-Bill",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nip\": \"102-103\",\r\n    \"accountNumber\": \"1111132423\",\r\n    \"cardNumber\": \"34455434\",\r\n    \"employee\": {\r\n        \"id\": 1\r\n    }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/bill/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "bill",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete-Bill",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/bill/2",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "bill",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Department",
+      "item": [
+        {
+          "name": "findAll-Department",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/department",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "department"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById-Department",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/department/2",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "department",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save-Department",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Cultura\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/department",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "department"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-department",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Deporte\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/department/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "department",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete-Department",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/department/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "department",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Employee",
+      "item": [
+        {
+          "name": "findAll-Employee",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/employee",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "employee"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById-Employee",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/employee/2",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "employee",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save-Employee",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"eMail\": \"ana@example.com\",\r\n    \"fullName\": \"Ana López Ruiz\",\r\n    \"department\": {\r\n        \"id\": 2\r\n    },\r\n    \"roles\": [\r\n        {\r\n            \"id\": 3\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/employee",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "employee"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-employee",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"eMail\": \"ana@example.com\",\r\n    \"fullName\": \"Ana López Ruiz\",\r\n    \"department\": {\r\n        \"id\": 3\r\n    },\r\n    \"roles\": [\r\n        {\r\n            \"id\": 2\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/api/employee/4",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "employee",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete-Employee",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/employee/3",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "employee",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:8081"
+    }
+  ]
+}
