@@ -31,7 +31,7 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Aplicaciones web](03-3er-cuatrimestre/Aplicaciones-web/README.md) | HTML, CSS, JavaScript, servlets, JSP y MySQL |
 | [Base de datos para aplicaciones](03-3er-cuatrimestre/Base-de-datos-para-aplicaciones/README.md) | Consultas, vistas, procedimientos, triggers y respaldos |
 | [Sistemas operativos](03-3er-cuatrimestre/Sistemas-operativos/README.md) | Linux, terminal, usuarios, permisos, scripts y servidores en AWS |
-| [Integradora I](03-3er-cuatrimestre/Integradora-I/README.md) | Administración de proyectos, sistema de citas con Java y MySQL, sus documentos y guía de Git |
+| [Integradora I](03-3er-cuatrimestre/Integradora-I/README.md) | Administración de proyectos, documentos de ejemplo y guía de Git |
 | [Probabilidad y estadística](03-3er-cuatrimestre/Probabilidad-y-estad%C3%ADstica/README.md) | Estadística descriptiva, probabilidad, distribuciones y regresión |
 
 ### 4to cuatrimestre
