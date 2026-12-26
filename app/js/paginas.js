@@ -60,6 +60,12 @@ function libreta(indice, portada) {
     abierto = i;
     const t = temas[i];
     portada.dataset.tema = t.id;
+    const barra = document.querySelector('.barra');
+    const primera = !barra.dataset.tema;
+    // Al cargar, la barra y la portada toman el color a la vez, sin transición.
+    if (primera) barra.style.transition = 'none';
+    barra.dataset.tema = t.id;
+    if (primera) requestAnimationFrame(() => requestAnimationFrame(() => { barra.style.transition = ''; }));
     cejas.forEach((c, n) => c.setAttribute('aria-pressed', String(n === i)));
     hoja.replaceChildren(dibujo(t.id, 'dibujo--nuevo'), h('p', { class: 'libreta__resumen' }, t.resumen),
       h('ul', {}, indice.materias.filter((m) => m.tema === t.id).map((m) => h('li', {}, h('a', { href: enlace(m.id) }, m.nombre)))));
@@ -68,6 +74,15 @@ function libreta(indice, portada) {
   tira.append(...cejas);
   abrir(abierto % temas.length);
   return h('div', { class: 'libreta', role: 'group', 'aria-label': 'Hojear los temas' }, hoja, tira);
+}
+
+/** La barra comparte el color de la portada hasta que esta queda arriba, fuera de la vista. */
+function unirBarra(portada) {
+  const barra = document.querySelector('.barra');
+  const vigia = new IntersectionObserver(([e]) => {
+    if (portada.isConnected) barra.classList.toggle('barra--encima', !e.isIntersecting); else vigia.disconnect();
+  }, { rootMargin: `-${barra.offsetHeight}px 0px 0px` });
+  vigia.observe(portada);
 }
 
 /** Tres búsquedas al azar, cada una de un tema distinto. */
@@ -118,7 +133,7 @@ export function vistaInicio({ indice, mapa }) {
         h('h2', { id: 'titulo-temas' }, 'Todos los temas'),
         h('div', { class: 'interruptor', role: 'group', 'aria-label': 'Ordenar las materias' }, botones)),
       carpetas));
-  return { titulo: '', clase: 'inicio', nodo, alMostrar() { centrar(portada.querySelector('.libreta__cejas')); } };
+  return { titulo: '', clase: 'inicio', nodo, alMostrar() { centrar(portada.querySelector('.libreta__cejas')); unirBarra(portada); } };
 }
 
 /* ---------- Materia ---------- */
