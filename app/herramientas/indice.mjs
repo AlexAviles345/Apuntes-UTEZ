@@ -82,10 +82,27 @@ function nombreDeSeccion(carpeta) {
 // Primero la teoría general, luego las unidades y al final los proyectos.
 const lugar = (carpeta) => (/^unidad/i.test(carpeta) ? 1 : /^proyecto/i.test(carpeta) ? 2 : 0);
 
+/** Mes del último cambio de cada archivo, según Git: "2026-12". Con el historial incompleto no hay fechas, para no mostrar una falsa. */
+function fechasDeCambio() {
+  const git = (...args) => execFileSync('git', ['-c', 'core.longpaths=true', '-c', 'core.quotepath=false', ...args], { cwd: RAIZ, maxBuffer: 64e6, encoding: 'utf8' });
+  const fechas = new Map();
+  if (git('rev-parse', '--is-shallow-repository').trim() === 'true') {
+    console.warn('El historial de Git está incompleto: las páginas no dirán cuándo se actualizaron.');
+    return fechas;
+  }
+  let mes = '';
+  for (const linea of git('log', '--format=@%cs', '--name-only').split('\n')) {
+    if (linea.startsWith('@')) mes = linea.slice(1, 8);
+    else if (linea && !fechas.has(linea)) fechas.set(linea, mes);
+  }
+  return fechas;
+}
+
 export function crearIndice() {
   const temario = JSON.parse(fs.readFileSync(path.join(APP, 'temas.json'), 'utf8'));
   const archivos = archivosDelRepositorio();
   const peso = new Map(archivos.map((f) => [f, fs.statSync(path.join(RAIZ, f)).size]));
+  const fechas = fechasDeCambio();
   const usados = new Set();
   const unico = (id) => { let r = id; for (let n = 2; usados.has(r); n++) r = `${id}-${n}`; usados.add(r); return r; };
   const buscador = [];
@@ -95,7 +112,7 @@ export function crearIndice() {
     const a = analizar(leer(ruta));
     const p = {
       id: id === null ? extra.idFijo : unico(id), ruta, titulo: temario.titulos[id] ?? (tituloCorto(a.titulo) || nombreDeCarpeta(path.posix.basename(ruta, '.md'))),
-      minutos: Math.max(1, Math.round(a.palabras / 200)), ...(extra.etiqueta && { etiqueta: extra.etiqueta }),
+      minutos: Math.max(1, Math.round(a.palabras / 200)), ...(extra.etiqueta && { etiqueta: extra.etiqueta }), ...(fechas.has(ruta) && { fecha: fechas.get(ruta) }),
     };
     buscador.push([p.id, a.secciones.map((s) => [s.titulo, s.ancla, s.texto])]);
     return { p, resumen: a.resumen };
@@ -110,7 +127,7 @@ export function crearIndice() {
     const readme = dentro.includes('README.md') ? analizar(leer(`${carpeta}/README.md`)) : null;
     const id = unico(identificador(nombreCarpeta));
     const materia = {
-      id, carpeta, cuatrimestre: parseInt(ciclo, 10),
+      id, carpeta, cuatrimestre: parseInt(ciclo, 10), visto: temario.vistoEn[parseInt(ciclo, 10)],
       nombre: datos.nombre ?? readme?.titulo ?? mayuscula(nombreDeCarpeta(nombreCarpeta)),
       resumen: datos.resumen ?? readme?.resumen ?? '',
       tema: temario.temas.some((t) => t.id === datos.tema) ? datos.tema : 'otras',
@@ -143,6 +160,8 @@ export function crearIndice() {
       return {
         id: idTrabajo, tipo, titulo, resumen, carpeta: `${carpeta}/${ruta}`, paginas,
         archivos: propios.length, peso: propios.reduce((s, f) => s + peso.get(`${carpeta}/${f}`), 0),
+        // Sin página escrita, vale el archivo que cambió al último.
+        ...(!paginas.length && { fecha: propios.map((f) => fechas.get(`${carpeta}/${f}`)).filter(Boolean).sort().at(-1) }),
       };
     };
 

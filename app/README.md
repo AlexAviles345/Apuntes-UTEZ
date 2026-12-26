@@ -16,7 +16,8 @@ Después abre <http://localhost:4173>. Al iniciar se vuelve a leer el repositori
 
 1. `herramientas/indice.mjs` recorre las carpetas de los cuatrimestres y genera `datos/`: el menú, el buscador y la lista de archivos de cada materia.
 2. El navegador descarga cada documento `.md` cuando alguien lo abre y lo convierte en una página.
-3. Los enlaces entre documentos se traducen a páginas del sitio. Si un enlace apunta a algo que no existe, queda solo el texto.
+3. Cada página dice cuándo se vio el tema por última vez, según `vistoEn` en `temas.json`, y cuándo cambió el documento, según Git.
+4. Los enlaces entre documentos se traducen a páginas del sitio. Si un enlace apunta a algo que no existe, queda solo el texto.
 
 | Carpeta o archivo | Contenido |
 |---|---|
@@ -31,7 +32,7 @@ Después abre <http://localhost:4173>. Al iniciar se vuelve a leer el repositori
 ## Agregar una materia
 
 1. Agrega la carpeta con la organización de siempre: `Unidad-N/Guia de estudio - Teoria.md` y `Unidad-N/Trabajos/1. nombre/README.md`.
-2. En `temas.json`, escribe su tema y una descripción con palabras sencillas. Si falta, la materia aparece en "Otras materias".
+2. En `temas.json`, escribe su tema y una descripción con palabras sencillas. Si falta, la materia aparece en "Otras materias". Si el cuatrimestre es nuevo, agrega en `vistoEn` el último mes en que se cursó.
 3. Revisa los enlaces, las imágenes y las fórmulas:
 
 ```bash

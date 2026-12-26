@@ -7,7 +7,7 @@
 html { font-size: 10pt; }
 body { display: block; }
 h1 { font-size: 24pt; }
-.barra, .pie, .saltar, .mensajes, .lector__menu, .lector__indice, .indice-movil, .acciones, .paginas, .archivos, .practicar, .vecinos, .bloque__barra .boton, .migas, .dibujo { display: none !important; }
+.barra, .pie, .saltar, .mensajes, .lector__menu, .lector__indice, .indice-movil, .acciones, .paginas, .archivos, .practicar, .vecinos, .bloque__barra .boton, .migas, .dibujo, .cabeza__fechas button, .cabeza__aviso { display: none !important; }
 main { max-width: none; padding: 0; }
 .lector { display: block; }
 .hoja { border: 0; box-shadow: none; padding: 0 !important; }

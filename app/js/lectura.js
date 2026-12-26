@@ -6,7 +6,7 @@ import { crearDocumento, irAlNodo } from './documento.js';
 import { descargarArchivo, descargarCarpeta, imprimir } from './descargas.js';
 import { explorador } from './explorador.js';
 import { prepararDocumento } from './markdown.js';
-import { cuatrimestre, enlace, migas, minutos } from './paginas.js';
+import { cuatrimestre, enlace, fechas, migas, minutos } from './paginas.js';
 import { tamano } from './texto.js';
 
 /** Menú con todas las guías y ejemplos de la materia. */
@@ -110,6 +110,7 @@ export async function vistaLectura(sitio, lugar) {
       h('header', { class: 'cabeza' }, dibujo(materia.tema, 'cabeza__dibujo'),
         h('h1', {}, titulo),
         h('p', { class: 'cabeza__datos' }, h('span', { class: 'ciclo' }, cuatrimestre(materia.cuatrimestre)), [tipo, pagina && minutos(pagina.minutos)].filter(Boolean).join(' · ')),
+        fechas(materia.visto, pagina?.fecha ?? trabajo?.fecha),
         h('div', { class: 'acciones' }, h('button', { class: 'boton lector__abrir', type: 'button', onclick: abrirCajon }, icono('menu'), 'Contenido'), descargas)),
       paginas,
       indice && h('details', { class: 'indice-movil' }, h('summary', {}, 'En esta página'), indice.cloneNode(true)),
