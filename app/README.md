@@ -29,15 +29,9 @@ Después abre <http://localhost:4173>. Al iniciar se vuelve a leer el repositori
 
 `datos/` y `_sitio/` se generan solas y no se guardan en Git.
 
-## Agregar una materia
+## Agregar o actualizar contenido
 
-1. Agrega la carpeta con la organización de siempre: `Unidad-N/Guia de estudio - Teoria.md` y `Unidad-N/Trabajos/1. nombre/README.md`.
-2. En `temas.json`, escribe su tema y una descripción con palabras sencillas. Si falta, la materia aparece en "Otras materias". Si el cuatrimestre es nuevo, agrega en `vistoEn` el último mes en que se cursó.
-3. Revisa los enlaces, las imágenes y las fórmulas:
-
-```bash
-node app/herramientas/revisar.mjs
-```
+La guía [Agregar y actualizar contenido](AGREGAR-CONTENIDO.md) explica cómo hacer que aparezca un trabajo, una unidad, una materia, un cuatrimestre o un tema, y qué revisar antes de publicarlo.
 
 ## Publicarla
 
