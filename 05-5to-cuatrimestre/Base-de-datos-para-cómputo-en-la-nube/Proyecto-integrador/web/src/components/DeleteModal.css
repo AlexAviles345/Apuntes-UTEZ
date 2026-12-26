@@ -1,0 +1,83 @@
+.delete-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .delete-modal-container {
+    background-color: rgba(205, 235, 203, 1);
+    border-radius: 16px;
+    width: 380px;
+    padding: 24px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .delete-modal-close-btn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #999;
+    cursor: pointer;
+  }
+  
+  .delete-modal-title {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  
+  .delete-modal-animal-name {
+    color: #666;
+    margin-bottom: 24px;
+    font-weight: bold;
+  }
+  
+  .delete-modal-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .delete-modal-btn {
+    flex-grow: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .delete-modal-btn-cancel {
+    background-color: #F0F0F0;
+    color: #333;
+  }
+  
+  .delete-modal-btn-cancel:hover {
+    background-color: #E0E0E0;
+  }
+  
+  .delete-modal-btn-confirm {
+    background-color: #FF6B6B;
+    color: white;
+  }
+  
+  .delete-modal-btn-confirm:hover {
+    background-color: #FF5252;
+  }
+  
+  .Navbar-modal {
+    background-color: greenyellow;
+  }

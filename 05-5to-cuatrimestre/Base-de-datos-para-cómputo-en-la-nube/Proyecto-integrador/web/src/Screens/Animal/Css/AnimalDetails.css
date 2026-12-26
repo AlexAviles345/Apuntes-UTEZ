@@ -1,0 +1,130 @@
+.animal-details-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .animal-details-content {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+  }
+  
+  .animal-details-card {
+    background-color: rgba(205, 235, 203, 1);
+    border-radius: 16px;
+    width: 800px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .animal-details-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 10;
+  }
+  
+  .animal-details-image-container {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+  }
+  
+  .animal-details-image {
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  .animal-details-info {
+    width: 60%;
+    padding: 20px;
+    background-color: rgba(205, 235, 203, 1);
+  }
+  
+  .animal-details-header {
+    margin-bottom: 20px;
+  }
+  
+  .animal-details-header h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+  }
+  
+  .animal-details-family {
+    color: #666;
+    margin: 5px 0 0;
+  }
+  
+  .animal-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .animal-details-grid-item {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .animal-details-grid-item .label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+  }
+  
+  .animal-details-grid-item .value {
+    font-size: 16px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  .animal-details-description {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 15px;
+    border-radius: 8px;
+  }
+  
+  .animal-details-description h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  /* Media query para dispositivos móviles */
+  @media (max-width: 768px) {
+    .animal-details-card {
+      flex-direction: column;
+      width: 95%;
+    }
+    
+    .animal-details-image-container,
+    .animal-details-info {
+      width: 100%;
+    }
+    
+    .animal-details-grid {
+      grid-template-columns: 1fr;
+    }
+  }

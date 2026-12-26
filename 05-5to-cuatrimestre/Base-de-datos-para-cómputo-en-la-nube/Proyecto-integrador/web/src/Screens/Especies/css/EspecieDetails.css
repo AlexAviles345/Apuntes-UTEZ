@@ -1,0 +1,96 @@
+.especie-details-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .especie-details-content {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+  }
+  
+  .especie-details-card {
+    background-color: rgba(205, 235, 203, 1);
+    border-radius: 16px;
+    width: 500px;  /* Reducido de 800px */
+    min-height: 180px; /* Altura mínima */
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+  }
+  
+  .especie-details-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    border: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 14px;
+  }
+  
+  .especie-details-header {
+    margin-bottom: 15px;
+  }
+  
+  .especie-details-header h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #333;
+  }
+  
+  .especie-details-scientific-name {
+    color: #666;
+    margin: 3px 0 0;
+    font-style: italic;
+    font-size: 14px;
+  }
+  
+  .especie-details-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1fr;  /* Primera columna más estrecha */
+    gap: 10px 20px;
+  }
+  
+  .especie-details-grid-item {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .especie-details-grid-item .label {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 2px;
+  }
+  
+  .especie-details-grid-item .value {
+    font-size: 15px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  /* Media query para dispositivos móviles */
+  @media (max-width: 768px) {
+    .especie-details-card {
+      width: 90%;
+      min-height: auto;
+    }
+    
+    .especie-details-grid {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+  }
