@@ -1,0 +1,12 @@
+[
+  { "nombre": "Espada de Diamante", "tipo": "arma", "daño": 7, "durabilidad": 1561, "encantamientos": [{ "nombre": "Filo", "nivel": 5 }, { "nombre": "Irrompibilidad", "nivel": 3 }], "propiedades": { "brilla": true, "rompible": true } },
+  { "nombre": "Espada de Hierro", "tipo": "arma", "daño": 6, "durabilidad": 250, "encantamientos": [{ "nombre": "Filo", "nivel": 2 }], "propiedades": { "brilla": true, "rompible": true } },
+  { "nombre": "Espada de Madera", "tipo": "arma", "daño": 4, "durabilidad": 59, "encantamientos": [], "propiedades": { "brilla": false, "rompible": true } },
+  { "nombre": "Pico de Diamante", "tipo": "herramienta", "daño": 5, "durabilidad": 1561, "encantamientos": [{ "nombre": "Eficiencia", "nivel": 4 }], "propiedades": { "brilla": true, "rompible": true } },
+  { "nombre": "Hacha de Hierro", "tipo": "herramienta", "daño": 9, "durabilidad": 250, "encantamientos": [{ "nombre": "Filo", "nivel": 1 }], "propiedades": { "brilla": true, "rompible": true } },
+  { "nombre": "Pala de Piedra", "tipo": "herramienta", "daño": 3, "durabilidad": 131, "encantamientos": [], "propiedades": { "brilla": false, "rompible": true } },
+  { "nombre": "Casco de Diamante", "tipo": "armadura", "daño": 0, "durabilidad": 363, "encantamientos": [{ "nombre": "Protección", "nivel": 4 }], "propiedades": { "brilla": true, "rompible": true } },
+  { "nombre": "Casco de Tortuga", "tipo": "casco", "daño": 0, "durabilidad": 275, "encantamientos": [{ "nombre": "Respiración", "nivel": 3 }], "propiedades": { "brilla": true, "rompible": true } },
+  { "nombre": "Botas de Hierro", "tipo": "armadura", "daño": 0, "durabilidad": 195, "encantamientos": [], "propiedades": { "brilla": false, "rompible": true } },
+  { "nombre": "Estrella del Nether", "tipo": "material", "daño": 0, "durabilidad": 0, "encantamientos": [], "propiedades": { "brilla": true, "rompible": false } }
+]
