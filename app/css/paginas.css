@@ -1,0 +1,175 @@
+/* Inicio, materia y buscador. */
+
+/* ---------- Inicio ---------- */
+.inicio { max-width: 72rem; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(2.5rem, 6vw, 4rem); }
+/* La portada ocupa todo el ancho y toma el color del tema abierto en la libreta. */
+.portada {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 34rem); gap: 3rem; align-items: center;
+  --portada: var(--fuerte);
+  margin-top: -2rem; padding: 3.5rem 0; background: var(--portada); color: #fff;
+  box-shadow: 0 0 0 100vmax var(--portada); clip-path: inset(0 -100vmax);
+}
+[data-modo="oscuro"] .portada { --portada: #22304f; --portada: color-mix(in srgb, var(--fuerte) 62%, #10151d); }
+.portada__texto { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; font-size: 1.2rem; }
+.portada h1 { font-size: clamp(2.7rem, 1.6rem + 4.2vw, 4.7rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.02; }
+.portada__ideas { font-size: 1.05rem; }
+.portada a { color: inherit; }
+.portada :focus-visible { outline-color: currentColor; }
+.portada .buscador input { border-color: transparent; color: var(--tinta); }
+.portada .buscador .boton { background: #18212f; border-color: #18212f; color: #fff; }
+.portada .buscador .boton:hover { background: #000; }
+[data-modo="oscuro"] .portada .buscador .boton { background: #e6eaf1; border-color: #e6eaf1; color: #10151d; }
+[data-modo="oscuro"] .portada .buscador .boton:hover { background: #fff; }
+
+.libreta { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; font-size: 1.05rem; }
+.libreta__hoja {
+  position: relative; z-index: 1; height: 28.5rem; padding: 1.6rem 1.5rem 1rem 3.6rem; border-radius: 14px 0 14px 14px; color: var(--tinta);
+  background:
+    radial-gradient(circle at 1.5rem 1.5rem, var(--portada) .42rem, transparent .47rem) 0 0 / 100% 3rem,
+    repeating-linear-gradient(var(--cuadro) 0 1px, transparent 1px 1.4rem), repeating-linear-gradient(90deg, var(--cuadro) 0 1px, transparent 1px 1.4rem), var(--hoja);
+  --cuadro: rgb(80 110 170 / .13);
+  box-shadow: -6px 7px 0 rgb(255 255 255 / .55), -12px 14px 0 rgb(255 255 255 / .28), 0 24px 40px rgb(0 0 0 / .22);
+}
+[data-modo="oscuro"] .libreta__hoja { box-shadow: -6px 7px 0 rgb(255 255 255 / .16), -12px 14px 0 rgb(255 255 255 / .08); }
+.libreta__hoja .dibujo { max-width: 17rem; margin: 0 auto; }
+.libreta__resumen { margin: .7rem 0 .5rem; line-height: 1.4; }
+.libreta__hoja li a { display: inline-block; padding: .2rem 0; color: var(--tema); font-weight: 700; }
+.libreta__cejas { display: grid; gap: 4px; justify-items: start; padding-top: .6rem; }
+.libreta__ceja {
+  min-height: 2.85rem; padding: .3rem .9rem .3rem 1rem; border: 0; border-radius: 0 12px 12px 0; background: var(--fuerte); color: #fff;
+  box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .55); font: 600 1rem/1.15 var(--letra); text-align: left;
+}
+.libreta__ceja[aria-pressed="true"] { background: var(--hoja); color: var(--tinta); box-shadow: none; padding-right: 1.5rem; }
+[data-modo="oscuro"] .libreta__ceja[aria-pressed="true"] { background: var(--tema); color: var(--sobre-tema); }
+
+.buscador { display: flex; gap: .6rem; max-width: 44rem; }
+.buscador input { flex: 1; min-width: 0; padding: .75rem 1.1rem; font-size: 1.15rem; border: 2px solid var(--tinta); border-radius: 10px; background: var(--hoja); }
+.buscador input::placeholder, .barra__buscar input::placeholder { color: var(--suave); opacity: 1; }
+.buscador .boton { padding-inline: 1.4rem; border-radius: 10px; }
+
+.inicios h2, .encabezado-lista h2 { font: 700 1.9rem/1.2 var(--letra); }
+.inicios ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 1rem; margin-top: 1.2rem; }
+.inicios a { display: grid; gap: .3rem; align-content: start; height: 100%; padding: 1.2rem; border: 2px solid var(--tema); border-radius: 14px; background: var(--hoja); color: inherit; text-decoration: none; }
+/* A tamaño chico, el efecto de trazo a mano estorba. */
+.inicios .dibujo g, .carpeta__resumen .dibujo g { filter: none; }
+.inicios .dibujo { width: 9.5rem; margin-bottom: .6rem; }
+.inicios strong { font: 700 1.2rem/1.25 var(--letra); }
+.inicios a > span { font-size: 1rem; line-height: 1.45; color: var(--suave); }
+.inicios a:is(:hover, :focus-visible) { background: var(--fuerte); border-color: var(--fuerte); color: #fff; }
+.inicios a:is(:hover, :focus-visible) > span { color: inherit; }
+.inicios a:is(:hover, :focus-visible) .dibujo { color: #fff; }
+.inicios a:is(:hover, :focus-visible) .dibujo .r { stroke: #fff; fill: #fff; }
+
+/* Al pasar por una lista, el renglón toma el color de su tema */
+.materia:hover, .guias a:hover, .ejemplos a:hover { background: var(--hundido); background: color-mix(in srgb, var(--tema) 11%, var(--hoja)); }
+.materia:hover .materia__nombre, .guias a:hover .guias__nombre, .ejemplos a:hover .ejemplos__nombre { color: var(--tema); }
+
+.encabezado-lista { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; }
+.interruptor { display: inline-flex; padding: .2rem; gap: .2rem; border: 1px solid var(--linea); border-radius: 10px; background: var(--hoja); }
+.interruptor button { min-height: 2.4rem; padding: .3rem .9rem; border: 0; border-radius: 7px; background: none; font-size: 1rem; }
+.interruptor button:hover { background: var(--hundido); }
+.interruptor button[aria-pressed="true"] { background: var(--tinta); color: var(--hoja); }
+
+/* Cada tema es una hoja con su separador de color */
+.carpetas { columns: 2; column-gap: 2rem; margin-top: 1.5rem; }
+.carpeta { break-inside: avoid; padding-bottom: 2rem; }
+.carpeta__ceja { display: inline-block; padding: .5rem 1.2rem .45rem; border-radius: 10px 10px 0 0; background: var(--tema); color: var(--sobre-tema); font: 700 1.15rem/1.3 var(--letra); }
+.carpeta:nth-child(3n + 2) .carpeta__ceja { margin-left: 2.5rem; }
+.carpeta:nth-child(3n) .carpeta__ceja { margin-left: 5rem; }
+.carpeta:nth-child(3n + 1) .carpeta__hoja { border-top-left-radius: 0; }
+.carpeta__hoja { padding: 1.1rem .5rem .5rem; background: var(--hoja); border: 1px solid var(--linea); border-top: 4px solid var(--tema); border-radius: 10px; box-shadow: var(--sombra); }
+.carpeta__resumen { display: grid; grid-template-columns: 1fr 8rem; gap: 1rem; align-items: center; padding: 0 .9rem .7rem; color: var(--suave); font-size: 1.05rem; line-height: 1.45; }
+.materias li + li { border-top: 1px solid var(--linea); }
+.materia { display: grid; gap: .15rem; padding: .8rem .9rem .9rem; border-radius: 8px; color: inherit; text-decoration: none; line-height: 1.4; }
+.materia__nombre { justify-self: start; font-weight: 700; font-size: 1.15rem; }
+.materia[data-tema] .materia__nombre::before { content: ""; display: inline-block; width: .7em; height: .7em; margin-right: .5em; border-radius: 2px; background: var(--tema); }
+.materia__resumen { font-size: 1rem; }
+.materia__cuenta { font-size: .95rem; color: var(--suave); }
+@media (max-width: 860px) {
+  .carpetas { columns: 1; }
+}
+@media (max-width: 500px) {
+  .carpeta:nth-child(3n + 2) .carpeta__ceja { margin-left: 1.25rem; }
+  .carpeta:nth-child(3n) .carpeta__ceja { margin-left: 2.5rem; }
+  .buscador .boton { padding-inline: 1rem; }
+  .buscador input { padding-inline: .9rem; }
+}
+
+/* ---------- Piezas compartidas ---------- */
+.migas { font-size: 1rem; color: var(--suave); }
+.migas ol { display: flex; flex-wrap: wrap; gap: .1rem .5rem; }
+.migas li + li::before { content: "›"; margin-right: .5rem; }
+.migas a { color: inherit; }
+.cabeza { position: relative; display: grid; gap: .7rem; padding: .6rem 0 1.4rem; }
+.cabeza > :not(.dibujo) { margin-right: 13rem; }
+.cabeza__dibujo { position: absolute; right: 0; top: .4rem; width: 11.5rem; }
+.cabeza__resumen { max-width: 46rem; font-size: 1.2rem; }
+.cabeza__datos { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; color: var(--suave); font-size: 1rem; }
+.ciclo { padding: .1rem .6rem; border: 1px solid var(--tema); border-radius: 6px; color: var(--tema); font-weight: 600; }
+
+/* ---------- Materia ---------- */
+.pagina-materia { max-width: 68rem; margin: 0 auto; }
+.pagina-materia .carpeta { padding: .9rem 0 0; }
+.pagina-materia .carpeta .carpeta__ceja { margin-left: 0; }
+.pagina-materia .carpeta .cabeza { padding: clamp(1.1rem, 3vw, 1.9rem); border-top-left-radius: 0; }
+.pagina-materia .cabeza__dibujo { right: 1.9rem; top: 1.9rem; width: 15rem; }
+.pagina-materia .cabeza > :not(.dibujo) { margin-right: 17rem; }
+.pagina-materia .acciones { margin-top: .4rem; }
+@media (max-width: 760px) {
+  .cabeza > .cabeza__dibujo { position: static; width: 9rem; }
+  .cabeza > :not(.dibujo), .pagina-materia .cabeza > :not(.dibujo) { margin-right: 0; }
+}
+.unidad { margin-top: 1.25rem; padding: clamp(1.1rem, 3vw, 1.9rem); }
+.unidad__titulo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: .75rem 1.5rem; margin-bottom: 1.1rem; }
+.unidad__titulo h2 { flex: 1 1 20rem; font-size: 1.55rem; letter-spacing: -.01em; }
+.unidad__numero { display: block; margin-bottom: .2rem; color: var(--tema); font-size: 1.05rem; letter-spacing: 0; }
+.unidad__partes { display: grid; gap: 1.5rem 2.5rem; }
+.unidad h3 { margin-bottom: .4rem; font-size: 1rem; color: var(--suave); font-weight: 600; }
+@media (min-width: 860px) { .unidad__partes--dos { grid-template-columns: 2fr 3fr; } }
+.guias a { display: grid; gap: .1rem; padding: .8rem 1rem; margin-bottom: .6rem; border: 2px solid var(--tema); border-radius: 10px; color: inherit; text-decoration: none; line-height: 1.35; }
+.guias__nombre { justify-self: start; font-weight: 700; }
+.guias__tiempo { font-size: .95rem; color: var(--suave); }
+.ejemplos li + li { border-top: 1px solid var(--linea); }
+.ejemplos a { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .6rem; margin-inline: -.6rem; padding: .7rem .8rem; border-radius: 8px; color: inherit; text-decoration: none; line-height: 1.4; }
+.ejemplos__nombre { font-weight: 600; }
+.ejemplos__tipo { padding: 0 .5rem; border: 1px solid var(--linea); border-radius: 5px; font-size: .85rem; color: var(--suave); }
+.ejemplos__resumen { flex: 1 0 100%; font-size: 1rem; color: var(--suave); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+
+/* ---------- Buscador ---------- */
+.pagina-busqueda { max-width: 52rem; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; justify-items: stretch; }
+.pagina-busqueda .buscador { max-width: none; }
+.pagina-busqueda > .boton { justify-self: center; }
+.resultados { display: grid; grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+.resultados li { padding: 1.1rem 1.3rem; background: var(--hoja); border: 1px solid var(--linea); border-radius: 10px; }
+.resultados h2 { font-size: 1.3rem; margin: .1rem 0 .35rem; }
+.resultados h2 small { margin-left: .7rem; font-weight: 400; font-size: .95rem; white-space: nowrap; }
+.resultados p { overflow-wrap: anywhere; line-height: 1.5; }
+.resultados .resultados__lugar { font-size: .95rem; color: var(--suave); }
+.resultados__lugar::before { content: ""; display: inline-block; width: .75em; height: .75em; margin-right: .5em; border-radius: 2px; background: var(--tema); }
+.resultados__parte { font-weight: 600; }
+.resultados__otras { margin-top: .4rem; font-size: 1rem; color: var(--suave); }
+
+/* ---------- Portada en pantallas chicas ---------- */
+@media (max-width: 1080px) {
+  .portada { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 2.2rem 0 2.8rem; }
+  .libreta { grid-template-columns: minmax(0, 1fr); max-width: 40rem; }
+  .libreta__cejas { order: -1; display: flex; align-items: end; gap: 4px; padding: 0; margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); overflow-x: auto; scrollbar-width: none; }
+  .libreta__ceja { flex: none; border-radius: 12px 12px 0 0; padding: .4rem .9rem; }
+  .libreta__ceja[aria-pressed="true"] { padding-right: .9rem; }
+  .libreta__hoja { height: 25.5rem; border-radius: 0 0 14px 14px; padding-right: 1rem; }
+  .libreta__hoja .dibujo { max-width: 13.5rem; }
+}
+
+/* ---------- Movimiento ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .portada { transition: background-color .35s, box-shadow .35s; }
+  .libreta__ceja { transition: padding .18s ease-out; }
+  .dibujo--nuevo path { stroke-dasharray: 1; animation: trazar .8s ease-out both; }
+  .dibujo--nuevo .r { animation: trazar .8s ease-out both, colorear .8s ease-out both; }
+  .dibujo--nuevo text { animation: aparecer .5s .35s both; }
+  .inicios a:hover .dibujo, .materia:hover .dibujo { animation: menear .35s; }
+}
+@keyframes trazar { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes colorear { from { fill-opacity: 0; } 60% { fill-opacity: 0; } }
+@keyframes aparecer { from { opacity: 0; } }
+@keyframes menear { 30% { transform: rotate(-4deg); } 70% { transform: rotate(3deg); } }
