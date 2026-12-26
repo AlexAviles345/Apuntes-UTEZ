@@ -195,6 +195,6 @@ export function vistaNoExiste() {
     titulo: 'Página no encontrada',
     nodo: h('div', { class: 'hoja mensaje-pagina' }, h('h1', {}, 'Esta página no existe'),
       h('p', {}, 'Tal vez la dirección cambió. Busca el tema o regresa al inicio.'),
-      h('p', { class: 'acciones' }, h('a', { class: 'boton boton--fuerte', href: '#/' }, 'Ir al inicio'), h('a', { class: 'boton', href: '#/buscar/' }, 'Buscar un tema'))),
+      h('p', { class: 'acciones' }, h('a', { class: 'boton boton--fuerte', href: '#/' }, icono('volver'), 'Ir al inicio'), h('a', { class: 'boton', href: '#/buscar/' }, 'Buscar un tema'))),
   };
 }

@@ -14,6 +14,7 @@ export function h(etiqueta, atributos = {}, ...hijos) {
 }
 
 const TRAZOS = {
+  volver: 'M20 12H5m6-6.5-6.5 6.5 6.5 6.5',
   descargar: 'M12 4v11m-5-4.5 5 5 5-5M5 20h14',
   copiar: 'M9 9h10v11H9zM15 9V4H5v11h4',
   menu: 'M4 7h16M4 12h16M4 17h10',
