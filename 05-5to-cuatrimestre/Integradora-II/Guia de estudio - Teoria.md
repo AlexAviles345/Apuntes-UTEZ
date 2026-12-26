@@ -521,6 +521,7 @@ Para saber qué requerimientos tienen pruebas y cuáles no.
 
 ## 16. Para profundizar
 
+- [Administración de proyectos](../../03-3er-cuatrimestre/Integradora-I/Guia%20de%20estudio%20-%20Teoria.md), con las fases, el *project charter* y el cierre
 - [Metodologías ágiles y Scrum](../../02-2do-cuatrimestre/Metodolog%C3%ADas-y-modelado-de-desarrollo-de-software/Unidad-4/Guia%20de%20estudio%20-%20Teoria.md#6-scrum)
 - [El plan de pruebas](../../04-4to-cuatrimestre/Evaluacion-y-mejora/Unidad-1/Guia%20de%20estudio%20-%20Teoria.md#9-el-plan-de-pruebas)
 - [Guía de Git y GitHub para equipos](../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/Guia%20de%20Git%20y%20GitHub.md)
