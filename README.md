@@ -45,6 +45,16 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Estándares y métricas para el desarrollo de software](04-4to-cuatrimestre/Estandares-y-metricas/README.md) | Calidad, CMMI, MoProSoft y estimación de costos |
 | [Diseño de Apps](04-4to-cuatrimestre/Diseno-de-apps/README.md) | Android con Kotlin, Firebase y Google Maps |
 
+### 5to cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Base de datos para cómputo en la nube](05-5to-cuatrimestre/Base-de-datos-para-c%C3%B3mputo-en-la-nube/README.md) | MongoDB, agregación, índices, Mongoose y publicación en AWS |
+| [Aplicaciones web para I4.0](05-5to-cuatrimestre/Aplicaciones-web-para-I4.0/README.md) | APIs con Spring Boot y JWT, React, hooks y formularios |
+| [Aplicaciones de IoT](05-5to-cuatrimestre/Aplicaciones-de-IoT/README.md) | Arduino, ESP8266, sensores, I2C, UART, MQTT, Telegram y Blynk |
+| [Desarrollo móvil multiplataforma](05-5to-cuatrimestre/Desarrollo-m%C3%B3vil-multiplataforma/README.md) | React, Material UI y apps con React Native y Expo |
+| [Integradora II](05-5to-cuatrimestre/Integradora-II/README.md) | Cómo planear, probar y entregar un proyecto, con nueve documentos de ejemplo |
+
 ### 9no cuatrimestre
 
 | Materia | Temas |
@@ -78,6 +88,7 @@ Apuntes-UTEZ/
 ├── 02-2do-cuatrimestre/
 ├── 03-3er-cuatrimestre/
 ├── 04-4to-cuatrimestre/
+├── 05-5to-cuatrimestre/
 ├── 09-9no-semestre/
 └── 10-10mo-cuatrimestre/
 ```
@@ -87,7 +98,7 @@ No todas las unidades tienen las mismas carpetas: depende de lo que se haya trab
 ## Convenciones y Uso
 
 - Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
-- Los trabajos del 1er al 4to cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
+- Los trabajos del 1er al 5to cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
