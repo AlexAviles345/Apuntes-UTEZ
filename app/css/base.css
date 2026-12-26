@@ -180,7 +180,11 @@ main.esperando { opacity: .5; }
 .cargando { padding: 4rem 0; text-align: center; color: var(--suave); }
 .mensaje-pagina, .aviso-local { max-width: 42rem; margin: 2rem auto; padding: 2rem; display: grid; gap: 1rem; justify-items: start; }
 
-.pie { padding: 1.5rem var(--margen); border-top: 1px solid var(--linea); color: var(--suave); font-size: 1rem; display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; }
+.pie { padding: 1.5rem var(--margen); border-top: 1px solid var(--linea); color: var(--suave); font-size: 1rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; }
+.pie__nota { line-height: 1.4; }
+.pie__nota :is(strong, span) { display: block; }
+.pie__nota strong { color: var(--tinta); font-weight: 600; }
+.pie__nota span { font-size: .95rem; }
 .pie a { display: inline-flex; align-items: center; gap: .5rem; }
 .pie a svg[aria-hidden="true"] { fill: currentColor; stroke: none; }
 
