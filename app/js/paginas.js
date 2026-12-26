@@ -7,7 +7,39 @@ const ORDINALES = ['', '1er', '2do', '3er', '4to', '5to', '6to', '7mo', '8vo', '
 export const cuatrimestre = (n) => `${ORDINALES[n] ?? n} cuatrimestre`;
 export const enlace = (id, ir) => `#/${id}${ir ? `?ir=${encodeURIComponent(ir)}` : ''}`;
 export const minutos = (n) => `${n} min de lectura`;
+const mes = (fecha) => new Date(`${fecha}-15T12:00`).toLocaleDateString('es-MX', { month: 'long', year: 'numeric' });
+/** Última vez que se vio el tema y que cambió la página ("2024-08"), con un aviso de que puede haber cosas viejas. */
+export function fechas(visto, cambio) {
+  if (!visto && !cambio) return null;
+  const aviso = `${cambio ? `Esta página se actualizó por última vez en ${mes(cambio)}. ` : ''}La información podría estar desactualizada.`;
+  const globo = h('span', { class: 'cabeza__aviso', id: 'aviso-fecha', role: 'tooltip' }, aviso);
+  const boton = h('button', {
+    type: 'button', 'aria-label': 'Aviso sobre la fecha', 'aria-describedby': 'aviso-fecha',
+    onpointerenter: () => colocar(), onfocus: () => colocar(),
+    onkeydown: (e) => { if (e.key === 'Escape') e.currentTarget.blur(); },
+  }, icono('aviso'));
+  const caja = h('div', { class: 'cabeza__fechas' }, icono('calendario'),
+    h('p', {}, visto && h('span', {}, vistoEn(visto), !cambio && [' ', boton, globo]), ' ', cambio && h('span', {}, `Actualizado: ${mes(cambio)} `, boton, globo)));
 
+  // Centra el globo en el icono, sin salirse del encabezado; si abajo no cabe, va arriba.
+  function colocar() {
+    if (!caja.isConnected) return;
+    const [b, c, limite] = [boton, caja, caja.parentElement].map((e) => e.getBoundingClientRect());
+    const centro = b.left + b.width / 2;
+    const ancho = globo.offsetWidth;
+    const izquierda = Math.max(c.left, Math.min(centro - ancho / 2, limite.right - ancho));
+    globo.style.left = `${izquierda - c.left}px`;
+    globo.style.setProperty('--punta', `${centro - izquierda}px`);
+    const alto = globo.offsetHeight;
+    const arriba = b.bottom + alto + 16 > innerHeight && b.top > alto + 90;
+    globo.style.top = `${(arriba ? b.top - alto - 3 : b.bottom + 3) - c.top}px`;
+    globo.classList.toggle('cabeza__aviso--arriba', arriba);
+  }
+  new ResizeObserver(colocar).observe(caja);
+  return caja;
+}
+
+const vistoEn = (fecha) => fecha && `Visto por última vez: ${mes(fecha)}`;
 const contar = (m) => ({
   guias: m.secciones.reduce((s, x) => s + x.guias.length, 0),
   trabajos: m.secciones.reduce((s, x) => s + x.trabajos.length, 0),
@@ -30,7 +62,7 @@ function carpeta({ tema, nombre, resumen, materias, conTema }) {
   return h('section', { class: 'carpeta', 'data-tema': tema },
     h('h3', { class: 'carpeta__ceja' }, nombre),
     h('div', { class: 'carpeta__hoja' },
-      resumen && h('div', { class: 'carpeta__resumen' }, h('p', {}, resumen), dibujo(tema)),
+      resumen && h('div', { class: 'carpeta__resumen' }, h('p', {}, resumen), tema && dibujo(tema)),
       h('ul', { class: 'materias' }, materias.map((m) => filaDeMateria(m, conTema)))));
 }
 
@@ -104,7 +136,7 @@ export function vistaInicio({ indice, mapa }) {
     const ciclos = [...new Set(indice.materias.map((m) => m.cuatrimestre))];
     carpetas.replaceChildren(...(orden === 'tema'
       ? indice.temas.map((t) => carpeta({ tema: t.id, nombre: t.nombre, resumen: t.resumen, materias: indice.materias.filter((m) => m.tema === t.id) }))
-      : ciclos.map((c) => carpeta({ nombre: cuatrimestre(c), materias: indice.materias.filter((m) => m.cuatrimestre === c), conTema: true }))));
+      : ciclos.map((c) => carpeta({ nombre: cuatrimestre(c), resumen: vistoEn(indice.materias.find((m) => m.cuatrimestre === c).visto), materias: indice.materias.filter((m) => m.cuatrimestre === c), conTema: true }))));
   }
   let orden = 'tema';
   try { orden = sessionStorage.getItem('orden') ?? orden; } catch { /* Se usa el orden normal. */ }
@@ -180,6 +212,7 @@ export function vistaMateria({ indice }, { materia, seccion }) {
       h('h1', {}, materia.nombre),
       h('p', { class: 'cabeza__resumen' }, materia.resumen),
       h('p', { class: 'cabeza__datos' }, h('span', { class: 'ciclo' }, cuatrimestre(materia.cuatrimestre)), resumenDeCuenta(materia)),
+      fechas(materia.visto, materia.secciones.flatMap((s) => [...s.guias, ...s.trabajos.flatMap((t) => t.paginas)]).map((p) => p.fecha).filter(Boolean).sort().at(-1)),
       h('p', { class: 'acciones' }, primera && h('a', { class: 'boton boton--fuerte', href: enlace(primera.id) }, `Empezar con “${primera.titulo}”`)))),
     hojas);
   return {

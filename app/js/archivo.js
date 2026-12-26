@@ -4,7 +4,7 @@ import { lugarDe, pedir, urlDe } from './datos.js';
 import { ampliar, bloqueDeCodigo, crearDocumento } from './documento.js';
 import { descargarArchivo } from './descargas.js';
 import { PROGRAMAS, rutaPartida, tipoDeArchivo } from './explorador.js';
-import { cuatrimestre, enlace, migas, vistaNoExiste } from './paginas.js';
+import { cuatrimestre, enlace, fechas, migas, vistaNoExiste } from './paginas.js';
 import { tamano } from './texto.js';
 
 const IMAGEN = /\.(webp|png|jpe?g|gif|svg|avif|ico)$/i;
@@ -123,6 +123,7 @@ export async function vistaArchivo(sitio, ruta) {
       h('h1', { class: 'archivo__nombre' }, icono(tipo.dibujo), h('span', {}, nombre)),
       dentroDe && h('p', { class: 'archivo__ruta' }, icono('carpetaAbierta'), h('span', {}, h('span', { class: 'oculto' }, 'Está en la carpeta '), rutaPartida(dentroDe))),
       h('p', { class: 'cabeza__datos' }, h('span', { class: 'ciclo' }, cuatrimestre(materia.cuatrimestre)), programa && extension === 'psc' ? `Se ejecuta con ${programa}` : tipo.texto),
+      fechas(materia.visto),
       h('div', { class: 'acciones' },
         trabajo && h('a', { class: 'boton', href: enlace(trabajo.id) }, icono('volver'), 'Volver al ejemplo'),
         extension === 'pdf' && h('a', { class: 'boton', href: urlDe(ruta), target: '_blank' }, 'Abrir en otra pestaña'),

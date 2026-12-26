@@ -104,6 +104,18 @@
 .cabeza__dibujo { position: absolute; right: 0; top: .4rem; width: 11.5rem; }
 .cabeza__resumen { max-width: 46rem; font-size: 1.2rem; }
 .cabeza__datos { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; color: var(--suave); font-size: 1rem; }
+.cabeza__fechas { position: relative; z-index: 2; display: flex; align-items: start; gap: .45rem; color: var(--suave); font-size: 1rem; line-height: 1.4; }
+.cabeza__fechas > svg { margin-top: .08em; }
+/* Cada fecha pasa completa al siguiente renglón. */
+.cabeza__fechas p { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin: 0; }
+.cabeza__fechas button { display: inline-grid; vertical-align: middle; margin: -.5rem -.35rem; padding: .4rem; border: 0; border-radius: 50%; background: none; color: #8a5a00; line-height: 1; }
+[data-modo="oscuro"] .cabeza__fechas button { color: #e9b85c; }
+.cabeza__aviso { position: absolute; top: calc(100% + .55rem); left: 0; width: max-content; max-width: min(22rem, 100%); padding: .6rem .8rem; border-radius: 8px; background: var(--tinta); color: var(--hoja); font-size: .95rem; visibility: hidden; opacity: 0; }
+/* Puente para llevar el puntero del icono al globo, y punta que señala el icono. */
+.cabeza__aviso::before { content: ""; position: absolute; inset: -.7rem 0; z-index: -1; }
+.cabeza__aviso::after { content: ""; position: absolute; top: -.3rem; left: var(--punta, 1rem); width: .7rem; height: .7rem; margin-left: -.35rem; border-radius: 2px; background: inherit; transform: rotate(45deg); }
+.cabeza__aviso--arriba::after { top: auto; bottom: -.3rem; }
+.cabeza__fechas button:is(:hover, :focus) + .cabeza__aviso, .cabeza__fechas button + .cabeza__aviso:hover { visibility: visible; opacity: 1; }
 .ciclo { padding: .1rem .6rem; border: 1px solid var(--tema); border-radius: 6px; color: var(--tema); font-weight: 600; }
 
 /* ---------- Materia ---------- */
@@ -164,6 +176,7 @@
   .portada { transition: background-color .35s, box-shadow .35s; }
   .barra { transition: background-color .35s, border-color .35s; }
   .libreta__ceja { transition: padding .18s ease-out; }
+  .cabeza__aviso { transition: opacity .15s, visibility .15s; }
   .dibujo--nuevo path { stroke-dasharray: 1; animation: trazar .8s ease-out both; }
   .dibujo--nuevo .r { animation: trazar .8s ease-out both, colorear .8s ease-out both; }
   .dibujo--nuevo text { animation: aparecer .5s .35s both; }

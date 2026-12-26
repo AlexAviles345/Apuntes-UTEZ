@@ -14,12 +14,14 @@ export function h(etiqueta, atributos = {}, ...hijos) {
 }
 
 const TRAZOS = {
-  volver: 'M20 12H5m6-6.5-6.5 6.5 6.5 6.5',
   descargar: 'M12 4v11m-5-4.5 5 5 5-5M5 20h14',
   copiar: 'M9 9h10v11H9zM15 9V4H5v11h4',
   menu: 'M4 7h16M4 12h16M4 17h10',
   cerrar: 'm6 6 12 12M18 6 6 18',
   flecha: 'm9 5 7 7-7 7',
+  aviso: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V13M12 16.4v.1',
+  calendario: 'M4 6h16v14H4zM4 10.5h16M8.5 3.5v4M15.5 3.5v4',
+  volver: 'M20 12H5m6-6.5-6.5 6.5 6.5 6.5',
   carpeta: 'M3 6.5h6.5l2 2.5H21v10.5H3z',
   carpetaAbierta: 'M3 19.5v-13h6.5l2 2.5H19v3M3 19.5l3.2-7.5H22l-3 7.5z',
   codigo: 'M6 3h8l5 5v13H6zM14 3v5h5M10 12l-2 2.5 2 2.5m5-5 2 2.5-2 2.5',
