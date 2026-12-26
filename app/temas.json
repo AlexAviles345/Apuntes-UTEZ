@@ -1,0 +1,238 @@
+{
+  "repositorio": "AlexAviles345/Apuntes-UTEZ",
+  "temas": [
+    {
+      "id": "programacion",
+      "nombre": "Programación",
+      "resumen": "Pensar en pasos y escribirlos para que una computadora los siga.",
+      "ideas": ["qué es un algoritmo", "ciclo for", "clase y objeto", "herencia", "polimorfismo", "recursividad", "pilas y colas", "árboles binarios", "listas enlazadas", "búsqueda binaria", "operadores lógicos"]
+    },
+    {
+      "id": "web",
+      "nombre": "Páginas web",
+      "resumen": "Cómo se hace un sitio, qué pasa detrás y cómo se publica.",
+      "ideas": ["protocolo HTTP", "qué es CSS", "qué es CORS", "qué es una API", "cifrado y hash", "publicar una página web", "Spring Boot", "Node.js y Express", "usabilidad", "service worker"]
+    },
+    {
+      "id": "moviles",
+      "nombre": "Apps para celular",
+      "resumen": "Pantallas, cuentas, mapas y datos en aplicaciones móviles.",
+      "ideas": ["qué es Android", "instalar Android Studio", "ciclo de vida de una actividad", "guardar datos en Firebase", "gestión de estado", "listas con RecyclerView"]
+    },
+    {
+      "id": "datos",
+      "nombre": "Bases de datos",
+      "resumen": "Guardar información en orden y encontrarla cuando hace falta.",
+      "ideas": ["qué es una base de datos", "primera forma normal", "claves foráneas", "unir tablas con JOIN", "subconsultas", "vistas en SQL", "qué es un trigger", "transacciones", "respaldar una base de datos", "procedimientos almacenados"]
+    },
+    {
+      "id": "redes",
+      "nombre": "Redes e internet",
+      "resumen": "Cómo se conectan los equipos y cómo viajan los datos.",
+      "ideas": ["dirección IP", "modelo OSI", "qué es un switch", "subredes", "TCP y UDP", "qué es DHCP", "qué es una VLAN", "rutas estáticas", "listas de control de acceso"]
+    },
+    {
+      "id": "sistemas",
+      "nombre": "Computadoras y servidores",
+      "resumen": "Sistemas operativos, mantenimiento y servidores en la nube.",
+      "ideas": ["instalación de Linux", "partes de una computadora", "qué es un sistema operativo", "permisos de archivos", "máquina virtual", "instalar Docker", "fuente de poder", "memoria RAM", "software libre", "discos y particiones"]
+    },
+    {
+      "id": "electronica",
+      "nombre": "Electrónica y dispositivos",
+      "resumen": "Circuitos, sensores y aparatos conectados, como Alexa.",
+      "ideas": ["ley de Ohm", "serie y paralelo", "sensores", "encender un LED", "qué es el internet de las cosas", "sensor ultrasónico", "skill de Alexa"]
+    },
+    {
+      "id": "matematicas",
+      "nombre": "Matemáticas y análisis",
+      "resumen": "Lógica, funciones, estadística y cómo sacar conclusiones de los datos.",
+      "ideas": ["teorema de Pitágoras", "media, mediana y moda", "ecuación de la recta", "ley de senos", "parábola", "qué es un vector", "lógica de predicados", "correlación", "distribución normal", "agrupar datos con K-Means"]
+    },
+    {
+      "id": "calidad",
+      "nombre": "Planear y probar",
+      "resumen": "Organizar un proyecto, estimar su costo y comprobar que funciona.",
+      "ideas": ["qué es Scrum", "historias de usuario", "casos de prueba", "pruebas unitarias", "diagrama de secuencia", "puntos de función", "metodologías ágiles", "requerimientos no funcionales", "diagramas BPMN"]
+    },
+    {
+      "id": "otras",
+      "nombre": "Otras materias",
+      "resumen": "Más temas de la carrera."
+    }
+  ],
+  "inicios": [
+    {
+      "frase": "Nunca he programado",
+      "ayuda": "Qué es un algoritmo y cómo se escribe el primero.",
+      "pagina": "metodologia-de-la-programacion/unidad-1/teoria"
+    },
+    {
+      "frase": "Quiero saber cómo funciona internet",
+      "ayuda": "Qué es una red, una dirección y un router.",
+      "pagina": "fundamentos-de-redes/unidad-1-y-2/teoria"
+    },
+    {
+      "frase": "Quiero hacer una página web",
+      "ayuda": "HTML, CSS y cómo hacer un sitio fácil de usar.",
+      "pagina": "aplicaciones-web/unidad-2/teoria"
+    },
+    {
+      "frase": "Quiero cuidar mi computadora",
+      "ayuda": "Sus partes, el mantenimiento y qué hacer si falla.",
+      "pagina": "fundamentos-de-ti/unidad-2/teoria"
+    }
+  ],
+  "materias": {
+    "metodologia-de-la-programacion": {
+      "tema": "programacion",
+      "resumen": "El mejor punto de partida: algoritmos, decisiones y ciclos, primero en español y después en Java."
+    },
+    "fundamentos-de-redes": {
+      "tema": "redes",
+      "resumen": "Qué hay entre tu computadora e internet: cables, switches, direcciones IP y protocolos."
+    },
+    "fundamentos-de-ti": {
+      "tema": "sistemas",
+      "nombre": "Fundamentos de TI",
+      "resumen": "Las partes de una computadora, cómo cuidarla y cómo instalar su sistema operativo."
+    },
+    "desarrollo-de-habilidades-del-pensamiento-logico": {
+      "tema": "matematicas",
+      "nombre": "Pensamiento lógico",
+      "resumen": "Cómo escribir una idea con símbolos y comprobar si es verdadera."
+    },
+    "programacion-orientada-a-objetos": {
+      "tema": "programacion",
+      "resumen": "Organizar un programa con clases y objetos en Java, hasta llegar a ventanas y botones."
+    },
+    "base-de-datos": {
+      "tema": "datos",
+      "resumen": "De una idea en papel a tablas que se pueden consultar con SQL."
+    },
+    "interconexion-de-redes": {
+      "tema": "redes",
+      "resumen": "Configurar switches y routers para unir varias redes y decidir quién pasa."
+    },
+    "metodologias-y-modelado-de-desarrollo-de-software": {
+      "tema": "calidad",
+      "nombre": "Metodologías y modelado",
+      "resumen": "Entender qué necesita la gente y dibujarlo antes de programar."
+    },
+    "funciones-matematicas": {
+      "tema": "matematicas",
+      "resumen": "Triángulos, rectas, curvas, vectores y funciones, con ejemplos resueltos."
+    },
+    "aplicaciones-web": {
+      "tema": "web",
+      "resumen": "HTML, CSS, JavaScript y Java para hacer páginas que guardan información."
+    },
+    "base-de-datos-para-aplicaciones": {
+      "tema": "datos",
+      "resumen": "Consultas avanzadas, respaldos y seguridad para bases de datos en uso."
+    },
+    "sistemas-operativos": {
+      "tema": "sistemas",
+      "resumen": "Instalar Linux, usar la terminal, cuidar los permisos y publicar en la nube."
+    },
+    "integradora-i": {
+      "tema": "calidad",
+      "nombre": "Integradora I",
+      "resumen": "Un sistema de citas hecho en equipo y una guía para trabajar juntos con Git."
+    },
+    "probabilidad-y-estadistica": {
+      "tema": "matematicas",
+      "resumen": "Resumir datos, medir la probabilidad y saber si dos cosas están relacionadas."
+    },
+    "estructura-de-datos-aplicadas": {
+      "tema": "programacion",
+      "resumen": "Formas de acomodar la información dentro de un programa: listas, pilas, colas y árboles."
+    },
+    "aplicaciones-web-orientadas-a-servicios": {
+      "tema": "web",
+      "nombre": "Aplicaciones web con servicios",
+      "resumen": "Cómo se comunican una página y un servidor, con Spring Boot y Node.js."
+    },
+    "evaluacion-y-mejora": {
+      "tema": "calidad",
+      "nombre": "Evaluación y mejora",
+      "resumen": "Probar un sistema: qué revisar, cómo automatizarlo y cómo contar los resultados."
+    },
+    "principios-para-la-iot": {
+      "tema": "electronica",
+      "resumen": "De la ley de Ohm a un sensor que envía datos a internet."
+    },
+    "estandares-y-metricas": {
+      "tema": "calidad",
+      "nombre": "Estándares y métricas",
+      "resumen": "Qué es la calidad y cómo calcular las horas y el costo de un sistema."
+    },
+    "diseno-de-apps": {
+      "tema": "moviles",
+      "nombre": "Diseño de apps",
+      "resumen": "Aplicaciones para Android: pantallas, menús, mapas y notificaciones."
+    },
+    "desarrollo-para-dispositivos-inteligentes": {
+      "tema": "electronica",
+      "nombre": "Dispositivos inteligentes",
+      "resumen": "JavaScript desde lo básico y cómo enseñarle algo nuevo a Alexa."
+    },
+    "extraccion-de-conocimiento-en-bases-de-datos": {
+      "tema": "matematicas",
+      "nombre": "Extracción de conocimiento",
+      "resumen": "Limpiar datos, hacer predicciones y encontrar grupos con Python."
+    },
+    "aplicaciones-web-progresivas": {
+      "tema": "web",
+      "nombre": "Aplicaciones web progresivas",
+      "resumen": "Sitios que se instalan como una app y funcionan sin internet."
+    },
+    "desarrollo-movil-integral": {
+      "tema": "moviles",
+      "nombre": "Desarrollo móvil integral",
+      "resumen": "Apps con Flutter: datos de internet, cuentas y cómo ordenar el código."
+    },
+    "gestion-del-proceso-de-desarrollo-de-software": {
+      "tema": "sistemas",
+      "nombre": "Publicar software",
+      "resumen": "Llevar una aplicación a un servidor con Docker, Nginx y Jenkins."
+    }
+  },
+  "titulos": {
+    "aplicaciones-web-progresivas/contexto-general": "Teoría por temas",
+    "aplicaciones-web-progresivas/unidad-2/estrategias-de-cache-20-10-2026": "Tienda con estrategias de caché",
+    "aplicaciones-web-progresivas/unidad-2/practica-estrategias-de-cache-sana-04-11-2026": "Caché sana: controlar versiones",
+    "aplicaciones-web-progresivas/unidad-2/tema-5-2-patron-outbox": "Guardar sin conexión con el patrón Outbox",
+    "aplicaciones-web-progresivas/unidad-2/tema-5-3-background-sync-api-y-comunicacion-postmessage": "Enviar datos al recuperar la conexión",
+    "aplicaciones-web-progresivas/unidad-2/instalabilidad-nativa-y-acceso-etico-a-camara": "App instalable que usa la cámara",
+    "aplicaciones-web-progresivas/unidad-2/tema-6-3-geolocalizacion-consciente-y-reutilizable": "Ubicación con permiso de la persona",
+    "desarrollo-movil-integral/unidad-2/dependencies": "EcoTrack: dependencias y pruebas",
+    "desarrollo-movil-integral/unidad-2/ecotrack-estado": "EcoTrack: tres formas de manejar el estado",
+    "desarrollo-movil-integral/unidad-2/ecotrack-http": "EcoTrack: pedir datos a internet",
+    "desarrollo-movil-integral/unidad-2/ecotrack-patrones": "EcoTrack: seis patrones de diseño",
+    "desarrollo-movil-integral/unidad-2/ejercicio-pre-examen": "Cafetería: pedidos pendientes",
+    "desarrollo-movil-integral/unidad-2/practica-ecotrack-meta": "EcoTrack Meta: estado con Provider",
+    "desarrollo-movil-integral/unidad-2/recetario-utez": "Recetario: consumir una API",
+    "desarrollo-movil-integral/unidad-2/reto-impostor": "Reto: ordenar una aplicación",
+    "desarrollo-movil-integral/unidad-3/ecotrack-auth": "EcoTrack: cuentas con Firebase",
+    "desarrollo-movil-integral/unidad-3/ecotrack-modos": "EcoTrack: modos de compilación",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-2/ec2-docker-y-nginx-inicial": "Preparar un servidor en la nube",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-2/despliegue-de-sitios-web-con-docker-y-nginx": "Publicar dos sitios con Docker y Nginx",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-2/demo-react": "Publicar una aplicación de React",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-2/conexion-de-backends-por-nombre-de-servicio-alias": "Conectar dos servicios con Docker",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-2/gestion-personas": "Publicar un sistema de gestión de personas",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-2/pmng-compose": "El mismo sistema con Docker Compose",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-3/despliegue-con-jenkins": "Publicar cambios de forma automática con Jenkins",
+    "gestion-del-proceso-de-desarrollo-de-software/unidad-3/webhook-de-jenkins-y-certificados-con-nginx": "Sitio seguro (HTTPS) y avisos de GitHub",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-1-y-2/examen-ordinario": "Examen: encuesta de sueldos",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-1-y-2/examen-recupera": "Examen: canciones de Spotify",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-1-y-2/examen-recupera-2": "Examen: ventas de videojuegos",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-3/examen-recupera": "Examen: ventas de Walmart",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-3/ejercicio-departamentos": "Precios de departamentos",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-3/pre-examen-u3": "Clasificar flores con KNN",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-3/solucion-examen-ordinario-regresion": "Examen de regresión resuelto",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-4/kmeans": "Agrupar datos con K-Means",
+    "extraccion-de-conocimiento-en-bases-de-datos/unidad-4/pca": "Simplificar datos con PCA",
+    "aplicaciones-web-progresivas/contexto-general/tema-2-4-arquitectura-minima-de-una-pwa": "Tema 2.4 - Arquitectura mínima de una PWA"
+  }
+}
