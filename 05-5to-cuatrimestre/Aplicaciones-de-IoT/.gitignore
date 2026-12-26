@@ -1,0 +1,11 @@
+# Redes, contraseñas y tokens
+credenciales.h
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+venv/
+
+# Editores
+.vscode/
+.idea/
