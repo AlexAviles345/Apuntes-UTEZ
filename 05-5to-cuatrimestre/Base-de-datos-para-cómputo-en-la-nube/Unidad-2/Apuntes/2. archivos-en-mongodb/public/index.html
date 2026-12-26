@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivos en MongoDB</title>
+</head>
+<body>
+    <h1>Archivos en MongoDB</h1>
+
+    <form method="POST" action="/binario" enctype="multipart/form-data">
+        <h2>Binary (hasta 15 MB)</h2>
+        <label>Archivo: <input type="file" name="archivo" required></label>
+        <button type="submit">Guardar</button>
+    </form>
+
+    <form method="POST" action="/gridfs" enctype="multipart/form-data">
+        <h2>GridFS (hasta 100 MB)</h2>
+        <label>Archivo: <input type="file" name="archivo" required></label>
+        <button type="submit">Guardar</button>
+    </form>
+</body>
+</html>
