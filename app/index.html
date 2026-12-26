@@ -20,6 +20,11 @@
   </script>
 </head>
 <body>
+  <script>
+    // Se decide antes de dibujar la barra: el inicio y la búsqueda ya traen su propio buscador.
+    if (/^(#\/?)?(\?.*)?$/.test(location.hash)) document.body.dataset.pagina = 'inicio';
+    else if (/^#\/buscar(\/|\?|$)/.test(location.hash)) document.body.dataset.pagina = 'busqueda';
+  </script>
   <!-- Hace que las líneas de los dibujos parezcan trazadas a mano. -->
   <svg class="oculto" aria-hidden="true"><filter id="a-mano" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></svg>
   <a class="saltar" href="#contenido">Ir al contenido</a>
