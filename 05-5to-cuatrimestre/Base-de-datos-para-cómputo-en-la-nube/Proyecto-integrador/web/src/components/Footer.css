@@ -1,0 +1,42 @@
+.footer {
+    position: relative;
+    height: 60px;
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: 0;
+    overflow: hidden;
+    background-color: white;
+  }
+  
+  .footer-left {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 45%;
+    height: 60px;
+    background-color: #2ea043;
+    clip-path: polygon(0 0, 80% 0, 100% 100%, 0 100%);
+  }
+  
+  .footer-right {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 45%;
+    height: 60px;
+    background-color: #2ea043;
+    clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  
+  .footer-circle {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #2ea043;
+    border: 20px solid white;
+    border-radius: 50%;
+    right: 0;
+    bottom: 0;
+    transform: translate(50%, 50%);
+    z-index: 2;
+  }
