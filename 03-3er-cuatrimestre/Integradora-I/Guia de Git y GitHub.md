@@ -98,7 +98,7 @@ Un **commit** solo guarda en tu computadora. Hasta hacer **push** nadie más lo 
 |---|---|---|
 | Ver qué cambió | Pestaña *Changes* | `git status` y `git diff` |
 | Elegir archivos | Casillas de cada archivo | `git add ruta/del/archivo` |
-| Guardar | Título, descripción y *Commit to mi-rama* | `git commit -m "Agrega el formulario de citas"` |
+| Guardar | Título, descripción y *Commit to mi-rama* | `git commit -m "Agrega el formulario de reservas"` |
 | Subir | *Push origin* | `git push` |
 
 La primera vez que subes una rama nueva hay que indicar a dónde va:
@@ -114,7 +114,7 @@ En GitHub Desktop, el verde marca los archivos nuevos, el amarillo los modificad
 | Poco útil | Útil |
 |---|---|
 | `cambios` | `Valida que el correo no esté registrado` |
-| `ya quedó` | `Corrige la hora de las citas canceladas` |
+| `ya quedó` | `Corrige la hora de las reservas canceladas` |
 
 Es mejor hacer varios commits pequeños que uno con todo. Si algo falla, se encuentra más rápido.
 
@@ -160,9 +160,9 @@ Hay un **conflicto** cuando dos personas cambiaron las mismas líneas. Git no pu
 
 ```text
 <<<<<<< HEAD
-<h1>Agenda tu cita</h1>
+<h1>Reserva tu cancha</h1>
 =======
-<h1>Nueva cita</h1>
+<h1>Nueva reserva</h1>
 >>>>>>> origin/main
 ```
 
@@ -276,4 +276,4 @@ Porque ya estaba en el repositorio. Hay que ejecutar `git rm --cached .env`, hac
 - [Documentación de GitHub Desktop](https://docs.github.com/es/desktop)
 - [Acerca de los pull requests](https://docs.github.com/es/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
-[Volver al proyecto](README.md)
+[Volver a la materia](README.md)
