@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Error 404">
+  <ellipse cx="200" cy="205" rx="150" ry="14" fill="#e3eefc"/>
+  <text x="200" y="165" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="130" font-weight="800" fill="#0078d7">404</text>
+  <text x="200" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#44546a">Página no encontrada</text>
+</svg>

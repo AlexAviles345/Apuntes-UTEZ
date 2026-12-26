@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+
+    <h1>Formulario de contacto:</h1>
+    <hr>
+    <p>Rellena el formulario:</p>
+    
+    <!--NOVALIDATE eliminarr en caso de usar pattern-->
+    <form id="formulario" method="post" novalidate> {% csrf_token %}
+   
+    {% for field in form %}
+        <div class="mb-3">
+            <label>{{ field.label }}</label>
+            {{ field }}
+            {% if field.errors %}
+                <div style="color: red;">
+                    {{ field.errors|striptags }}
+                </div>
+            {% endif %}
+        </div>
+    {% endfor %}
+
+    <button type="submit">Enviar</button>
+</form>
+
+<div id="mensaje"></div>
+
+{% if success %}
+    <p style="color: green;">¡Datos impresos en consola correctamente!</p>
+{% endif %}
+
+<h1>Contactos registrados!</h1>
+<ul>
+{% for contacto in contactos %}
+<li>{{ contacto.nombre }}</li>
+{% empty %}
+<p>No hay datos</p>
+{% endfor %}
+</ul>
+
+
+<script>
+    const form = document.getElementById('formulario');
+    const mensaje = document.getElementById('mensaje');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault(); // NO MANDES EL FORMULARIO
+
+        const formData = new FormData(form);
+
+        try{ // Podemos hacer validaciones especializadas en front
+            const response = await fetch("",{
+                method: "POST",
+                body: formData,
+                headers: {
+                    "X-Requested-With": "XMLHttpRequest",
+                }
+            });
+
+            const data = await response.json();
+            if(data.status === 'ok'){
+                mensaje.innerHTML = `<p style="color:green;">${data.mensaje}</p>`
+                form.reset();
+            } else {
+                mensaje.innerHTML = `<p style="color:red;">${JSON.stringify(data.errors)}</p>`
+            }
+        }catch(error){
+            console.error("Error: ", error);
+        }
+    });
+</script>
+
+
+{% endblock %}

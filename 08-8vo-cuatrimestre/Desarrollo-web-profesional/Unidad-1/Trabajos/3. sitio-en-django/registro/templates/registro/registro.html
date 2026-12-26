@@ -1,0 +1,149 @@
+{% extends "base.html" %} 
+
+{% block titulo %}UTEZ{% endblock %}
+
+{% block contenido %}
+
+    <h1>Portal de registro de Servicios Escolares UTEZ</h1>
+    <hr />
+    <p>Rellena el formulario:</p>
+
+    <!--NOVALIDATE eliminarr en caso de usar pattern-->
+    <form method="post" novalidate> {% csrf_token %} 
+        {% for field in form %}
+            <div class="mb-3">
+                <label>{{ field.label }}</label>
+                {{ field }} 
+                {% if field.errors %}
+                    <div style="color: red">{{ field.errors|striptags }}</div>
+                {% endif %}
+            </div>
+        {% endfor %}
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    {% if success %}
+        <p style="color: green">¡Datos impresos en consola correctamente!</p>
+    {% endif %} 
+{% endblock %}
+
+
+
+
+{% block styles %}
+    <style>
+        /* RESET BÁSICO */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* FONDO GENERAL */
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #F2F5F4;
+            color: #333;
+        }
+
+        /* TÍTULO PRINCIPAL */
+        h1 {
+            text-align: center;
+            color: #0B6B3A;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        /* TEXTO INTRO */
+        p {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        /* LÍNEA */
+        hr {
+            width: 60%;
+            margin: 0 auto 20px;
+            border: none;
+            height: 3px;
+            background-color: #0B6B3A;
+            border-radius: 5px;
+        }
+
+        /* FORMULARIO */
+        form {
+            max-width: 420px;
+            margin: auto;
+            background-color: #fff;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        /* CAMPOS */
+        .mb-3 {
+            margin-bottom: 18px;
+        }
+
+        /* LABELS */
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #0B6B3A;
+            font-size: 14px;
+        }
+
+        /* INPUTS */
+        .form-control {
+            width: 100%;
+            padding: 11px 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        /* FOCUS INPUT */
+        .form-control:focus {
+            outline: none;
+            border-color: #1FA36A;
+            box-shadow: 0 0 0 3px rgba(31, 163, 106, 0.2);
+        }
+
+        /* PLACEHOLDER */
+        ::placeholder {
+            color: #aaa;
+        }
+
+        /* BOTÓN */
+        button {
+            width: 100%;
+            margin-top: 10px;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            background: linear-gradient(135deg, #0B6B3A, #1FA36A);
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        /* HOVER BOTÓN */
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px rgba(11, 107, 58, 0.3);
+        }
+
+        /* CLICK BOTÓN */
+        button:active {
+            transform: translateY(0);
+            box-shadow: none;
+        }
+
+    </style>
+{% endblock %}
