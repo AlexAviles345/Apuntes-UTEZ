@@ -64,6 +64,14 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Experiencia de usuario](07-7mo-cuatrimestre/Experiencia-de-usuario/README.md) | Usabilidad, investigación, prototipos, color, tipografía y componentes |
 | [Metodologías para el desarrollo de proyectos](07-7mo-cuatrimestre/Metodologias-para-el-desarrollo-de-proyectos/README.md) | Investigación, Scrum, PMBOK, Lean Startup, Canvas y estimación de costos |
 
+### 8vo cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Administración de bases de datos](08-8vo-cuatrimestre/Administracion-de-bases-de-datos/README.md) | Respaldos, tareas automáticas, índices, monitoreo, MongoDB y calidad de datos |
+| [Desarrollo web profesional](08-8vo-cuatrimestre/Desarrollo-web-profesional/README.md) | Estructura de sitios, Django, API REST, JWT y React |
+| [Seguridad en el desarrollo de aplicaciones](08-8vo-cuatrimestre/Seguridad-en-el-desarrollo-de-aplicaciones/README.md) | Código seguro, modelado de amenazas, registro de eventos y SonarQube |
+
 ### 9no cuatrimestre
 
 | Materia | Temas |
@@ -99,6 +107,7 @@ Apuntes-UTEZ/
 ├── 04-4to-cuatrimestre/
 ├── 05-5to-cuatrimestre/
 ├── 07-7mo-cuatrimestre/
+├── 08-8vo-cuatrimestre/
 ├── 09-9no-semestre/
 └── 10-10mo-cuatrimestre/
 ```
@@ -108,7 +117,7 @@ No todas las unidades tienen las mismas carpetas: depende de lo que se haya trab
 ## Convenciones y Uso
 
 - Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
-- Los trabajos del 1er al 7mo cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
+- Los trabajos del 1er al 8vo cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
