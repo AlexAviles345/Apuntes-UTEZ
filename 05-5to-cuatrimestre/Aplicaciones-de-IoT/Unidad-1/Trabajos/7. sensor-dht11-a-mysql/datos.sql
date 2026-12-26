@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS dhtquintod;
+USE dhtquintod;
+
+CREATE TABLE IF NOT EXISTS datos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  fecha DATETIME NOT NULL,
+  temperatura DECIMAL(4,1) NOT NULL,
+  humedad DECIMAL(4,1) NOT NULL
+);
