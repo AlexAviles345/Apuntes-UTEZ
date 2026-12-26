@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Filtros",
+    "slug": "Filtros",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/pokebola.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/pokebola.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f2372e"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.green {
+    background-color: green;
+    border: 1;
+    border-color: black;
+}
+
+.red {
+    background-color: red;
+    border: 1;
+    border-color: black;
+}
+
+.yellow {
+    background-color: yellow;
+    border: 1;
+    border-color: black;
+}
+
+.off {
+    border: 1;
+    border-color: black;
+}

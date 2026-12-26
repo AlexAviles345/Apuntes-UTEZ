@@ -326,7 +326,7 @@ flowchart LR
 
 **GitHub Pages** publica gratis páginas estáticas: HTML, CSS y JavaScript. No ejecuta Java, PHP ni bases de datos.
 
-La [guía de Git y GitHub](../../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/Guia%20de%20Git%20y%20GitHub.md) explica estos comandos con más detalle.
+La [guía de Git y GitHub](../../../03-3er-cuatrimestre/Integradora-I/Guia%20de%20Git%20y%20GitHub.md) explica estos comandos con más detalle.
 
 ## 13. Preguntas de repaso
 

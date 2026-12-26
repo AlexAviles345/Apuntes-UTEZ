@@ -1,6 +1,6 @@
 # WAR en EC2
 
-Práctica individual: publicar en un servidor de Amazon la aplicación web del [proyecto integrador](../../../../Integradora-I/Proyecto-integrador/README.md).
+Práctica individual: publicar en un servidor de Amazon la aplicación web del proyecto integrador. El código de esa aplicación no se incluye.
 
 ## Objetivo
 

@@ -135,6 +135,6 @@ Para publicarla:
 ## Conceptos para repasar
 
 - [Git y GitHub](../../Guia%20de%20estudio%20-%20Teoria.md#12-git-y-github)
-- [Guía de Git y GitHub](../../../../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/Guia%20de%20Git%20y%20GitHub.md) de tercer cuatrimestre
+- [Guía de Git y GitHub](../../../../../03-3er-cuatrimestre/Integradora-I/Guia%20de%20Git%20y%20GitHub.md) de tercer cuatrimestre
 
 [Volver a los trabajos](../README.md)
