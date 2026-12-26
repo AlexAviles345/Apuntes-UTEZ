@@ -5,7 +5,7 @@ import path from 'node:path';
 import { APP, RAIZ, escribirDatos } from './indice.mjs';
 
 const SITIO = path.join(APP, '_sitio');
-const FUERA = /^(herramientas|datos|_sitio|README\.md|\.gitignore|temas\.json)$/;
+const FUERA = /^(herramientas|datos|_sitio|[^/]+\.md|\.gitignore|temas\.json)$/;
 
 fs.rmSync(SITIO, { recursive: true, force: true });
 fs.mkdirSync(SITIO, { recursive: true });
