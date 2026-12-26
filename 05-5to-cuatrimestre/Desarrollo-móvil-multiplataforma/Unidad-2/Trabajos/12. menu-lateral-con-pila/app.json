@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "MyDrawerWithStackApp",
+    "slug": "MyDrawerWithStackApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/gato.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/gato.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f7c50a"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
