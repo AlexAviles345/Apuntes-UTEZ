@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Red-Social",
+    "slug": "Red-Social",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4679d3"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
