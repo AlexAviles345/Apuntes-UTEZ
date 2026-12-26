@@ -1,0 +1,111 @@
+{% extends "base.html" %} 
+
+{% block titulo %}Reportes de error{% endblock %}
+
+{% block contenido %}
+
+    <h1>Formulario de reportes:</h1>
+    <hr>
+    <p>Rellena el formulario:</p>
+    
+    <!--NOVALIDATE eliminarr en caso de usar pattern-->
+    <form id="formulario" method="post" novalidate> {% csrf_token %}
+   
+    {% for field in form %}
+        <div class="mb-3">
+            <label>{{ field.label }}</label>
+            {{ field }}
+            {% if field.errors %}
+                <div style="color: red;">
+                    {{ field.errors|striptags }}
+                </div>
+            {% endif %}
+        </div>
+    {% endfor %}
+
+    <button type="submit" class="btn btn-primary">Enviar reporte</button>
+</form>
+
+<div id="mensaje"></div>
+
+{% if success %}
+    <p style="color: green;">¡Datos impresos en consola correctamente!</p>
+{% endif %}
+
+<br>
+<br>
+<h1>Errores registrados!</h1>
+<ul id="lista-reportes"></ul>
+
+
+<script>
+    const listaReportes = document.getElementById('lista-reportes');
+    const form = document.getElementById('formulario');
+    const mensaje = document.getElementById('mensaje');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault(); // NO MANDES EL FORMULARIO
+
+        const formData = new FormData(form);
+
+        try{ // Podemos hacer validaciones especializadas en front
+            const response = await fetch("",{
+                method: "POST",
+                body: formData,
+                headers: {
+                    "X-Requested-With": "XMLHttpRequest",
+                }
+            });
+
+            const data = await response.json();
+            if(data.status === 'ok'){
+                mensaje.innerHTML = `<p style="color:green;">${data.mensaje}</p>`
+                form.reset();
+                await obtenerReportes(); // Actualizar la lista de reportes después de enviar uno nuevo
+            } else {
+                mensaje.innerHTML = `<p style="color:red;">${JSON.stringify(data.errors)}</p>`
+            }
+            console.log("Respuesta del servidor: ", data);
+        }catch(error){
+            console.error("Error: ", error);
+        }
+    });
+
+    const obtenerReportes = async () => {
+        try {
+            const response = await fetch("/obtener_reportes/", {
+                method: "GET",
+                headers: {
+                    "X-Requested-With": "XMLHttpRequest",
+                }
+            });
+
+            const data = await response.json();
+            
+            // Actualizar la lista de reportes en el DOM
+            listaReportes.innerHTML = '';
+            data.reportes.forEach(reporte => {
+                let color = "";
+                if(reporte.tipo_error[0] === "5"){
+                    color = "bg-danger";
+                } else if (reporte.tipo_error[0] === "4") {
+                    color = "bg-warning";
+                }
+                else {
+                    color = "bg-primary";
+                }
+                
+                listaReportes.innerHTML += `<li class="${color}">${JSON.stringify(reporte)}</li>`
+            });
+        } catch (error) {
+            console.error("Error al obtener reportes: ", error);
+        }
+    };
+
+    (async () =>  {
+        await obtenerReportes();
+    })();
+</script>
+
+
+{% endblock %}
