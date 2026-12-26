@@ -186,7 +186,8 @@ main.esperando { opacity: .5; }
 .pie__nota strong { color: var(--tinta); font-weight: 600; }
 .pie__nota span { font-size: .95rem; }
 .pie a { display: inline-flex; align-items: center; gap: .5rem; }
-.pie a svg[aria-hidden="true"] { fill: currentColor; stroke: none; }
+.pie__enlaces { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; }
+.pie a svg[aria-hidden="true"]:not(.trazo) { fill: currentColor; stroke: none; }
 
 /* Cambio de tono: el nuevo se descubre con un círculo que crece desde el botón */
 ::view-transition { pointer-events: none; }
