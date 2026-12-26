@@ -1,6 +1,6 @@
 # Identificación de tipos de prueba
 
-Análisis de tres situaciones reales del [sistema de gestión de citas](../../../../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/README.md) para decidir qué tipo de prueba fue cada una.
+Análisis de tres situaciones reales de un sistema de gestión de citas para decidir qué tipo de prueba fue cada una.
 
 ## Objetivo
 

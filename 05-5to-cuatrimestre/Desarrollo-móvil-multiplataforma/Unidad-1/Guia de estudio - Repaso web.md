@@ -1002,7 +1002,7 @@ gitGraph
 - `--hard` borra sin preguntar los cambios que no tenían commit, y no se recuperan. Un commit quitado sí se puede encontrar un tiempo con `git reflog`.
 - No se usa `reset` con commits que ya se subieron: el historial de los demás dejaría de coincidir. Para eso está `revert`.
 
-El trabajo en equipo y la solución de conflictos, paso a paso, están en la [guía de Git y GitHub](../../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/Guia%20de%20Git%20y%20GitHub.md). Para practicar en el navegador: [Learn Git Branching](https://learngitbranching.js.org/?locale=es_MX).
+El trabajo en equipo y la solución de conflictos, paso a paso, están en la [guía de Git y GitHub](../../../03-3er-cuatrimestre/Integradora-I/Guia%20de%20Git%20y%20GitHub.md). Para practicar en el navegador: [Learn Git Branching](https://learngitbranching.js.org/?locale=es_MX).
 
 ---
 

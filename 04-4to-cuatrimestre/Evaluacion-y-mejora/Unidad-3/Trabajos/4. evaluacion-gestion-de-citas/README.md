@@ -1,6 +1,6 @@
 # Evaluación de la gestión de citas
 
-Pruebas con Cypress y revisión de usabilidad del [sistema de gestión de citas](../../../../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/README.md), el proyecto integrador del cuatrimestre anterior. La evaluación se hizo en equipo; las pruebas y la lista que aparecen aquí son la parte individual.
+Pruebas con Cypress y revisión de usabilidad de un sistema de gestión de citas, el proyecto integrador del cuatrimestre anterior. El código de ese sistema no se incluye. La evaluación se hizo en equipo; las pruebas y la lista que aparecen aquí son la parte individual.
 
 ## Objetivo
 
@@ -57,8 +57,9 @@ Problemas anotados:
 
 ## Ejecución
 
-1. Instala y abre el [sistema de gestión de citas](../../../../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/README.md#configuración-y-ejecución) con sus datos de ejemplo. Debe responder en `http://localhost:8080/Gestion_Citas_war/`.
-2. Dentro de `pruebas`:
+Las pruebas necesitan el sistema abierto en `http://localhost:8080/Gestion_Citas_war/`. Como no se incluye, aquí sirven para leer cómo se escriben. Para usarlas en otra aplicación, cambia la dirección, las cuentas y los selectores.
+
+Las instrucciones, dentro de `pruebas`:
 
 ```bash
 npm install
@@ -70,7 +71,7 @@ Antes de repetirlas hay que volver a cargar los datos de ejemplo.
 ## Revisión del trabajo
 
 **Resultado:** Cumple parcialmente
-**Comprobado con:** Cypress 13.16 contra el sistema publicado, en Tomcat 10.1 y MySQL 8.0. También se volvió a calcular el porcentaje de usabilidad.
+**Comprobado con:** Cypress 13.16 contra el sistema instalado en Tomcat 10.1 y MySQL 8.0. También se volvió a calcular el porcentaje de usabilidad.
 
 | Ejecución | Resultado |
 |---|---|
@@ -133,7 +134,7 @@ Antes de repetirlas hay que volver a cargar los datos de ejemplo.
 
 ### Configuración modificada
 
-Los correos y las contraseñas se cambiaron por las cuentas de ejemplo del sistema publicado. Así las pruebas se pueden ejecutar tal como están.
+Los correos y las contraseñas se cambiaron por cuentas de ejemplo.
 
 ## Conceptos para repasar
 

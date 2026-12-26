@@ -305,6 +305,6 @@ Porque ese texto puede contener código que se ejecutaría en la página.
 - [CSS y Bootstrap](Guia%20de%20estudio%20-%20CSS%20y%20Bootstrap.md): selectores, animaciones, cuadrícula y componentes
 - [Repaso web](Guia%20de%20estudio%20-%20Repaso%20web.md): HTML, JavaScript, APIs, Express y Git desde el inicio
 - [JavaScript en Aplicaciones Web](../../../03-3er-cuatrimestre/Aplicaciones-web/Unidad-2/Guia%20de%20estudio%20-%20Teoria.md)
-- [Guía de Git y GitHub](../../../03-3er-cuatrimestre/Integradora-I/Proyecto-integrador/Guia%20de%20Git%20y%20GitHub.md)
+- [Guía de Git y GitHub](../../../03-3er-cuatrimestre/Integradora-I/Guia%20de%20Git%20y%20GitHub.md)
 
 [Volver a la materia](../README.md)

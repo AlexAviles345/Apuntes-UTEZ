@@ -1,6 +1,6 @@
 # Base de datos en RDS
 
-Práctica individual: crear en Amazon RDS la base del [proyecto integrador](../../../../Integradora-I/Proyecto-integrador/README.md), desde MySQL Workbench.
+Práctica individual: crear en Amazon RDS la base del proyecto integrador, desde MySQL Workbench. Los scripts de esa base no se incluyen.
 
 ## Objetivo
 
