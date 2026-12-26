@@ -103,6 +103,8 @@ main:focus, .unidad:focus { outline: none; }
 .barra__enlaces { display: flex; gap: .25rem; }
 .barra .barra__lupa { display: none; }
 [data-pagina="inicio"] .barra__buscar, [data-pagina="busqueda"] .barra__buscar { visibility: hidden; }
+/* En el celular, la lupa vuelve al bajar en el inicio, cuando el buscador grande ya no se ve. */
+[data-pagina="inicio"] .barra:not(.barra--encima) .barra__lupa, [data-pagina="busqueda"] .barra__lupa { visibility: hidden; }
 @media (max-width: 700px) {
   .barra__buscar { display: none; }
   .barra__enlaces { margin-left: auto; }
