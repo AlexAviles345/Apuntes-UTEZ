@@ -1,0 +1,133 @@
+-- CREAR USUARIO (INVESTIGADO, POR SI DA ERROR CON EL DE ARRIBA)
+use admin
+
+db.createUser({
+  user: "root",
+  pwd: "TU_CONTRASENA",
+  roles: [ { role: "root", db: "admin" } ]
+})
+
+-- Hacer copia completa
+mongodump --db biblioteca --out "Respaldos" --username root --password TU_CONTRASENA --authenticationDatabase admin
+
+-- RESTAURAR LA COPIA
+mongorestore --drop "Respaldos"
+
+
+PUNTO 3
+
+-- 1. SE PARA EL SERVICIO NORMAL DE MONGODB (CON TERMINAL COMO ADMINISTRADOR)
+net stop MongoDB
+
+-- 2. INICIAR EL SERVICIO DE MONGO COMO REPLICA SET
+mongod --replSet rs0 --dbpath "C:\data\db"
+
+-- 3. CONFIGURAR LA REPLICA EN MONGOSH: rs.initiate(), rs.status()
+rs.initiate({
+  _id: "rs0",
+  members: [{ _id: 0, host: "localhost:27017" }]
+})
+
+
+PUNTO 4
+
+-- 4. GENERAR COPIA COMPLETA CON OPLOG
+mongodump --out "Respaldos\full" --oplog
+
+-- 5. AGREGAR 3 LIBROS Y AUTORES
+db.libros.insertOne({
+  id_libro: 7,
+  titulo: 'Bases de Datos Modernas',
+  genero: 'Tecnologia',
+  fecha_publicacion: '2005-03-15T06:00:00.000Z',
+  id_autor: 9,
+  num_paginas: 420,
+  estado: 'actual'
+})
+db.libros.insertOne({
+  id_libro: 8,
+  titulo: 'Programacion Avanzada',
+  genero: 'Tecnologia',
+  fecha_publicacion: '2010-07-20T06:00:00.000Z',
+  id_autor: 10,
+  num_paginas: 350,
+  estado: 'actual'
+})
+db.libros.insertOne({
+  id_libro: 9,
+  titulo: 'Historia del Universo',
+  genero: 'Ciencia',
+  fecha_publicacion: '1998-11-12T06:00:00.000Z',
+  id_autor: 11,
+  num_paginas: 500,
+  estado: 'actual'
+})
+db.autores.insertOne({
+    id_autor: 8,
+    nombre: 'Julio',
+    nacionalidad: 'Verne',
+    fecha_nacimiento: '2004-05-29T05:00:00.000Z'
+  })
+db.autores.insertOne({
+  id_autor: 9,
+  nombre: 'Gabriel',
+  nacionalidad: 'Colombia',
+  fecha_nacimiento: '1927-03-06T05:00:00.000Z'
+})
+db.autores.insertOne({
+  id_autor: 10,
+  nombre: 'Isabel',
+  nacionalidad: 'Chile',
+  fecha_nacimiento: '1942-08-02T05:00:00.000Z'
+})
+db.autores.insertOne({
+  id_autor: 11,
+  nombre: 'Jane',
+  nacionalidad: 'Reino Unido',
+  fecha_nacimiento: '1775-12-16T05:00:00.000Z'
+})
+
+-- 6 GENERAR COPIA INCREMENTAL
+db.oplog.rs.find({ op: "i", ns: "biblioteca.autores" }).pretty()
+mongodump --db local --collection oplog.rs --query "{ \"wall\": { \"$gte\": { \"$date\": \"2026-03-10T07:11:39.546Z\" } }, \"op\": { \"$in\": [\"i\", \"u\", \"d\"] }, \"ns\": \"biblioteca.autores\" }" --out "Respaldos\autores-incremental"
+
+db.miembros.insertOne({
+  id_miembro: 2,
+  nombre: 'María López',
+  direccion: 'Av. Central 456, Ciudad B',
+  telefono: '555-5678',
+  email: 'maria.lopez@example.com',
+  fecha_registro: '2021-03-10T06:00:00.000Z'
+})
+db.miembros.insertOne({
+  id_miembro: 3,
+  nombre: 'Carlos Sánchez',
+  direccion: 'Boulevard Norte 789, Ciudad C',
+  telefono: '555-9012',
+  email: 'carlos.sanchez@example.com',
+  fecha_registro: '2019-07-22T06:00:00.000Z'
+})
+db.miembros.insertOne({
+  id_miembro: 4,
+  nombre: 'Ana Martínez',
+  direccion: 'Calle Sur 321, Ciudad D',
+  telefono: '555-3456',
+  email: 'ana.martinez@example.com',
+  fecha_registro: '2022-11-05T06:00:00.000Z'
+})
+db.miembros.insertOne({
+  id_miembro: 5,
+  nombre: 'Luis Gómez',
+  direccion: 'Av. Libertad 654, Ciudad E',
+  telefono: '555-7890',
+  email: 'luis.gomez@example.com',
+  fecha_registro: '2018-09-18T06:00:00.000Z'
+})
+
+-- GENEARA COPIA INCREMENTAL
+mongodump --db local --collection oplog.rs --query "{ \"wall\": { \"$gte\": { \"$date\": \"2026-03-10T07:28:32.952Z\" } }, \"op\": { \"$in\": [\"i\", \"u\", \"d\"] }, \"ns\": \"biblioteca.miembros\" }" --out "Respaldos\miembros-incremental"
+
+-- RESTAURAR DESPUES DE BORRAR
+mongorestore --oplogReplay "Respaldos\miembros-incremental"
+
+mongorestore --oplogReplay "Respaldos\full"
