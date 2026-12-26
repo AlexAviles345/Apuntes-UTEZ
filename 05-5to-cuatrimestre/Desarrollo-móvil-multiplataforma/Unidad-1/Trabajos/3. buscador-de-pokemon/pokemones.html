@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Alexandro</title>
+    <link rel="stylesheet" href="./src/css/bootstrap.min.css">
+</head>
+
+<body>
+    <!-- Barra de navegación -->
+    <header id="headerInicio">
+        <nav class="navbar navbar-expand-lg fixed-top" style="background-color: red;">
+            <div class="container-fluid" style="background-color: red;">
+                <div class="navbar-brand d-flex align-items-center">
+                    <img src="./src/img/pokebola.webp" alt="Loguito de Cheems" width="60" height="60" class="me-2">
+                    <h1 class="mb-0 fs-3 ms-3 text-white">PokeSearch</h1>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+                    aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarText">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#headerInicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#SobreMi">Sobre mí</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#Proyectos">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#Galeria">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" href="#" data-bs-toggle="modal"
+                                data-bs-target="#contactoModal">Contacto</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="" style="margin-top: 10%;">
+
+        <div class="d-flex justify-content-center">
+            <div class="row text-center">
+                <p class="fs-2">!Aqui puedes buscar tus pokemones!</p>
+            </div>
+        </div>
+
+        <!--Seccion de busqueda -->
+        <section class="mt-5">
+            <div class="col-4 ms-5 ps-5">
+                <div class="container-fluid">
+                    <form class="d-flex" role="search">
+                        <input id="inputBuscar" class="form-control me-2" type="text" placeholder="Search"
+                            aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit" onclick="cargarBusqueda()">Buscar</button>
+                    </form>
+                </div>
+            </div>
+
+        </section>
+
+        <!--Seccion donde aparacen las busquedas -->
+        <section class="row d-flex mt-5" style="padding-left: 10%; padding-right: 10%;">
+            <div id="tablaBusquedas">
+
+            </div>
+            <!--
+            <div class="card me-4 mb-5" style="width: 18rem;">
+                <img src="" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card's content.</p>
+                    <a href="#" class="btn btn btn-danger">Ver detalles</a>
+                </div>
+            </div>
+            -->
+
+        </section>
+
+    </main>
+
+    <!-- Pie de pagina -->
+    <footer class="footer mt-auto py-3" style="background-color:rgb(39, 38, 38);">
+        <div class="container">
+            <div class="row" style="color: aliceblue;">
+                <p>Alexandro Jesus Ceron Aviles, 2025</p>
+                <p>Derechos reservados SA de CV</p>
+                <p class="col-11">Link de la informacion: <a target="_blank"
+                        href="https://pokeapi.co/">https://pokeapi.co/</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="./src/js/bootstrap.min.js"></script>
+    <script src="./src/js/pokemones.js"></script>
+</body>
+
+</html>
