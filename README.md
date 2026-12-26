@@ -55,6 +55,15 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 | [Desarrollo móvil multiplataforma](05-5to-cuatrimestre/Desarrollo-m%C3%B3vil-multiplataforma/README.md) | React, Material UI y apps con React Native y Expo |
 | [Integradora II](05-5to-cuatrimestre/Integradora-II/README.md) | Cómo planear, probar y entregar un proyecto, con nueve documentos de ejemplo |
 
+### 7mo cuatrimestre
+
+| Materia | Temas |
+|---|---|
+| [Arquitecturas de software](07-7mo-cuatrimestre/Arquitecturas-de-software/README.md) | Estilos de arquitectura, modelo C4, vistas y patrones de diseño en Java |
+| [Seguridad informática](07-7mo-cuatrimestre/Seguridad-informatica/README.md) | Leyes de datos personales, cifrado, hash, cadena de bloques e inicio de sesión con Google |
+| [Experiencia de usuario](07-7mo-cuatrimestre/Experiencia-de-usuario/README.md) | Usabilidad, investigación, prototipos, color, tipografía y componentes |
+| [Metodologías para el desarrollo de proyectos](07-7mo-cuatrimestre/Metodologias-para-el-desarrollo-de-proyectos/README.md) | Investigación, Scrum, PMBOK, Lean Startup, Canvas y estimación de costos |
+
 ### 9no cuatrimestre
 
 | Materia | Temas |
@@ -89,6 +98,7 @@ Apuntes-UTEZ/
 ├── 03-3er-cuatrimestre/
 ├── 04-4to-cuatrimestre/
 ├── 05-5to-cuatrimestre/
+├── 07-7mo-cuatrimestre/
 ├── 09-9no-semestre/
 └── 10-10mo-cuatrimestre/
 ```
@@ -98,7 +108,7 @@ No todas las unidades tienen las mismas carpetas: depende de lo que se haya trab
 ## Convenciones y Uso
 
 - Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
-- Los trabajos del 1er al 5to cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
+- Los trabajos del 1er al 7mo cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
