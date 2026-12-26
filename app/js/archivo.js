@@ -124,7 +124,7 @@ export async function vistaArchivo(sitio, ruta) {
       dentroDe && h('p', { class: 'archivo__ruta' }, icono('carpetaAbierta'), h('span', {}, h('span', { class: 'oculto' }, 'Está en la carpeta '), rutaPartida(dentroDe))),
       h('p', { class: 'cabeza__datos' }, h('span', { class: 'ciclo' }, cuatrimestre(materia.cuatrimestre)), programa && extension === 'psc' ? `Se ejecuta con ${programa}` : tipo.texto),
       h('div', { class: 'acciones' },
-        trabajo && h('a', { class: 'boton', href: enlace(trabajo.id) }, 'Volver al ejemplo'),
+        trabajo && h('a', { class: 'boton', href: enlace(trabajo.id) }, icono('volver'), 'Volver al ejemplo'),
         extension === 'pdf' && h('a', { class: 'boton', href: urlDe(ruta), target: '_blank' }, 'Abrir en otra pestaña'),
         h('button', { class: `boton${programa ? ' boton--fuerte' : ''}`, type: 'button', onclick: () => descargarArchivo(ruta, { bytes }) }, icono('descargar'), 'Descargar', h('small', {}, tamano(bytes))))),
     cuerpo);
