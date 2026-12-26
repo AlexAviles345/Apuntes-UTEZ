@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada · Apuntes UTEZ</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 1rem; padding: 1.5rem; background: #edf0f4; color: #18212f; font: 1.15rem/1.6 "Segoe UI", system-ui, sans-serif; }
+    h1, p { margin: 0; } a { color: #1f3fa6; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { body { background: #10151d; color: #e6eaf1; } a { color: #9db2ff; } }
+  </style>
+</head>
+<body>
+  <h1>Esta página no existe</h1>
+  <p>Tal vez la dirección está incompleta. <a id="inicio" href="/">Ir al inicio de los apuntes</a></p>
+  <script>
+    // En GitHub Pages el sitio vive en una carpeta con el nombre del repositorio.
+    if (/\.github\.io$/.test(location.hostname)) document.getElementById('inicio').href = '/' + location.pathname.split('/')[1] + '/';
+  </script>
+</body>
+</html>

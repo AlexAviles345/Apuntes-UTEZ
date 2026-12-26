@@ -1,0 +1,22 @@
+/* Hoja para imprimir o guardar como PDF: solo el documento. */
+@page { margin: 18mm 16mm; }
+:root, [data-modo="oscuro"] {
+  --fondo: #fff; --hoja: #fff; --hundido: #f6f7f9; --tinta: #000; --suave: #444; --linea: #c4cad3; --accion: #1f3fa6; --sombra: none; --tema: #333;
+  color-scheme: light;
+}
+html { font-size: 10pt; }
+body { display: block; }
+h1 { font-size: 24pt; }
+.barra, .pie, .saltar, .mensajes, .lector__menu, .lector__indice, .indice-movil, .acciones, .paginas, .archivos, .practicar, .vecinos, .bloque__barra .boton, .migas, .dibujo { display: none !important; }
+main { max-width: none; padding: 0; }
+.lector { display: block; }
+.hoja { border: 0; box-shadow: none; padding: 0 !important; }
+.documento > p, .documento > ul, .documento > ol, .documento > blockquote { max-width: none; }
+.documento h1, .documento h2, .documento h3, .documento h4 { break-after: avoid; }
+.bloque, .imagen, .diagrama, .documento blockquote, tr { break-inside: avoid; }
+.codigo { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 9pt; }
+.bloque:has(.codigo code) { break-inside: auto; }
+.tabla, .formula--bloque, .diagrama { overflow: visible; }
+.diagrama svg { min-width: 0 !important; max-height: 125mm; }
+.imagen img { max-height: 200mm; }
+.externo::after { content: none !important; }
