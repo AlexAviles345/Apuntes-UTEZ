@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "App-Cocteleria-Digital",
+    "slug": "App-Cocteleria-Digital",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo-restaurante.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo-restaurante.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#d61313"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
