@@ -24,16 +24,16 @@
 
 .libreta { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; font-size: 1.05rem; }
 .libreta__hoja {
-  position: relative; z-index: 1; height: 28.5rem; padding: 1.6rem 1.5rem 1rem 3.6rem; border-radius: 14px 0 14px 14px; color: var(--tinta);
+  position: relative; z-index: 1; min-height: 33rem; padding: 1.6rem 1.5rem 1rem 3.6rem; border-radius: 14px 0 14px 14px; color: var(--tinta);
   background:
     radial-gradient(circle at 1.5rem 1.5rem, var(--tema) .42rem, transparent .47rem) 0 0 / 100% 3rem,
     repeating-linear-gradient(var(--cuadro) 0 1px, transparent 1px 1.4rem), repeating-linear-gradient(90deg, var(--cuadro) 0 1px, transparent 1px 1.4rem), var(--hoja);
   --cuadro: rgb(80 110 170 / .13);
   box-shadow: -6px 7px 0 color-mix(in srgb, var(--tema) 35%, transparent), -12px 14px 0 color-mix(in srgb, var(--tema) 18%, transparent);
 }
-.libreta__hoja .dibujo { max-width: 17rem; margin: 0 auto; }
+.libreta__hoja .dibujo { max-width: 16rem; margin: 0 auto; }
 .libreta__resumen { margin: .7rem 0 .5rem; line-height: 1.4; }
-.libreta__hoja li a { display: inline-block; padding: .2rem 0; color: var(--tema); font-weight: 700; }
+.libreta__hoja li a { display: inline-block; padding: .1rem 0; color: var(--tema); font-weight: 700; }
 .libreta__cejas { display: grid; gap: 4px; justify-items: start; padding-top: .6rem; }
 .libreta__ceja {
   min-height: 2.85rem; padding: .3rem .9rem .3rem 1rem; border: 0; border-radius: 0 12px 12px 0; background: var(--fuerte); color: #fff;
@@ -167,8 +167,9 @@
   .libreta__cejas { order: -1; display: flex; align-items: end; gap: 4px; padding: 0; margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); overflow-x: auto; scrollbar-width: none; }
   .libreta__ceja { flex: none; border-radius: 12px 12px 0 0; padding: .4rem .9rem; }
   .libreta__ceja[aria-pressed="true"] { min-height: 3.5rem; padding-inline: 1.1rem; }
-  .libreta__hoja { height: 25.5rem; border-radius: 0 0 14px 14px; padding-right: 1rem; }
+  .libreta__hoja { min-height: 32rem; border-radius: 0 0 14px 14px; padding-right: 1rem; }
   .libreta__hoja .dibujo { max-width: 13.5rem; }
+  .libreta__hoja li a { padding: .2rem 0; }
 }
 
 /* ---------- Movimiento ---------- */
