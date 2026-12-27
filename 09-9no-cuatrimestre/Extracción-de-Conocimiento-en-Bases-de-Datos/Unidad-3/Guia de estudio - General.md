@@ -15,11 +15,10 @@
 7. [Formas de Polinomios en Gráficas (Grados 1 al 5)](#7-formas-de-polinomios-en-gráficas-grados-1-al-5)
 8. [Métricas de Evaluación: RMSE y R²](#8-métricas-de-evaluación-rmse-y-r)
 9. [Implementación en Python con scikit-learn](#9-implementación-en-python-con-scikit-learn)
-10. [Transformación de Datos: Normalización vs Escalamiento](#10-transformación-de-datos-normalización-vs-escalamiento)
-11. [Clasificación con K-NN en R (Dataset Iris)](#11-clasificación-con-k-nn-en-r-dataset-iris)
-12. [Flujo Completo de un Proyecto de Regresión](#12-flujo-completo-de-un-proyecto-de-regresión)
-13. [Ejercicios Prácticos con Excel](#13-ejercicios-prácticos-con-excel)
-14. [Preguntas de Repaso](#14-preguntas-de-repaso)
+10. [Clasificación con K-NN (Dataset Iris)](#10-clasificación-con-k-nn-dataset-iris)
+11. [Flujo Completo de un Proyecto de Regresión](#11-flujo-completo-de-un-proyecto-de-regresión)
+12. [Ejercicios Prácticos con Excel](#12-ejercicios-prácticos-con-excel)
+13. [Preguntas de Repaso](#13-preguntas-de-repaso)
 
 ---
 
@@ -106,7 +105,7 @@ La **regresión** es un método estadístico para estimar el nivel del efecto de
 
 Se usa para comprender o describir la **relación entre un conjunto de variables independientes y dependientes** expresada como una función matemática.
 
-### Organización según tus apuntes
+### Cómo se clasifica
 
 La regresión se clasifica en **dos dimensiones**:
 
@@ -209,7 +208,7 @@ $$y = b_0 + b_1 x_1 + b_2 x_2 + E$$
 
 #### Paso 1 — Calcular los coeficientes de regresión S
 
-![Coeficientes de regresión (S)](apuntes_images/image16.webp)
+![Coeficientes de regresión (S)](apuntes_images/image17.webp)
 
 $$Sx_1^2 = \sum x_1^2 - \frac{(\sum x_1)^2}{n}$$
 
@@ -223,7 +222,7 @@ $$Sx_1 x_2 = \sum x_1 x_2 - \frac{\sum x_1 \cdot \sum x_2}{n}$$
 
 #### Paso 2 — Calcular b₁ y b₂
 
-![Fórmulas para b0, b1 y b2](apuntes_images/image17.webp)
+![Fórmulas para b0, b1 y b2](apuntes_images/image18.webp)
 > [!WARNING]
 > **Error tipográfico en la imagen**: La fórmula principal de la imagen muestra el símbolo de sumatoria $\Sigma$ (ej. $\Sigma x_2^2$). Como aclara la nota inferior de la imagen, esto es un error: se deben utilizar los coeficientes **$S$** calculados en el Paso 1, no las sumatorias $\Sigma$. Las fórmulas escritas abajo sí son las correctas.
 
@@ -259,7 +258,7 @@ Luego se calculan los coeficientes S con las fórmulas de SUMATORIAS y se obtien
 
 Cuando la relación entre variables **no es lineal** y la nube de puntos describe una curva. Incluir solo variables lineales no es suficiente; es necesario **elevar las variables a potencias** (grados).
 
-![Regresión polinomial concepto](apuntes_images/image18.webp)
+![Regresión polinomial concepto](apuntes_images/image19.webp)
 
 ### Fórmula general (grado 2)
 
@@ -267,7 +266,7 @@ $$y = b_0 + b_1 x + b_2 x^2$$
 
 ### Sistema de ecuaciones normales (grado 2)
 
-![Sistema de ecuaciones normales de regresión polinomial](apuntes_images/image19.webp)
+![Sistema de ecuaciones normales de regresión polinomial](apuntes_images/image20.webp)
 
 Se resuelven simultáneamente estas 3 ecuaciones:
 
@@ -366,7 +365,7 @@ $$R^2 \in [0, 1]$$
 | R² < 0.80 | El modelo explica poco la varianza de los datos |
 | R² = 0 | El modelo no explica nada |
 
-> **Regla de tus apuntes**: R² no debería llegar a 1 porque sería "perfecto" y eso nunca va a pasar en la realidad.
+> **Regla práctica**: R² no debería llegar a 1 porque sería "perfecto" y eso nunca va a pasar en la realidad.
 
 - En Python: `r2_score(y_test, predicciones)`
 
@@ -603,7 +602,7 @@ Real 2:  [    0        2        11    ]]  <-- 11 aciertos de la clase 2, pero pr
 
 ---
 
-## 12. Flujo Completo de un Proyecto de Regresión
+## 11. Flujo Completo de un Proyecto de Regresión
 
 ```
 Datos crudos
@@ -636,7 +635,7 @@ Evaluación del modelo
 
 ---
 
-## 13. Ejercicios Prácticos con Excel
+## 12. Ejercicios Prácticos con Excel
 
 ### Ejercicio 1 — Marketing (Regresión Lineal Simple y Múltiple)
 
@@ -686,7 +685,7 @@ Con las sumatorias `Σx`, `Σx²`, `Σx³`, `Σx⁴`, `Σy`, `Σxy`, `Σx²y`, s
 
 ---
 
-## 14. Preguntas de Repaso
+## 13. Preguntas de Repaso
 
 ### Conceptuales
 
@@ -746,9 +745,3 @@ $$\begin{cases} nb_0 + \sum x\,b_1 + \sum x^2\,b_2 = \sum y \\ b_0\sum x + \sum 
 ### Métricas
 
 $$RMSE = \sqrt{\frac{\sum(y_i - \hat{y}_i)^2}{n}} \qquad R^2 = 1 - \frac{\sum(y_i - \hat{y}_i)^2}{\sum(y_i - \bar{y})^2}$$
-
----
-
-*Guía generada con base en: `Unidad 3.ipynb`, `Aprenderse formas de polinomios en graficas hasta la 5ta potencia.docx`, `marketing.xlsx`, `resistencia.xlsx` y los archivos de imágenes complementarios.*
-
-*Guía completa — todos los documentos e imágenes analizados: 22 slides del docx, notebook Python, Excel de marketing y resistencia, y 2 fotos de apuntes de clase.*

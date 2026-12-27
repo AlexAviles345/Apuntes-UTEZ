@@ -40,7 +40,7 @@ Se usa cuando los datos **no tienen etiquetas**. No se predice ni clasifica; se 
 |---|---|---|
 | Datos | Etiquetados (x → y conocida) | Sin etiquetas |
 | Tarea | Predecir / clasificar | Agrupar / descubrir estructura |
-| Algoritmos vistos | Regresión, K-NN | K-Means |
+| Algoritmos comunes | Regresión, K-NN | K-Means |
 | Ejemplo | Predecir ventas, clasificar Aprobado/Reprobado | Segmentar clientes sin grupos predefinidos |
 
 ---
@@ -57,7 +57,7 @@ Los algoritmos supervisados se dividen en dos tareas según el tipo de variable 
 | **Regresión** | Variable **continua** (números) | Regresión lineal, polinomial |
 | **Clasificación** | Variable **discreta** (categorías) | K-NN, SVM, Árboles de decisión, Naive Bayes |
 
-### Algoritmos vistos en el curso
+### Algoritmos principales
 
 **Regresión**
 - Predice valores numéricos continuos.
@@ -70,7 +70,7 @@ Los algoritmos supervisados se dividen en dos tareas según el tipo de variable 
 - Requiere que los datos estén **normalizados** antes de usarlo (porque usa distancias).
 
 **SVM, Árboles de decisión, Naive Bayes**
-- Mencionados como parte del panorama de algoritmos supervisados de clasificación.
+- También son algoritmos supervisados y sirven para clasificar.
 
 **K-Means (No supervisado)**
 - Agrupa datos en K clusters según la distancia al centroide más cercano.
@@ -88,7 +88,7 @@ La **regresión** es un método estadístico para estimar el nivel del **efecto 
 
 ![Ejemplo de dispersión (Ventas vs publicidad)](apuntes_images/image8.webp)
 
-### Clasificación de la regresión (según tus apuntes)
+### Clasificación de la regresión
 
 ![Tipos de regresión según los datos](apuntes_images/image10.webp)
 
@@ -160,7 +160,7 @@ Dados los puntos (0, −2), (1, 1), (2, 4):
 - Se calcula la pendiente a partir de los puntos.
 ![Cálculo de m y b](apuntes_images/image6.webp)
 > [!WARNING]
-> **Error en la diapositiva**: La fórmula de la pendiente en la imagen dice $m = \frac{x_1 - x_2}{y_1 - y_2}$, lo cual es **incorrecto** matemáticamente (está invertida). La fórmula real de la pendiente es $m = \frac{y_2 - y_1}{x_2 - x_1}$. Ten mucho cuidado con esto en el examen.
+> **Error en la imagen**: La fórmula de la pendiente en la imagen dice $m = \frac{x_1 - x_2}{y_1 - y_2}$, lo cual es **incorrecto** matemáticamente (está invertida). La fórmula real de la pendiente es $m = \frac{y_2 - y_1}{x_2 - x_1}$. Ten mucho cuidado con esto en el examen.
 
 - La función resultante es: $y = 3x - 2$
 ![Línea resultante y=3x-2](apuntes_images/image7.webp)
@@ -181,7 +181,7 @@ $$y = b_0 + b_1 x_1 + b_2 x_2 + E$$
 
 ### ¿Qué son los coeficientes S?
 
-![Coeficientes de regresión (S)](apuntes_images/image16.webp)
+![Coeficientes de regresión (S)](apuntes_images/image17.webp)
 
 Son valores intermedios que se calculan a partir de las sumatorias de los datos. Representan la **varianza y covarianza ajustadas** de cada variable.
 
@@ -197,9 +197,9 @@ $$Sx_1 x_2 = \sum x_1 x_2 - \frac{\sum x_1 \cdot \sum x_2}{n}$$
 
 ### Fórmulas para b₁, b₂ y b₀
 
-![Fórmulas para b0, b1 y b2](apuntes_images/image17.webp)
+![Fórmulas para b0, b1 y b2](apuntes_images/image18.webp)
 > [!WARNING]
-> **Error tipográfico en la diapositiva**: La fórmula principal de la imagen dice $\Sigma x_2^2 \dots$ usando el símbolo de sumatoria ($\Sigma$). Esto es un error. Como indica la nota al pie de la misma diapositiva, se deben usar los coeficientes de regresión **$S$** (varianzas/covarianzas ajustadas) que calculaste en el paso anterior, NO las sumatorias directas. Las fórmulas en texto de abajo son las correctas.
+> **Error tipográfico en la imagen**: La fórmula principal de la imagen dice $\Sigma x_2^2 \dots$ usando el símbolo de sumatoria ($\Sigma$). Esto es un error. Como indica la nota al pie de la imagen, se deben usar los coeficientes de regresión **$S$** (varianzas/covarianzas ajustadas) que calculaste en el paso anterior, NO las sumatorias directas. Las fórmulas en texto de abajo son las correctas.
 
 $$b_1 = \frac{Sx_2^2 \cdot Sx_1 y - Sx_1 x_2 \cdot Sx_2 y}{Sx_1^2 \cdot Sx_2^2 - (Sx_1 x_2)^2}$$
 
@@ -219,7 +219,7 @@ $$\sum x_1 \quad \sum x_2 \quad \sum y \quad \sum x_1^2 \quad \sum x_2^2 \quad \
 
 ### ¿Cuándo usarla?
 
-![Regresión polinomial concepto](apuntes_images/image18.webp)
+![Regresión polinomial concepto](apuntes_images/image19.webp)
 
 Cuando la relación entre las variables **no es lineal** — la nube de puntos describe una curva, no una recta. Se necesita **elevar las variables a potencias** para capturar esa curvatura.
 
@@ -229,7 +229,7 @@ $$y = b_0 + b_1 x + b_2 x^2$$
 
 ### Sistema de ecuaciones normales (grado 2)
 
-![Sistema de ecuaciones normales de regresión polinomial](apuntes_images/image19.webp)
+![Sistema de ecuaciones normales de regresión polinomial](apuntes_images/image20.webp)
 
 Para obtener b₀, b₁ y b₂ se plantea y resuelve este sistema de 3 ecuaciones simultáneas:
 

@@ -1,6 +1,6 @@
 # Práctica — Unidad 3: Métodos y Procedimientos
 
-> Solo los métodos vistos en clase, paso a paso. Sin teoría adicional.
+> Solo los métodos, paso a paso. Los conceptos están en la [guía de teoría](Guia%20de%20estudio%20-%20Teoria.md).
 
 ---
 
@@ -198,7 +198,9 @@ $$y = b_0 + b_1 \cdot x + b_2 \cdot x^2$$
 
 **Ejercicio**: dataset `marketing.csv`. Predecir `Sales` a partir de `Month` y `Spend`.
 
-### Código completo (del notebook `Unidad 3.ipynb`)
+### Código completo
+
+También está en [`Unidad 3.ipynb`](apuntes/Unidad%203.ipynb).
 
 ```python
 # ── Importaciones ──────────────────────────────────────────────────────────────
@@ -258,7 +260,9 @@ print('R2:  ', r2)
 
 **Ejercicio**: mismo dataset `marketing.csv`, aplicando `PolynomialFeatures(degree=2)`.
 
-### Código completo (del notebook `Unidad 3.ipynb`)
+### Código completo
+
+También está en [`Unidad 3.ipynb`](apuntes/Unidad%203.ipynb).
 
 ```python
 # ── Importaciones adicionales ─────────────────────────────────────────────────
@@ -391,7 +395,7 @@ Modelo: $\hat{y} = b_0 + b_1 x$
 
 ### Coeficientes S (para Múltiple)
 
-![Fórmulas Coeficientes S](apuntes_images/image16.webp)
+![Fórmulas Coeficientes S](apuntes_images/image17.webp)
 
 $$Sx_i^2 = \sum x_i^2 - \frac{(\sum x_i)^2}{n}$$
 
@@ -401,9 +405,9 @@ $$Sx_1x_2 = \sum x_1x_2 - \frac{\sum x_1 \cdot \sum x_2}{n}$$
 
 ### Regresión Lineal Múltiple (2 variables)
 
-![Fórmulas regresión múltiple b0, b1, b2](apuntes_images/image17.webp)
+![Fórmulas regresión múltiple b0, b1, b2](apuntes_images/image18.webp)
 > [!WARNING]
-> **Error tipográfico en la diapositiva**: La imagen muestra el símbolo $\Sigma$ en lugar de $S$. Tal como indica la nota al pie de la imagen, se deben usar los coeficientes $S$ (calculados arriba). Las fórmulas matemáticas escritas a continuación son las correctas.
+> **Error tipográfico en la imagen**: La fórmula muestra el símbolo $\Sigma$ en lugar de $S$. Tal como indica la nota al pie de la imagen, se deben usar los coeficientes $S$ (calculados arriba). Las fórmulas matemáticas escritas a continuación son las correctas.
 
 $$b_1 = \frac{Sx_2^2 \cdot Sx_1y - Sx_1x_2 \cdot Sx_2y}{Sx_1^2 \cdot Sx_2^2 - (Sx_1x_2)^2} \qquad b_2 = \frac{Sx_1^2 \cdot Sx_2y - Sx_1x_2 \cdot Sx_1y}{Sx_1^2 \cdot Sx_2^2 - (Sx_1x_2)^2}$$
 
@@ -415,7 +419,7 @@ Modelo: $\hat{y} = b_0 + b_1 x_1 + b_2 x_2$
 
 ### Ecuaciones Normales Polinomial Grado 2
 
-![Sistema de ecuaciones normales de regresión polinomial](apuntes_images/image19.webp)
+![Sistema de ecuaciones normales de regresión polinomial](apuntes_images/image20.webp)
 
 $$\begin{cases} nb_0 + \sum x \cdot b_1 + \sum x^2 \cdot b_2 = \sum y \\ \sum x \cdot b_0 + \sum x^2 \cdot b_1 + \sum x^3 \cdot b_2 = \sum xy \\ \sum x^2 \cdot b_0 + \sum x^3 \cdot b_1 + \sum x^4 \cdot b_2 = \sum x^2 y \end{cases}$$
 
