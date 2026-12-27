@@ -32,4 +32,4 @@ pip install numpy scipy matplotlib
 
 ## Dónde se usa después
 
-La regresión de la Unidad 3 se amplía en [Extracción de conocimiento en bases de datos](../../09-9no-semestre/Extracci%C3%B3n-de-Conocimiento-en-Bases-de-Datos), de 9no, con varias variables, métricas de error y Scikit-Learn.
+La regresión de la Unidad 3 se amplía en [Extracción de conocimiento en bases de datos](../../09-9no-cuatrimestre/Extracci%C3%B3n-de-Conocimiento-en-Bases-de-Datos), de 9no, con varias variables, métricas de error y Scikit-Learn.

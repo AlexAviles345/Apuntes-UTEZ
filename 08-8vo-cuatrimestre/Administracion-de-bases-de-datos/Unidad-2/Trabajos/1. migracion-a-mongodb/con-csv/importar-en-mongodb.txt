@@ -1,0 +1,9 @@
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection alertas --type=csv --headerline --file "C:\ProgramData\MySQL\MySQL Server 8.0\Uploads\alertas.csv"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection autores --type=csv --headerline --file "C:\ProgramData\MySQL\MySQL Server 8.0\Uploads\autores.csv"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection libros --type=csv --headerline --file "C:\ProgramData\MySQL\MySQL Server 8.0\Uploads\libros.csv"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection miembros --type=csv --headerline --file "C:\ProgramData\MySQL\MySQL Server 8.0\Uploads\miembros.csv"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection prestamos --type=csv --headerline --file "C:\ProgramData\MySQL\MySQL Server 8.0\Uploads\prestamos.csv"

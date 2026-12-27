@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% load static %} <!-- Carga los trecursos estaticos para poder usarlos-->
+
+
+{% block styles %}
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: #ffffff;
+        color: #000000;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    h2 {
+        margin: 0 0 1rem 0;
+        font-weight: 400;
+    }
+
+    p {
+        margin-bottom: 1.5rem;
+    }
+
+    .links a {
+        display: inline-block;
+        margin: 0 0.5rem;
+        padding: 0.5rem 1.2rem;
+        background: #0078d7;
+        color: #ffffff;
+        border-radius: 6px;
+    }
+
+    .links a:hover {
+        background: #005fa3;
+    }
+
+</style>
+{% endblock %}
+
+{% block titulo %}
+Error 500
+{% endblock %}
+
+{% block contenido %}
+<img src="{% static 'img/logo-error-500.svg' %}" width="300" alt="Página no encontrada" />
+<h2>¡Algo salió mal!</h2>
+<p>Nuestro equipo altamente especializado ya esta trabajando para resolver el problema (no es cierto)</p>
+{% endblock %}
+
+{% block mensaje %}
+<div class="links">
+    <a href="/">Ir a la página principal</a>
+    <a href="/contacto/">Contactanos</a>
+    <a href="mailto:soporte@example.com" target="_blank">Reportar el problema</a>
+</div>
+{% endblock %}

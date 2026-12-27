@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Campo">
+  <rect width="400" height="240" fill="#e8f2c9"/>
+  <rect y="170" width="400" height="70" fill="#9bbf5a"/>
+  <path d="M150 170V110l50-40 50 40v60z" fill="#b5653a"/><path d="M185 170v-35h30v35z" fill="#6b3a20"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#fff">Campo</text>
+</svg>

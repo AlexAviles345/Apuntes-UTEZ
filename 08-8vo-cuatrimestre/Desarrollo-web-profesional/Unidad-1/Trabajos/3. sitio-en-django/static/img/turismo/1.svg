@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Playas">
+  <rect width="400" height="240" fill="#7cc6e8"/>
+  <rect y="170" width="400" height="70" fill="#f3dca0"/>
+  <circle cx="320" cy="60" r="28" fill="#ffd95a"/><path d="M0 170q50-20 100 0t100 0 100 0 100 0v30H0z" fill="#3d9cc9"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a1f">Playas</text>
+</svg>

@@ -1,0 +1,5 @@
+allowBuilds:
+  '@prisma/engines': false
+  '@scarf/scarf': true
+  prisma: false
+  unrs-resolver: false

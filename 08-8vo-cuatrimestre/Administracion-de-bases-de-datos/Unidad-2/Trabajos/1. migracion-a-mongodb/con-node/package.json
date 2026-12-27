@@ -1,0 +1,16 @@
+{
+  "name": "migracion-mysql-mongodb",
+  "version": "1.0.0",
+  "main": "export-mysql-to-json.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "fs-extra": "^11.3.3",
+    "mysql2": "^3.18.0"
+  }
+}

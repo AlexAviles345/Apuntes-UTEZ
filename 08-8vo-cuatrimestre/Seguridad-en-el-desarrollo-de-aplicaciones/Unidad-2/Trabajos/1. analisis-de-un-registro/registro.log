@@ -1,0 +1,14 @@
+2026-03-05 09:10:02 INFO  [auth]     user=ana       ip=203.0.113.10 msg="Inicio de sesion correcto"
+2026-03-05 09:10:41 INFO  [catalogo] user=ana       ip=203.0.113.10 msg="Consulta de productos"
+2026-03-05 09:11:15 INFO  [auth]     user=luis      ip=203.0.113.24 msg="Inicio de sesion correcto"
+2026-03-05 09:12:03 INFO  [pedidos]  user=luis      ip=203.0.113.24 msg="Pedido 1042 creado"
+2026-03-05 09:13:20 WARN  [auth]     user=admin     ip=198.51.100.91 msg="Contrasena incorrecta" intento=1
+2026-03-05 09:13:22 WARN  [auth]     user=admin     ip=198.51.100.91 msg="Contrasena incorrecta" intento=2
+2026-03-05 09:13:24 WARN  [auth]     user=admin     ip=198.51.100.91 msg="Contrasena incorrecta" intento=3
+2026-03-05 09:13:25 WARN  [auth]     user=admin     ip=198.51.100.91 msg="Cuenta bloqueada por limite de intentos"
+2026-03-05 09:13:44 WARN  [catalogo] user=-         ip=198.51.100.91 msg="Parametro sospechoso" ruta=/productos buscar="' OR '1'='1"
+2026-03-05 09:13:44 ERROR [catalogo] user=-         ip=198.51.100.91 msg="Error interno al consultar productos" ruta=/productos estado=500
+2026-03-05 09:13:45 WARN  [foro]     user=-         ip=198.51.100.91 msg="Parametro sospechoso" ruta=/comentarios texto="<script>alert(1)</script>"
+2026-03-05 09:14:05 WARN  [admin]    user=-         ip=198.51.100.91 msg="Acceso denegado" ruta=/admin/panel estado=403
+2026-03-05 09:16:30 INFO  [auth]     user=ana       ip=203.0.113.10 msg="Cierre de sesion"
+2026-03-05 09:18:12 INFO  [auth]     user=luis      ip=203.0.113.24 msg="Cierre de sesion"

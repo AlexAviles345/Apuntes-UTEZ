@@ -1,0 +1,62 @@
+use admin
+
+-- REGISTRO DE USUARIO ROOT
+db.createUser({
+  user: "root",
+  pwd: "TU_CONTRASENA",
+  roles: [ { role: "root", db: "admin" } ]
+})
+
+-- LUEGO SE REALIZAN INSERCIONES
+
+-- EJECUTAR EL MODO REPLI CASET
+mongod --replSet rs0 --dbpath "C:\data\db"
+
+
+-- CAMBIARSE A BASE DE DATOS ADMIN Y PEGAR
+use admin
+
+rs.initiate({
+  _id: "rs0",
+  members: [{ _id: 0, host: "localhost:27017" }]
+})
+
+-- VERIFICAR QUE SE HAYA INICIADO CON
+rs.status()
+
+-- QUE TENGA
+health: 1,
+state: 1,
+stateStr: 'PRIMARY',
+
+-- LUEGO SE REALIZAN INSERCIONES LAS INSERCIONES NUEVAMENTE, YA QUE NO EXISTEN EN REPLICASET
+
+
+-- LUEGO SALIR DE MONGOSH Y REALIZAR LA COPIA COMPLETA (ESTO EXPORTA TODAS LAS BASES DE DATOS, )
+mongodump --out "practica-integradora\full" --oplog
+
+
+-- LUEGO INGRESAR A MONGOSH, CAMBIARSE A BASE DE DATOS clinica_jueves Y REALIZAR LAS ACTUALIZACIONES
+
+
+-- VERIFICAR LA ELIMINACION EN LA TABLA DE MEDICAMENTOS
+db.oplog.rs.find({ op: "d", ns: "clinica_jueves.medicamentos" }).pretty()
+
+
+-- VERIFICAR LA ACTUALIZACION EN LA TABLA DE CITAS
+db.oplog.rs.find({ op: "u", ns: "clinica_jueves.citas" }).pretty()
+
+
+-- REALIZAR LA EXPORTACION DE LA EXPORTACION INCREMENTAL DE LA TABLA DE MEDICAMENTOS
+mongodump --db local --collection oplog.rs --query "{ \"wall\": { \"$gte\": { \"$date\": \"2026-04-07T21:03:50.309Z\" } }, \"op\": { \"$in\": [\"i\", \"u\", \"d\"] }, \"ns\": \"clinica_jueves.medicamentos\" }" --out "practica-integradora\incremental-medicamentos"
+
+
+-- REALIZAR LA EXPORTACION DE LA EXPORTACION INCREMENTAL DE LA TABLA DE CITAS
+mongodump --db local --collection oplog.rs --query "{ \"wall\": { \"$gte\": { \"$date\": \"2026-04-07T21:00:27.670Z\" } }, \"op\": { \"$in\": [\"i\", \"u\", \"d\"] }, \"ns\": \"clinica_jueves.medicamentos\" }" --out "practica-integradora\incremental-citas"
+
+
+-- REALIZAR LA EXPORTACION DE LA EXPORTACION EN FORMATO JSON DE LA TABLA DE PACIENTES
+mongoexport --db clinica_jueves --collection pacientes --out "practica-integradora\exportacion-citas.json" --jsonArray -u root -p TU_CONTRASENA --authenticationDatabase admin
+
+
+-- SE CREA LA COLECCION EN ASISTENTE GRAFICO Y SE IMPORTA COMO JSON

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinco formas de pedir datos</title>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.13.6/dist/axios.min.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
+    form, .fila { display: flex; gap: .5rem; margin: .5rem 0; align-items: center; }
+    input, select, button { font: inherit; padding: .5rem; }
+    input, .fila span { flex: 1; }
+    #aviso { min-height: 1.5rem; }
+    .error { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>Tareas</h1>
+  <label for="metodo">Método</label>
+  <select id="metodo">
+    <option value="xhr">XMLHttpRequest</option>
+    <option value="fetch-then">fetch con .then()</option>
+    <option value="fetch-async" selected>fetch con async/await</option>
+    <option value="jquery">jQuery</option>
+    <option value="axios">Axios</option>
+  </select>
+
+  <form id="nueva">
+    <input id="titulo" aria-label="Título de la tarea" placeholder="Nueva tarea">
+    <button>Agregar</button>
+  </form>
+  <p id="aviso" role="status"></p>
+  <div id="lista"></div>
+
+  <script type="module">
+    const $id = (id) => document.getElementById(id);
+    // Los cinco archivos exportan las mismas funciones, así que se pueden intercambiar
+    const metodo = () => import(`./metodos/${$id('metodo').value}.js`);
+
+    function avisar(texto, esError = false) {
+      $id('aviso').textContent = texto;
+      $id('aviso').className = esError ? 'error' : '';
+    }
+
+    async function hacer(accion, mensaje) {
+      try {
+        const api = await metodo();
+        await accion(api);
+        pintar(await api.listar());
+        avisar(mensaje);
+      } catch (error) {
+        avisar(error.message, true);
+      }
+    }
+
+    function boton(texto, alPulsar) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = texto;
+      b.addEventListener('click', alPulsar);
+      return b;
+    }
+
+    function pintar(tareas) {
+      $id('lista').replaceChildren(...tareas.map((tarea) => {
+        const fila = document.createElement('div');
+        const texto = document.createElement('span');
+        fila.className = 'fila';
+        texto.textContent = tarea.titulo; // textContent no interpreta HTML
+        fila.append(
+          texto,
+          boton('Terminar', () => hacer((api) => api.actualizar(tarea.id, `✔ ${tarea.titulo}`), 'Tarea actualizada')),
+          boton('Borrar', () => hacer((api) => api.borrar(tarea.id), 'Tarea borrada')),
+        );
+        return fila;
+      }));
+    }
+
+    $id('nueva').addEventListener('submit', (evento) => {
+      evento.preventDefault(); // evita que la página se recargue
+      hacer((api) => api.crear($id('titulo').value), 'Tarea agregada').then(() => { $id('titulo').value = ''; });
+    });
+
+    hacer(() => {}, '');
+  </script>
+</body>
+</html>

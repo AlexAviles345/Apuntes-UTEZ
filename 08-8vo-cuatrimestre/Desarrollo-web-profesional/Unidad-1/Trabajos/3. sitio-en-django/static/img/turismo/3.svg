@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Aventura">
+  <rect width="400" height="240" fill="#bfe3c0"/>
+  <rect y="170" width="400" height="70" fill="#4f8a5b"/>
+  <path d="M20 200 130 60l70 90 50-60 130 110z" fill="#3c7049"/><path d="M105 92 130 60l25 32-25 12z" fill="#fff"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#fff">Aventura</text>
+</svg>

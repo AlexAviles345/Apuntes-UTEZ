@@ -1,0 +1,14 @@
+--  Importar todos los archivos
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection alertas --file "mongo_export\alertas.json"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection autores --file "mongo_export\autores.json"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection libros --file "mongo_export\libros.json"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection miembros --file "mongo_export\miembros.json"
+
+mongoimport --uri="mongodb://localhost:27017" --db biblioteca --collection prestamos --file "mongo_export\prestamos.json" --jsonArray
+
+
+-- Exportar toda la base de datos
+mongodump --uri="mongodb://localhost:27017" --db biblioteca --out "respaldo"

@@ -1,0 +1,16 @@
+mongoexport --db escuela --collection alumnos --out "Respaldo\Practica\alumnos.json" --jsonArray -u root -p TU_CONTRASENA --authenticationDatabase admin
+
+mongoexport --db empleados8D --collection alumnos --out "Respaldo\Practica\alumnos.csv" --type=csv -–fields _id,nombre,puesto,salario,departamento -u root -p TU_CONTRASENA --authenticationDatabase admin
+
+mongoimport --db empleados8D --collection empleados --file "Respaldo\empleados.json" --jsonArray -u root -p TU_CONTRASENA --authenticationDatabase admin
+
+
+
+Primero se importó la colección de datos
+mongoimport --db escuela --collection alumnos --file "escuela.alumnos.json" --jsonArray -u root -p TU_CONTRASENA --authenticationDatabase admin
+
+
+Luego se exportó
+
+Luego se volvió a importar
+mongoimport --db escuela --collection alumnos --file "escuela.alumnos.json" --jsonArray -u root -p TU_CONTRASENA --authenticationDatabase admin

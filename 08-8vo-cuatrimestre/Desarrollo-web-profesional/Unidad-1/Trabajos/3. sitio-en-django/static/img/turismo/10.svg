@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Lujo">
+  <rect width="400" height="240" fill="#2f2a4a"/>
+  <rect y="170" width="400" height="70" fill="#4a4370"/>
+  <path d="M200 50l16 36 39 4-29 26 8 39-34-20-34 20 8-39-29-26 39-4z" fill="#f4c95d"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#fff">Lujo</text>
+</svg>

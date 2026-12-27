@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Cruceros">
+  <rect width="400" height="240" fill="#bfe0f2"/>
+  <rect y="170" width="400" height="70" fill="#2f7aa8"/>
+  <path d="M80 130h240l-35 45H115z" fill="#1f4e6e"/><path d="M130 95h140v35H130z" fill="#fff"/><path d="M180 60h22v35h-22z" fill="#d9534f"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#fff">Cruceros</text>
+</svg>
