@@ -132,6 +132,7 @@ export function resolverEnlace(documento, href, mapa) {
   if (ruta === null) return { tipo: 'roto' };
   if (ruta === '' || ruta === 'README.md') return { tipo: 'pagina', id: '', ir };
   const id = mapa.porRuta.get(ruta) ?? mapa.porCarpeta.get(ruta.replace(/\/README\.md$/i, ''));
-  if (id !== undefined) return { tipo: 'pagina', id, ir };
+  // "#L10" señala una línea en GitHub. En una página no hay líneas, así que se abre desde el inicio.
+  if (id !== undefined) return { tipo: 'pagina', id, ir: /^L\d+(-L\d+)?$/.test(ir) ? '' : ir };
   return { tipo: 'archivo', ruta, ir };
 }
