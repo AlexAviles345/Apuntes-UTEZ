@@ -76,8 +76,9 @@ Este repositorio tiene como objetivo almacenar, organizar y documentar los apunt
 
 | Materia | Temas |
 |---|---|
-| [Desarrollo para dispositivos inteligentes](09-9no-semestre/Desarrollo-para-Dispositivos-Inteligentes) | JavaScript y skills de Alexa |
-| [Extracción de conocimiento en bases de datos](09-9no-semestre/Extracci%C3%B3n-de-Conocimiento-en-Bases-de-Datos) | Procesamiento de datos, regresión, K-Means y PCA |
+| [Desarrollo web integral](09-9no-cuatrimestre/Desarrollo-Web-Integral/README.md) | Arquitectura, patrones, Next.js, NestJS, microservicios y AWS |
+| [Desarrollo para dispositivos inteligentes](09-9no-cuatrimestre/Desarrollo-para-Dispositivos-Inteligentes/README.md) | JavaScript y skills de Alexa |
+| [Extracción de conocimiento en bases de datos](09-9no-cuatrimestre/Extracci%C3%B3n-de-Conocimiento-en-Bases-de-Datos/README.md) | Minería de datos, limpieza, regresión, K-Means y PCA |
 
 ### 10mo cuatrimestre
 
@@ -108,7 +109,7 @@ Apuntes-UTEZ/
 ├── 05-5to-cuatrimestre/
 ├── 07-7mo-cuatrimestre/
 ├── 08-8vo-cuatrimestre/
-├── 09-9no-semestre/
+├── 09-9no-cuatrimestre/
 └── 10-10mo-cuatrimestre/
 ```
 
@@ -117,7 +118,7 @@ No todas las unidades tienen las mismas carpetas: depende de lo que se haya trab
 ## Convenciones y Uso
 
 - Las materias con `README.md` muestran en él sus unidades, guías y trabajos.
-- Los trabajos del 1er al 8vo cuatrimestre indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
+- Los trabajos del 1er al 8vo cuatrimestre, y los de Desarrollo web integral de 9no, indican su objetivo, si lo cumplen, qué errores tienen y cómo corregirlos.
 - Los apuntes y documentos se redactan preferentemente en formato Markdown (`.md`) para facilitar su lectura y mantenimiento.
 
 ## Archivos Grandes (Git LFS)
