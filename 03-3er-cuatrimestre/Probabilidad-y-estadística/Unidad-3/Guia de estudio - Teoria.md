@@ -288,7 +288,7 @@ b = \bar{y} - m \bar{x} = 149 - 1.1619(45) = 96.71
 - **Extrapolar** es salirse. Con 5 000 usuarios la recta da un número, pero nadie comprobó que siga siendo una recta. Lo más probable es que el servidor se sature antes.
 - La recta sirve para estimar $y$ a partir de $x$. Para el sentido contrario se calcula otra regresión.
 
-**En 9no** esto se retoma con más variables, curvas y métricas de error en [Aprendizaje supervisado y regresión](../../../09-9no-semestre/Extracci%C3%B3n-de-Conocimiento-en-Bases-de-Datos/Unidad-3/Guia%20de%20estudio%20-%20Teoria.md). Allí la ordenada se escribe $b_0$ y la pendiente $b_1$.
+**En 9no** esto se retoma con más variables, curvas y métricas de error en [Aprendizaje supervisado y regresión](../../../09-9no-cuatrimestre/Extracci%C3%B3n-de-Conocimiento-en-Bases-de-Datos/Unidad-3/Guia%20de%20estudio%20-%20Teoria.md). Allí la ordenada se escribe $b_0$ y la pendiente $b_1$.
 
 ## 12. Los cálculos en Python
 
