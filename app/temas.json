@@ -1,30 +1,30 @@
 {
   "repositorio": "AlexAviles345/Apuntes-UTEZ",
-  "vistoEn": { "1": "2023-12", "2": "2024-04", "3": "2024-08", "4": "2024-12", "9": "2026-08", "10": "2026-12" },
+  "vistoEn": { "1": "2023-12", "2": "2024-04", "3": "2024-08", "4": "2024-12", "5": "2025-04", "7": "2025-12", "8": "2026-04", "9": "2026-08", "10": "2026-12" },
   "temas": [
     {
       "id": "programacion",
       "nombre": "Programación",
       "resumen": "Pensar en pasos y escribirlos para que una computadora los siga.",
-      "ideas": ["qué es un algoritmo", "ciclo for", "clase y objeto", "herencia", "polimorfismo", "recursividad", "pilas y colas", "árboles binarios", "listas enlazadas", "búsqueda binaria", "operadores lógicos"]
+      "ideas": ["qué es un algoritmo", "ciclo for", "clase y objeto", "herencia", "polimorfismo", "recursividad", "pilas y colas", "árboles binarios", "listas enlazadas", "búsqueda binaria", "operadores lógicos", "patrones de diseño", "estilos de arquitectura"]
     },
     {
       "id": "web",
       "nombre": "Páginas web",
       "resumen": "Cómo se hace un sitio, qué pasa detrás y cómo se publica.",
-      "ideas": ["protocolo HTTP", "qué es CSS", "qué es CORS", "qué es una API", "cifrado y hash", "publicar una página web", "Spring Boot", "Node.js y Express", "usabilidad", "service worker"]
+      "ideas": ["protocolo HTTP", "qué es CSS", "qué es CORS", "qué es una API", "cifrado y hash", "publicar una página web", "Spring Boot", "Node.js y Express", "usabilidad", "service worker", "useState", "iniciar sesión con JWT", "componentes de servidor", "microservicios"]
     },
     {
       "id": "moviles",
       "nombre": "Apps para celular",
       "resumen": "Pantallas, cuentas, mapas y datos en aplicaciones móviles.",
-      "ideas": ["qué es Android", "instalar Android Studio", "ciclo de vida de una actividad", "guardar datos en Firebase", "gestión de estado", "listas con RecyclerView"]
+      "ideas": ["qué es Android", "instalar Android Studio", "ciclo de vida de una actividad", "guardar datos en Firebase", "gestión de estado", "listas con RecyclerView", "React Native", "menú lateral", "códigos QR"]
     },
     {
       "id": "datos",
       "nombre": "Bases de datos",
       "resumen": "Guardar información en orden y encontrarla cuando hace falta.",
-      "ideas": ["qué es una base de datos", "primera forma normal", "claves foráneas", "unir tablas con JOIN", "subconsultas", "vistas en SQL", "qué es un trigger", "transacciones", "respaldar una base de datos", "procedimientos almacenados"]
+      "ideas": ["qué es una base de datos", "primera forma normal", "claves foráneas", "unir tablas con JOIN", "subconsultas", "vistas en SQL", "qué es un trigger", "transacciones", "respaldar una base de datos", "procedimientos almacenados", "consultas en MongoDB", "índice compuesto", "almacén de datos"]
     },
     {
       "id": "redes",
@@ -42,19 +42,25 @@
       "id": "electronica",
       "nombre": "Electrónica y dispositivos",
       "resumen": "Circuitos, sensores y aparatos conectados, como Alexa.",
-      "ideas": ["ley de Ohm", "serie y paralelo", "sensores", "encender un LED", "qué es el internet de las cosas", "sensor ultrasónico", "skill de Alexa"]
+      "ideas": ["ley de Ohm", "serie y paralelo", "sensores", "encender un LED", "qué es el internet de las cosas", "sensor ultrasónico", "skill de Alexa", "qué es MQTT", "pantalla OLED", "bot de Telegram"]
     },
     {
       "id": "matematicas",
       "nombre": "Matemáticas y análisis",
       "resumen": "Lógica, funciones, estadística y cómo sacar conclusiones de los datos.",
-      "ideas": ["teorema de Pitágoras", "media, mediana y moda", "ecuación de la recta", "ley de senos", "parábola", "qué es un vector", "lógica de predicados", "correlación", "distribución normal", "agrupar datos con K-Means"]
+      "ideas": ["teorema de Pitágoras", "media, mediana y moda", "ecuación de la recta", "ley de senos", "parábola", "qué es un vector", "lógica de predicados", "correlación", "distribución normal", "agrupar datos con K-Means", "minería de datos"]
     },
     {
       "id": "calidad",
       "nombre": "Planear y probar",
       "resumen": "Organizar un proyecto, estimar su costo y comprobar que funciona.",
-      "ideas": ["qué es Scrum", "historias de usuario", "casos de prueba", "pruebas unitarias", "diagrama de secuencia", "puntos de función", "metodologías ágiles", "requerimientos no funcionales", "diagramas BPMN"]
+      "ideas": ["qué es Scrum", "historias de usuario", "casos de prueba", "pruebas unitarias", "diagrama de secuencia", "puntos de función", "metodologías ágiles", "requerimientos no funcionales", "diagramas BPMN", "plan de pruebas", "modelo Canvas"]
+    },
+    {
+      "id": "seguridad",
+      "nombre": "Seguridad",
+      "resumen": "Cómo proteger tus cuentas, tus datos y tus programas.",
+      "ideas": ["cifrado simétrico", "función hash", "datos personales", "firma digital", "código seguro", "modelado de amenazas", "registro de eventos", "cadena de bloques"]
     },
     {
       "id": "otras",
@@ -173,6 +179,58 @@
       "nombre": "Diseño de apps",
       "resumen": "Aplicaciones para Android: pantallas, menús, mapas y notificaciones."
     },
+    "aplicaciones-de-iot": {
+      "tema": "electronica",
+      "resumen": "Aparatos que miden, avisan y obedecen por internet, desde un sensor hasta un termostato."
+    },
+    "aplicaciones-web-para-i4-0": {
+      "tema": "web",
+      "resumen": "Un servidor en Java que protege los datos y páginas en React que los muestran."
+    },
+    "base-de-datos-para-computo-en-la-nube": {
+      "tema": "datos",
+      "nombre": "Bases de datos en la nube",
+      "resumen": "Guardar información sin tablas con MongoDB y publicar una aplicación completa en internet."
+    },
+    "desarrollo-movil-multiplataforma": {
+      "tema": "moviles",
+      "resumen": "Aplicaciones para Android y iPhone con un solo código: menús, cuentas, códigos QR y más."
+    },
+    "integradora-ii": {
+      "tema": "calidad",
+      "nombre": "Integradora II",
+      "resumen": "Planear, probar y entregar un proyecto a un cliente, con documentos de ejemplo."
+    },
+    "arquitecturas-de-software": {
+      "tema": "programacion",
+      "resumen": "Decidir la forma de un programa antes de escribirlo y usar soluciones que ya funcionan."
+    },
+    "experiencia-de-usuario": {
+      "tema": "web",
+      "resumen": "Diseñar pantallas claras y fáciles de usar, pensando en las personas."
+    },
+    "metodologias-para-el-desarrollo-de-proyectos": {
+      "tema": "calidad",
+      "nombre": "Metodologías de proyectos",
+      "resumen": "Elegir una forma de trabajar y pasar de una idea a un plan con tiempo y costo."
+    },
+    "seguridad-informatica": {
+      "tema": "seguridad",
+      "resumen": "Qué riesgos hay, cómo se cifra un mensaje y qué dice la ley sobre tus datos."
+    },
+    "administracion-de-bases-de-datos": {
+      "tema": "datos",
+      "resumen": "Cuidar una base de datos en uso: respaldarla, vigilarla y mantenerla rápida."
+    },
+    "desarrollo-web-profesional": {
+      "tema": "web",
+      "resumen": "Una aplicación web completa, desde el mapa del sitio hasta el inicio de sesión."
+    },
+    "seguridad-en-el-desarrollo-de-aplicaciones": {
+      "tema": "seguridad",
+      "nombre": "Seguridad en aplicaciones",
+      "resumen": "Escribir programas difíciles de atacar y descubrir sus fallas a tiempo."
+    },
     "desarrollo-para-dispositivos-inteligentes": {
       "tema": "electronica",
       "nombre": "Dispositivos inteligentes",
@@ -182,6 +240,10 @@
       "tema": "matematicas",
       "nombre": "Extracción de conocimiento",
       "resumen": "Limpiar datos, hacer predicciones y encontrar grupos con Python."
+    },
+    "desarrollo-web-integral": {
+      "tema": "web",
+      "resumen": "Un proyecto web de principio a fin: planearlo, programarlo y publicarlo en la nube."
     },
     "aplicaciones-web-progresivas": {
       "tema": "web",

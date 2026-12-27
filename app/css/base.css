@@ -31,6 +31,7 @@
 [data-tema="electronica"] { --fuerte: #8a5a00; --tema: #8a5a00; }
 [data-tema="matematicas"] { --fuerte: #1b6fa8; --tema: #1b6fa8; }
 [data-tema="calidad"] { --fuerte: #2c7a35; --tema: #2c7a35; }
+[data-tema="seguridad"] { --fuerte: #8c1c1c; --tema: #8c1c1c; }
 
 [data-modo="oscuro"] {
   --fondo: #10151d;
@@ -55,6 +56,7 @@
 [data-modo="oscuro"] [data-tema="electronica"] { --tema: #e9b85c; }
 [data-modo="oscuro"] [data-tema="matematicas"] { --tema: #7cc3f2; }
 [data-modo="oscuro"] [data-tema="calidad"] { --tema: #85cf8d; }
+[data-modo="oscuro"] [data-tema="seguridad"] { --tema: #ff7b7b; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
