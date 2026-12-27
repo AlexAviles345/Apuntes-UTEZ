@@ -200,7 +200,7 @@ $$y = b_0 + b_1 \cdot x + b_2 \cdot x^2$$
 
 ### Código completo
 
-También está en [`Unidad 3.ipynb`](apuntes/Unidad%203.ipynb).
+También está en [`Unidad 3.ipynb`](Apuntes/Unidad%203.ipynb).
 
 ```python
 # ── Importaciones ──────────────────────────────────────────────────────────────
@@ -262,7 +262,7 @@ print('R2:  ', r2)
 
 ### Código completo
 
-También está en [`Unidad 3.ipynb`](apuntes/Unidad%203.ipynb).
+También está en [`Unidad 3.ipynb`](Apuntes/Unidad%203.ipynb).
 
 ```python
 # ── Importaciones adicionales ─────────────────────────────────────────────────
