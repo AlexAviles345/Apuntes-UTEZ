@@ -1,6 +1,6 @@
 # 📚 Guía de Estudio Teórico: Procesamiento y Análisis de Datos (Unidad 1 y 2)
 
-Esta guía recopila y explica los conceptos teóricos fundamentales presentes en los archivos de tus libretas de Jupyter, estructurados de manera clara para tu examen.
+Esta guía explica los conceptos básicos para preparar y analizar datos: tipos de variables, ETL, limpieza, transformación y análisis con Pandas.
 
 ---
 
@@ -30,7 +30,7 @@ Es el proceso central en la integración de datos, utilizado para mover datos de
 ---
 
 ## 2. Data Cleaning (Limpieza de Datos)
-Es el proceso de detectar, corregir o eliminar registros inexactos o corruptos de un conjunto de datos. En las libretas se dividen en 4 problemas principales:
+Es el proceso de detectar, corregir o eliminar registros inexactos o corruptos de un conjunto de datos. Los problemas se dividen en 4 tipos principales:
 
 ### A. Valores Vacíos (Nulos)
 Son los datos faltantes en el sistema. En Pandas te puedes encontrar 4 tipos principales:

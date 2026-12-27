@@ -67,7 +67,7 @@ Por ejemplo, K-Means puede separar clientes por ingreso y gasto, pero los númer
 
 ## 2. Las Dos Tareas de la Unidad
 
-De acuerdo con los apuntes, las dos tareas principales del aprendizaje no supervisado estudiadas en esta unidad son:
+Las dos tareas principales del aprendizaje no supervisado estudiadas en esta unidad son:
 
 ```text
 Aprendizaje no supervisado
@@ -280,7 +280,7 @@ donde:
 Después de la transformación, cada característica queda con media cercana a 0 y desviación estándar cercana a 1.
 
 > [!NOTE]
-> En algunos apuntes se usa la palabra **normalización** para esta operación. El nombre técnico más preciso de `StandardScaler` es **estandarización**. `MinMaxScaler`, en cambio, reescala normalmente al intervalo de 0 a 1.
+> A veces se usa la palabra **normalización** para esta operación. El nombre técnico más preciso de `StandardScaler` es **estandarización**. `MinMaxScaler`, en cambio, reescala normalmente al intervalo de 0 a 1.
 
 ### Por qué también es importante para PCA
 
@@ -296,7 +296,7 @@ PCA busca direcciones de máxima varianza. Una variable medida con números muy 
 
 ## 8. Cómo Elegir el Número de Clústeres
 
-Los apuntes emplean dos herramientas complementarias: el **método del codo** y el **coeficiente de silueta**.
+Se usan dos herramientas complementarias: el **método del codo** y el **coeficiente de silueta**.
 
 ### Método del codo
 
@@ -538,7 +538,7 @@ Las nuevas columnas `CP1` y `CP2` no son variables originales. Cada una mezcla i
 
 ## 13. La Proyección sobre una Nueva Diagonal
 
-La idea anotada en clase puede expresarse así:
+La idea puede expresarse así:
 
 > PCA proyecta los puntos sobre nuevos ejes; en un plano $X$-$Y$, uno de esos ejes puede verse como una diagonal. Se debe analizar cuál diagonal conviene.
 

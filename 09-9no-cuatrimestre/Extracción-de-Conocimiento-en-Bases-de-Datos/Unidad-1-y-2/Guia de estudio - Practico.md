@@ -1,6 +1,6 @@
 # 📝 Formulario de Comandos (Data Science, Pandas y SQL)
 
-*Basado en los archivos `.ipynb` y `.txt` del entorno de trabajo, estructurado como un formulario de referencia rápida.*
+*Los comandos que más se usan para crear entornos, limpiar datos, agruparlos, graficarlos y conectarse a MySQL.*
 
 ---
 

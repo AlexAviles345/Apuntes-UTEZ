@@ -1,6 +1,6 @@
 # Práctica — Unidad 4: K-Means y PCA Paso a Paso
 
-> Procedimientos basados en los dos notebooks de `Apuntes`, explicados y corregidos para poder repetirlos desde cero. Primero se reproduce K-Means y después se agrega la práctica de PCA correspondiente a las notas de la unidad.
+> Procedimientos basados en los dos notebooks de `Apuntes`, explicados y corregidos para poder repetirlos desde cero. Primero se reproduce K-Means y después se agrega la práctica de PCA.
 
 ---
 

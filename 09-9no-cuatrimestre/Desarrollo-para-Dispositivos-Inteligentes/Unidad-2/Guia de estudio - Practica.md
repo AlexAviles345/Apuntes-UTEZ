@@ -1,6 +1,6 @@
 # Práctica — Unidad 2: Creación de Skills de Alexa con Node.js y DynamoDB
 
-Esta guía aplica paso a paso lo estudiado en la Unidad 2. Sigue el orden de trabajo usado en clase: crear la skill, configurar el nombre de invocación, construir el modelo de interacción, programar el backend y finalmente probar la persistencia.
+Esta guía aplica paso a paso lo estudiado en la Unidad 2. Sigue este orden de trabajo: crear la skill, configurar el nombre de invocación, construir el modelo de interacción, programar el backend y finalmente probar la persistencia.
 
 ---
 

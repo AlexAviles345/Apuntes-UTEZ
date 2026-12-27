@@ -418,7 +418,7 @@ const resultadoEdad = await validarEdad(18);
 
 En la rama de rechazo conviene que una propiedad destinada a indicar éxito tenga un valor distinto de la rama resuelta. La razón del rechazo también puede representarse mediante un objeto.
 
-Para atender ambas rutas vistas en clase:
+Para atender ambas rutas:
 
 ```javascript
 const resultadoEdad = await validarEdad(16).catch(error => error);
@@ -828,7 +828,7 @@ Programa el callback para una ejecución futura; no bloquea el hilo esperando.
 
 #### `fetch(url, config)`
 
-Aparece en las diapositivas de callbacks y promesas. Inicia una solicitud y devuelve una promesa con una respuesta.
+Inicia una solicitud y devuelve una promesa con una respuesta.
 
 #### `response.json()`
 

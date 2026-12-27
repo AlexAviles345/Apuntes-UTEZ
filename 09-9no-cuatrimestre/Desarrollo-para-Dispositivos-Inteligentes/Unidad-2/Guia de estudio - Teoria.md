@@ -949,7 +949,7 @@ DynamoDB: conserva el resultado
 | `canHandle` / `handle` | Decide si el handler aplica / procesa la solicitud |
 | `speak` / `reprompt` | Respuesta inmediata / recordatorio si se espera otra entrada |
 | `put` / `get` / `update` | Guardar elemento / obtener elemento / modificar atributos |
-| Tabla real / “tabla lógica” de clase | Recurso DynamoDB con UUID / elemento `id` + arreglo `data` |
+| Tabla real / “tabla lógica” | Recurso DynamoDB con UUID / elemento `id` + arreglo `data` |
 | `map` / `find` / `forEach` | Transformar todos / obtener la primera coincidencia / ejecutar una acción por elemento |
 
 ---

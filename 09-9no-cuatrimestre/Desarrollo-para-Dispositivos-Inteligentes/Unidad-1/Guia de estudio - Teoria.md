@@ -101,7 +101,7 @@ Los ejercicios muestran esta combinación: funciones y arreglos representan el l
 - JavaScript es el platillo construido siguiendo esa receta;
 - los motores aplican esas reglas para que el código se comporte de forma consistente.
 
-ECMAScript define, entre otras cosas mencionadas en las diapositivas:
+ECMAScript define, entre otras cosas:
 
 - sintaxis;
 - tipos de datos;
@@ -278,7 +278,7 @@ funciones
 ```
 
 > [!IMPORTANT]
-> La cadena `'false'` es truthy porque contiene caracteres. Un arreglo vacío y un objeto vacío también son truthy. El número `0`, en cambio, es falsy; una nota de clase que dice que `0` se interpreta como truthy no coincide con el comportamiento de JavaScript.
+> La cadena `'false'` es truthy porque contiene caracteres. Un arreglo vacío y un objeto vacío también son truthy. El número `0`, en cambio, es falsy, aunque es común creer lo contrario.
 
 ### Coerción
 
@@ -848,7 +848,7 @@ No detiene el programa durante tres segundos. Registra el callback y permite que
 
 ### `fetch` y `response.json`
 
-Las diapositivas muestran este patrón para una solicitud:
+Una solicitud sigue este patrón:
 
 ```javascript
 fetch('url', config)
