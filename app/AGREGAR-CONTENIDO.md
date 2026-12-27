@@ -105,7 +105,7 @@ Qué está bien, qué está mal, por qué y cómo se corrige.
 
 **Imágenes.** Guárdalas en `.webp`, con un nombre que diga qué muestran, y escribe su descripción: `![Tabla de particiones de Debian](capturas/tabla-de-particiones.webp)`. Las `.webp` usan Git LFS; en una computadora nueva ejecuta antes `git lfs install`.
 
-**Enlaces.** Usa rutas relativas y cambia los espacios por `%20`: `[Teoría](../../Guia%20de%20estudio%20-%20Teoria.md)`.
+**Enlaces.** Usa rutas relativas y cambia los espacios por `%20`: `[Teoría](../../Guia%20de%20estudio%20-%20Teoria.md)`. Respeta las mayúsculas: `Apuntes/` y `apuntes/` son carpetas distintas en GitHub, aunque Windows las abra igual.
 
 ## Agregar un trabajo
 
@@ -160,7 +160,7 @@ Las páginas dirán "Visto por última vez: abril de 2025". Si falta, solo se mu
 
 Los temas son los grupos del inicio, como "Bases de datos". Crea uno solo si varias materias no caben en los que ya hay.
 
-1. En `temas.json`, agrégalo en `temas`, antes de `otras`:
+1. En `temas.json`, agrégalo en `temas`, antes de `otras`. Por ejemplo, el de Seguridad:
 
 ```json
 {
